@@ -1,0 +1,10 @@
+name: "NHRADIO Communications Vehicle"
+callsign: "K1COM"
+website: "https://k1com.org/"
+city: "New Boston"
+region: "NH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k1com.org; the site names the callsign"

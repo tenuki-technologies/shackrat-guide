@@ -1,0 +1,10 @@
+name: "MARION COUNTY AMATEUR RADIO CLUB"
+callsign: "KD4ATW"
+website: "https://kd4atw.org/"
+city: "GUILD"
+region: "TN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried kd4atw.org; the site names the callsign"

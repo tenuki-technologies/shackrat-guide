@@ -1,0 +1,10 @@
+name: "Ohio Valley Experimenters Club"
+callsign: "KD8LBS"
+website: "https://kd8lbs.com/"
+city: "Overpeck"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried kd8lbs.com; the site names the callsign"

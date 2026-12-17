@@ -1,0 +1,10 @@
+name: "HUBER HEIGHTS AMATEUR RADIO CLUB"
+callsign: "NO8I"
+website: "https://www.hharc.org/"
+city: "Xenia"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried hharc.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "OTTAWA AREA RADIO CLUB"
+callsign: "W8MCB"
+website: "https://oarc.net/"
+city: "COLUMBUS GROVE"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried oarc.net; the site names the club's name"

@@ -1,0 +1,10 @@
+name: "VENTURA COUNTY AMATEUR RADIO CLUB INC"
+callsign: "K6MEP"
+website: "https://k6mep.org/"
+city: "OXNARD"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k6mep.org; the site names the callsign"

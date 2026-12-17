@@ -1,0 +1,10 @@
+name: "WR4AYC REPEATER GROUP"
+callsign: "WR4AYC"
+website: "https://www.wr4ayc.org/"
+city: "Miami"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wr4ayc.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "MOTOR CITY RADIO CLUB"
+callsign: "W8MRM"
+website: "https://w8mrm.net/"
+city: "Southgate"
+region: "MI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w8mrm.org; the site names the callsign"

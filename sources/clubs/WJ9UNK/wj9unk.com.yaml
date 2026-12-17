@@ -1,0 +1,10 @@
+name: "PEORIA Enthusiasts Operating Radios In America"
+callsign: "WJ9UNK"
+website: "https://wj9unk.com/"
+city: "AURORA"
+region: "IL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wj9unk.com; the site names the callsign"

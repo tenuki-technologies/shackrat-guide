@@ -1,0 +1,10 @@
+name: "YELLOWSTONE RADIO CLUB"
+callsign: "K7EFA"
+website: "https://k7efa.net/"
+city: "Billings"
+region: "MT"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k7efa.net; the site names the callsign"

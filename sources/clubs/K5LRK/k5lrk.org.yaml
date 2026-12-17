@@ -1,0 +1,10 @@
+name: "LAKE AREA AMATEUR RADIO KLUB"
+callsign: "K5LRK"
+website: "https://www.k5lrk.org/"
+city: "THE COLONY"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k5lrk.org; the site names the callsign"

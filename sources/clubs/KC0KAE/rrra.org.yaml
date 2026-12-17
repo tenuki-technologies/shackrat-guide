@@ -1,0 +1,10 @@
+name: "RED RIVER RADIO AMATEURS"
+callsign: "KC0KAE"
+website: "https://rrra.org/"
+city: "Fargo"
+region: "ND"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried rrra.org; the site names the club's name"

@@ -1,0 +1,10 @@
+name: "LAKE AREA RADIO KLUB"
+callsign: "W0WTN"
+website: "https://www.w0wtn.org/index.php"
+city: "WATERTOWN"
+region: "SD"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w0wtn.org; the site names the club's name"

@@ -1,0 +1,10 @@
+name: "Cross Band Campers Amateur Radio Group"
+callsign: "W5CBC"
+website: "https://w5cbc.org/"
+city: "Jena"
+region: "LA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w5cbc.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "JAX SKYWARN ASSOCIATION"
+callsign: "WX4JAX"
+website: "https://wx4jax.net/"
+city: "Orange Park"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wx4jax.net; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "SANTA CLARITA AMATEUR RADIO CLUB"
+callsign: "W6JW"
+website: "https://w6jw.org/"
+city: "SANTA CLARITA"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w6jw.org; the site names the callsign"

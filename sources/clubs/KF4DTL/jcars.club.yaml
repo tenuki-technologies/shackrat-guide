@@ -1,0 +1,10 @@
+name: "JACKSON COUNTY AMATEUR RADIO SERVICE"
+callsign: "KF4DTL"
+website: "https://jcars.club/"
+city: "CULLOWHEE"
+region: "NC"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried jcars.club; the site names the callsign"

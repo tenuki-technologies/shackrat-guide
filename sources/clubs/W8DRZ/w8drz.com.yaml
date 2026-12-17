@@ -1,0 +1,10 @@
+name: "The Blowtorch Of Parma"
+callsign: "W8DRZ"
+website: "https://w8drz.com/"
+city: "Cleveland"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w8drz.com; the site names the callsign"

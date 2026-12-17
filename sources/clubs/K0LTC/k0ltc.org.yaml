@@ -1,0 +1,10 @@
+name: "K0LTC.ORG Inc"
+callsign: "K0LTC"
+website: "https://k0ltc.org/"
+city: "Minneapolis"
+region: "MN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k0ltc.org; the site names the callsign"

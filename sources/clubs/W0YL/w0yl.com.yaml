@@ -1,0 +1,10 @@
+name: "STORY COUNTY AMATEUR RADIO CLUB"
+callsign: "W0YL"
+website: "https://w0yl.com/"
+city: "Ames"
+region: "IA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w0yl.com; the site names the club's name"

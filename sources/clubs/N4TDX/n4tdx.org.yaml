@@ -1,0 +1,10 @@
+name: "Amateur Radio Emergency Services Of Brevard"
+callsign: "N4TDX"
+website: "https://n4tdx.org/"
+city: "Mims"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n4tdx.org; the site names the callsign"

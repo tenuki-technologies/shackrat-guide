@@ -1,0 +1,10 @@
+name: "YANKEE CLIPPER CONTEST CLUB"
+callsign: "W2PV"
+website: "https://yccc.org/"
+city: "HUDSON"
+region: "MA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried yccc.org; the site names the club's name"

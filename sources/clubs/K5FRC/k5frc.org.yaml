@@ -1,0 +1,10 @@
+name: "Fannin County Amateur Radio Club"
+callsign: "K5FRC"
+website: "https://k5frc.org/"
+city: "Bonham"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k5frc.org; the site names the callsign"

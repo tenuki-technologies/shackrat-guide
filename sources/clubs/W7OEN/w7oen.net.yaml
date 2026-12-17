@@ -1,0 +1,10 @@
+name: "Oregon Emergency Net"
+callsign: "W7OEN"
+website: "https://w7oen.net/"
+city: "Banks"
+region: "OR"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w7oen.net; the site names the club's name"

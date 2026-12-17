@@ -1,0 +1,10 @@
+name: "Butler County Amateur Radio Association"
+callsign: "W8WRK"
+website: "https://w8wrk.org/"
+city: "Hamilton"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w8wrk.org; the site names the club's name"

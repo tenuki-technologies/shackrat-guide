@@ -1,0 +1,10 @@
+name: "Tri- Cities RACES"
+callsign: "KA6TCR"
+website: "https://tri-citiesraces.org/"
+city: "San Clemente"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried tricitiesraces.org; the site names the club's name"

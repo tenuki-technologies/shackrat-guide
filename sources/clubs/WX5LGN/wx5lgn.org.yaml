@@ -1,0 +1,10 @@
+name: "Logan County Amateur Radio Public Service Corps"
+callsign: "WX5LGN"
+website: "https://wx5lgn.org/"
+city: "Guthrie"
+region: "OK"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wx5lgn.org; the site names the callsign"

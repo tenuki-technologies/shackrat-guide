@@ -1,0 +1,10 @@
+name: "Digital Voice Amateur Radio Association"
+callsign: "N6DVA"
+website: "https://n6dva.com/"
+city: "Downey"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n6dva.com; the site names the club's name"

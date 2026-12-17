@@ -1,0 +1,10 @@
+name: "SecKC Amateur Radio Club Of Kansas City And Surrounding Cities For Amateur Radio"
+callsign: "KS3CKC"
+website: "https://ks3ckc.radio/home"
+city: "Kansas City"
+region: "MO"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ks3ckc.radio; the site names the callsign"

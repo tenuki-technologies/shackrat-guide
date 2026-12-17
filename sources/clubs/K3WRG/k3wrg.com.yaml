@@ -1,0 +1,10 @@
+name: "Worcester Radio Group"
+callsign: "K3WRG"
+website: "https://k3wrg.com/"
+city: "Berlin"
+region: "MD"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k3wrg.com; the site names the callsign"

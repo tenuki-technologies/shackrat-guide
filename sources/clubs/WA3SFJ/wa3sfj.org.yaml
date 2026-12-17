@@ -1,0 +1,10 @@
+name: "CHESAPEAKE BAY RADIO ASSN INC"
+callsign: "WA3SFJ"
+website: "https://wa3sfj.org/"
+city: "Rising Sun"
+region: "MD"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wa3sfj.org; the site names the callsign"

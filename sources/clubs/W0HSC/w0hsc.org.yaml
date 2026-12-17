@@ -1,0 +1,10 @@
+name: "NORTH DAKOTA STATE UNIV AMATEUR RADIO SOCIETY"
+callsign: "W0HSC"
+website: "https://w0hsc.org/"
+city: "Fargo"
+region: "ND"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w0hsc.org; the site names the callsign"

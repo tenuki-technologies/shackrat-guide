@@ -1,0 +1,10 @@
+name: "HOOSIER HILLS HAM CLUB INC"
+callsign: "W9QYQ"
+website: "https://w9qyq.org/"
+city: "Bedford"
+region: "IN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w9qyq.org; the site names the callsign"

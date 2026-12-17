@@ -1,0 +1,10 @@
+name: "United States Ham Radio Council"
+callsign: "N7HRC"
+website: "https://n7hrc.org/"
+city: "Kalispell"
+region: "MT"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n7hrc.org; the site names the callsign"

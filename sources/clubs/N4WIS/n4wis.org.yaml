@@ -1,0 +1,10 @@
+name: "USS WISCONSIN RADIO CLUB"
+callsign: "N4WIS"
+website: "https://n4wis.org/"
+city: "NORFOLK"
+region: "VA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n4wis.org; the site names the callsign"

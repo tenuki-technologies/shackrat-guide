@@ -1,0 +1,10 @@
+name: "West Central Florida Group, Inc."
+callsign: "NI4CE"
+website: "https://ni4ce.org/"
+city: "Largo"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ni4ce.org; the site names the callsign"

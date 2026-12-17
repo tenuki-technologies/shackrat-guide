@@ -1,0 +1,10 @@
+name: "EAST TEXAS EMERGENCY COMMUNICATION SERVICE"
+callsign: "W5ETX"
+website: "https://www.etecs.org/"
+city: "TYLER"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried etecs.org; the site names the club's name"

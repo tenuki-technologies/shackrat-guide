@@ -1,0 +1,10 @@
+name: "North American QRP CW Club Inc"
+callsign: "N3AQC"
+website: "https://naqcc.info/"
+city: "Lilburn"
+region: "GA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried naqcc.info; the site names the callsign"

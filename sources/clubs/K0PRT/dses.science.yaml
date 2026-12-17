@@ -1,0 +1,10 @@
+name: "DEEP SPACE EXPLORATION SOCIETY"
+callsign: "K0PRT"
+website: "https://dses.science/"
+city: "COLORADO SPRINGS"
+region: "CO"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried dses.org; the site names the callsign"

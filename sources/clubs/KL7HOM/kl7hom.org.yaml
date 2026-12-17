@@ -1,0 +1,10 @@
+name: "South Peninsula Amateur Radio Club"
+callsign: "KL7HOM"
+website: "https://kl7hom.org/"
+city: "Homer"
+region: "AK"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried kl7hom.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "Orleck Amateur Radio Society"
+callsign: "WJ4DD"
+website: "https://fhnsa.org/oars/"
+city: "Jacksonville"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wj4dd.org; the site names the callsign"

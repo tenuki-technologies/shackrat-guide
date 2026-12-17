@@ -1,0 +1,10 @@
+name: "MOBILE EMERGENCY COMMUNICATIONS CLUB"
+callsign: "W3USA"
+website: "https://city.milwaukee.gov/"
+city: "MEDINA"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried mecc.net; the site names the club's name"

@@ -1,0 +1,10 @@
+name: "MUSKINGUM VALLEY RADIO AMATEUR GROUP"
+callsign: "N8HR"
+website: "https://n8hr.com/"
+city: "ZANESVILLE"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n8hr.com; the site names the callsign"

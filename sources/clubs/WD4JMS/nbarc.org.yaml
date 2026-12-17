@@ -1,0 +1,10 @@
+name: "NEW BERN AMATEUR RADIO CLUB"
+callsign: "WD4JMS"
+website: "https://nbarc.org/"
+city: "NEW BERN"
+region: "NC"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried nbarc.org; the site names the club's name"

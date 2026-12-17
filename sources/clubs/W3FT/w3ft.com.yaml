@@ -1,0 +1,10 @@
+name: "BALTIMORE AMATEUR RADIO CLUB"
+callsign: "W3FT"
+website: "https://w3ft.com/"
+city: "Reistertown"
+region: "MD"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w3ft.com; the site names the callsign"

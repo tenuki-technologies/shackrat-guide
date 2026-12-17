@@ -1,0 +1,10 @@
+name: "SOUTH LANE AMATEUR RADIO ASSOCIATION"
+callsign: "KD7CGF"
+website: "https://slara.net/"
+city: "COTTAGE GROVE"
+region: "OR"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried slara.net; the site names the club's name"

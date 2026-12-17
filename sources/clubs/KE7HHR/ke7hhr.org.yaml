@@ -1,0 +1,10 @@
+name: "Treasure Valley Repeater Group"
+callsign: "KE7HHR"
+website: "https://ke7hhr.org/index.php/Main_Page"
+city: "Boise"
+region: "ID"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ke7hhr.org; the site names the callsign"

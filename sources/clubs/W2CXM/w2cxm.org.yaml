@@ -1,0 +1,10 @@
+name: "Amateur Radio Club At Cornell"
+callsign: "W2CXM"
+website: "https://w2cxm.org/"
+city: "Trumansburg"
+region: "NY"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w2cxm.org; the site names the callsign"

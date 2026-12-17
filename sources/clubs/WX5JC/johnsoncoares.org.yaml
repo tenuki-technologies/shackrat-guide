@@ -1,0 +1,10 @@
+name: "Johnson County Emergency Radio Club"
+callsign: "WX5JC"
+website: "https://johnsoncoares.org"
+city: "Clarksville"
+region: "AR"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wx5jc.org; the site names the club's name"

@@ -1,0 +1,10 @@
+name: "NORTHERN KENTUCKY AMATEUR RADIO CLUB INC"
+callsign: "K4CO"
+website: "http://nkarc.org/"
+city: "Union"
+region: "KY"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k4co.org; the site names the club's name"

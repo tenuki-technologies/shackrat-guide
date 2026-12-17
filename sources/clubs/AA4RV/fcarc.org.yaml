@@ -1,0 +1,10 @@
+name: "FRANKLIN COUNTY AMATEUR RADIO CLUB"
+callsign: "AA4RV"
+website: "https://fcarc.org/"
+city: "Youngsville"
+region: "NC"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried fcarc.org; the site names the club's name"

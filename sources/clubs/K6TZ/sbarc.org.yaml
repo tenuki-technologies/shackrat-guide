@@ -1,0 +1,10 @@
+name: "Santa Barbara Amateur Radio Club"
+callsign: "K6TZ"
+website: "https://www.sbarc.org/"
+city: "Santa Barbara"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried sbarc.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "Delta Amateur Radio Club Alaska"
+callsign: "KL7DRC"
+website: "https://kl7drc.org/"
+city: "Delta Junction"
+region: "AK"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried kl7drc.org; the site names the callsign"

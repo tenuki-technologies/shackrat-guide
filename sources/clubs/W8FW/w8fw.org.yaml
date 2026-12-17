@@ -1,0 +1,10 @@
+name: "MIAMI COUNTY AMATEUR RADIO CLUB"
+callsign: "W8FW"
+website: "https://www.w8fw.org/"
+city: "TROY"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w8fw.com; the site names the callsign"

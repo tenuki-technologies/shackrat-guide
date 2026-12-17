@@ -1,0 +1,10 @@
+name: "CHARLOTTE COUNTY AMATEUR RADIO CLUB"
+callsign: "NA4RC"
+website: "http://ccarconline.com/"
+city: "DRAKES BRANCH"
+region: "VA"
+country: "US"
+found:
+  via: "club-link"
+  on: "2026-10-16"
+  detail: "linked from https://www.arrlva.com/clubs.php as \"Charlotte County ARC\"; it redirects to https://ccarconline.com/; the site names the club's name"

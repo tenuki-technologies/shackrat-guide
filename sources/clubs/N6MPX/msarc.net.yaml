@@ -1,0 +1,10 @@
+name: "MAD SCIENTISTS AMATEUR RADIO CLUB"
+callsign: "N6MPX"
+website: "https://msarc.net/"
+city: "SAN MATEO"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried msarc.net; the site names the callsign"

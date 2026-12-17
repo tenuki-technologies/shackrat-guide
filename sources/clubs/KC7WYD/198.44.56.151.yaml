@@ -1,0 +1,10 @@
+name: "RADIO AFICIONADOS DE ARIZONA"
+callsign: "KC7WYD"
+website: "http://198.44.56.151/"
+city: "CHANDLER"
+region: "AZ"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried kc7wyd.com; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "San Diego-Imperial Council BSA Amateur Radio Club"
+callsign: "WB6BSA"
+website: "https://www.wb6bsa.org/"
+city: "San Diego"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried www.wb6bsa.org; the site names the callsign"

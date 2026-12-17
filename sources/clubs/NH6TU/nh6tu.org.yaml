@@ -1,0 +1,10 @@
+name: "Emergency Radio Communication Team"
+callsign: "NH6TU"
+website: "https://nh6tu.org/"
+city: "Pahoa"
+region: "HI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried nh6tu.org; the site names the callsign"

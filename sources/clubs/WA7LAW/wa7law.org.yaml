@@ -1,0 +1,10 @@
+name: "SNOHOMISH COUNTY HAMS CLUB"
+callsign: "WA7LAW"
+website: "https://www.wa7law.org/"
+city: "Everett"
+region: "WA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wa7law.org; the site names the callsign"

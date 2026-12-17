@@ -1,0 +1,10 @@
+name: "SMOKY MOUNTAIN AMATEUR RADIO CLUB"
+callsign: "W4OLB"
+website: "https://w4olb.org/"
+city: "Maryville"
+region: "TN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4olb.org; the site names the callsign"

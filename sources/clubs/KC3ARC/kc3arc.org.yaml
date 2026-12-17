@@ -1,0 +1,10 @@
+name: "KENT COUNTY AMATEUR RADIO CLUB"
+callsign: "KC3ARC"
+website: "https://kc3arc.org/"
+city: "DOVER"
+region: "DE"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried kc3arc.org; the site names the callsign"

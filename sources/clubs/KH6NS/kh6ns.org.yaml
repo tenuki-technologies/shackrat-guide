@@ -1,0 +1,10 @@
+name: "North Shore Signal Corps"
+callsign: "KH6NS"
+website: "https://www.kh6ns.org/"
+city: "Kilauea"
+region: "HI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried kh6ns.org; the site names the club's name"

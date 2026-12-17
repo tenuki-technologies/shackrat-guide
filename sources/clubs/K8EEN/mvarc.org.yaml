@@ -1,0 +1,10 @@
+name: "MOUNT VERNON AMATEUR RADIO CLUB"
+callsign: "K8EEN"
+website: "https://www.mvarc.org/"
+city: "Mount Vernon"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried mvarc.org; the site names the club's name"

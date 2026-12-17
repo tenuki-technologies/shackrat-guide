@@ -1,0 +1,10 @@
+name: "WESTERN WASHINGTON AMATEUR TELEVISION SOCIETY"
+callsign: "WW7ATS"
+website: "https://www.qsl.net/ww7ats/"
+city: "Bellevue"
+region: "WA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ww7ats.net; the site names the callsign"

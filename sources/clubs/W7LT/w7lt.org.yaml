@@ -1,0 +1,10 @@
+name: "PORTLAND AMATEUR RADIO CLUB INC"
+callsign: "W7LT"
+website: "https://w7lt.org/"
+city: "Portland"
+region: "OR"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w7lt.org; the site names the callsign"

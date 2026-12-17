@@ -1,0 +1,10 @@
+name: "Moraine Trails Council BSA"
+callsign: "KC3AFB"
+website: "https://kc3afb.com/"
+city: "Edinburg"
+region: "PA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried kc3afb.com; the site names the callsign"

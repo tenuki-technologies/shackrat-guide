@@ -1,0 +1,10 @@
+name: "North Pole Contest Group"
+callsign: "KL7RA"
+website: "https://kl7ra.com/"
+city: "Nikiski"
+region: "AK"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried kl7ra.com; the site names the callsign"

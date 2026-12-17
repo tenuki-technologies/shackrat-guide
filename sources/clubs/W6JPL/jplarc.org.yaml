@@ -1,0 +1,10 @@
+name: "JET PROPULSION LABORATORY AMATEUR RADIO CLUB"
+callsign: "W6JPL"
+website: "https://jplarc.org/"
+city: "La Canada Flintridge"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried jplarc.org; the site names the callsign"

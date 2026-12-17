@@ -1,0 +1,10 @@
+name: "Marion County ARES"
+callsign: "AF4FL"
+website: "https://af4fl.com/"
+city: "Silver Springs"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried af4fl.com; the site names the club's name"

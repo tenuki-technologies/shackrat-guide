@@ -1,0 +1,10 @@
+name: "Manatee County Emergency Support Group, Inc."
+callsign: "KM4EC"
+website: "https://www.mcesg.org/"
+city: "Bradenton"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried mcesg.org; the site names the callsign"

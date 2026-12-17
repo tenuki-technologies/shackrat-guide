@@ -1,0 +1,10 @@
+name: "Walker County ARES"
+callsign: "W5SAM"
+website: "https://www.walkercountyares.org/"
+city: "Huntsville"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried walkercountyares.org; the site names the club's name"

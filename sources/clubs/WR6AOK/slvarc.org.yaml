@@ -1,0 +1,10 @@
+name: "SAN LORENZO VALLEY AMATEUR RADIO CLUB"
+callsign: "WR6AOK"
+website: "https://www.slvarc.org/"
+city: "Felton"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried slvarc.org; the site names the callsign"

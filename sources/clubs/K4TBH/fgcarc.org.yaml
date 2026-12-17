@@ -1,0 +1,10 @@
+name: "FLORIDA GULF COAST AMATEUR RADIO COUNCIL"
+callsign: "K4TBH"
+website: "https://fgcarc.org/"
+city: "TAMPA"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried fgcarc.org; the site names the club's name"

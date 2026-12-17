@@ -1,0 +1,10 @@
+name: "EVERGLADES AMATEUR RADIO CLUB INC"
+callsign: "W4SVI"
+website: "https://w4svi.club/"
+city: "Homestead"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4svi.org; the site names the callsign"

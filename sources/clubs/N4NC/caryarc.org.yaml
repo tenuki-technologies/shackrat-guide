@@ -1,0 +1,10 @@
+name: "CARY AMATEUR RADIO CLUB"
+callsign: "N4NC"
+website: "https://caryarc.org"
+city: "Cary"
+region: "NC"
+country: "US"
+found:
+  via: "club-link"
+  on: "2026-10-16"
+  detail: "linked from https://www.ncarrl.org/clubs/index.html as \"Cary Amateur Radio Club\"; the site names the callsign"

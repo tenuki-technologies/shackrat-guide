@@ -1,0 +1,10 @@
+name: "APPLE RIVER AMATEUR RADIO ASSOCIATION"
+callsign: "W9WAR"
+website: "https://w9war.org/"
+city: "MILLTOWN"
+region: "WI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w9war.org; the site names the callsign"

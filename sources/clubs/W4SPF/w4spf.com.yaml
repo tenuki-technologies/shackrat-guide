@@ -1,0 +1,10 @@
+name: "Shell Point Amateur Radio Club"
+callsign: "W4SPF"
+website: "https://w4spf.com/"
+city: "Fort Myers"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4spf.com; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "Military Heritage Museum ARC"
+callsign: "W7MHM"
+website: "https://www.w7mhm.org/"
+city: "Punta Gorda"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w7mhm.org; the site names the callsign"

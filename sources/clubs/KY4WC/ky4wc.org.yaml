@@ -1,0 +1,10 @@
+name: "WOODFORD COUNTY AMATEUR RADIO CLUB"
+callsign: "KY4WC"
+website: "https://www.ky4wc.org/"
+city: "Versailles"
+region: "KY"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried www.ky4wc.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "RADIO CLUB OF TACOMA"
+callsign: "W7DK"
+website: "https://w7dk.org/"
+city: "Tacoma"
+region: "WA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w7dk.org; the site names the callsign"

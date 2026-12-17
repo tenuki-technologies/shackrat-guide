@@ -1,0 +1,10 @@
+name: "Catawba Valley Amateur Radio Society"
+callsign: "W4CVR"
+website: "https://w4cvr.org/"
+city: "Maiden"
+region: "NC"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4cvr.org; the site names the callsign"

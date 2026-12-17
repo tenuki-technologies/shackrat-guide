@@ -1,0 +1,10 @@
+name: "TIPTON COUNTY AMATEUR RADIO CLUB"
+callsign: "K9TRC"
+website: "https://www.k9trc.org/"
+city: "Tipton"
+region: "IN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k9trc.org; the site names the callsign"

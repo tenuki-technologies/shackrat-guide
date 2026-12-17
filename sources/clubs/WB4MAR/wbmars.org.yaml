@@ -1,0 +1,10 @@
+name: "WATTS BAR MARITIME AND AMATEUR RADIO SCHOOL"
+callsign: "WB4MAR"
+website: "https://www.wbmars.org/"
+city: "TEN MILE"
+region: "TN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried www.wbmars.org; the site names the callsign"

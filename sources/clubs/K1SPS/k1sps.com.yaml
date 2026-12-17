@@ -1,0 +1,10 @@
+name: "St Pauls School Amateur Earth Station"
+callsign: "K1SPS"
+website: "https://k1sps.com/"
+city: "Concord"
+region: "NH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k1sps.com; the site names the callsign"

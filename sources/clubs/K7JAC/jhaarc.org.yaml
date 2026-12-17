@@ -1,0 +1,10 @@
+name: "JACKSON HOLE AREA AMATEUR RADIO CLUB"
+callsign: "K7JAC"
+website: "https://jhaarc.org/"
+city: "JACKSON"
+region: "WY"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried jhaarc.org; the site names the club's name"

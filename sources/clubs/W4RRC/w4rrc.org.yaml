@@ -1,0 +1,10 @@
+name: "RIDGE AMATEUR RADIO CLUB"
+callsign: "W4RRC"
+website: "https://w4rrc.org/"
+city: "Leesville"
+region: "SC"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4rrc.org; the site names the callsign"

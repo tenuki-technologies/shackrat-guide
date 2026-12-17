@@ -1,0 +1,10 @@
+name: "PECOS VALLEY AMATEUR RADIO CLUB"
+callsign: "W5ZU"
+website: "https://w5zu.org/"
+city: "Roswell"
+region: "NM"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w5zu.org; the site names the club's name"

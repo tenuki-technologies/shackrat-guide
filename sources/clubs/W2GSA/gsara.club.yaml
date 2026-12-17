@@ -1,0 +1,10 @@
+name: "Garden State Amateur Radio Association Inc"
+callsign: "W2GSA"
+website: "https://gsara.club/"
+city: "Englishtown"
+region: "NJ"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w2gsa.org; the site names the callsign"

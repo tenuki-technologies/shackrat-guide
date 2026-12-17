@@ -1,0 +1,10 @@
+name: "Northeast Rally Radio Club"
+callsign: "W1RLY"
+website: "https://w1rly.org/"
+city: "Reading"
+region: "MA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w1rly.org; the site names the callsign"

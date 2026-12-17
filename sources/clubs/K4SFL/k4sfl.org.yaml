@@ -1,0 +1,10 @@
+name: "Space Coast Amatuer Radio Society"
+callsign: "K4SFL"
+website: "https://k4sfl.org/"
+city: "Merritt Island"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k4sfl.org; the site names the callsign"

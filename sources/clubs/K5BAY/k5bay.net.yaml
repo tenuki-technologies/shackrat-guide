@@ -1,0 +1,10 @@
+name: "BAYTOWN AREA AMATEUR RADIO CLUB"
+callsign: "K5BAY"
+website: "https://k5bay.net/"
+city: "Baytown"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k5bay.net; the site names the callsign"

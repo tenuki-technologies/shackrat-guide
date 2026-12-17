@@ -1,0 +1,10 @@
+name: "QUAD CITIES AMATEUR RADIO ASSOCIATION"
+callsign: "N4QCA"
+website: "https://www.qcar.realtor/"
+city: "FLORENCE"
+region: "AL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried qcara.com; the site names the club's name"

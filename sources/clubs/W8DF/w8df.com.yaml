@@ -1,0 +1,10 @@
+name: "SOUTHERN MICHIGAN AMATEUR RADIO SOCIETY"
+callsign: "W8DF"
+website: "https://w8df.com/"
+city: "Battle Creek"
+region: "MI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w8df.com; the site names the callsign"

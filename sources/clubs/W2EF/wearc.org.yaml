@@ -1,0 +1,10 @@
+name: "WEST ESSEX AMATEUR RADIO CLUB"
+callsign: "W2EF"
+website: "https://wearc.org/"
+city: "Livingston"
+region: "NJ"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wearc.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "Wabash Valley Amateur Radio Association Inc"
+callsign: "W9UUU"
+website: "https://www.w9uuu.org/home.php"
+city: "Terre Haute"
+region: "IN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w9uuu.org; the site names the callsign"

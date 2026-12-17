@@ -1,0 +1,10 @@
+name: "ROGUE VALLEY D STAR"
+callsign: "KE7MVI"
+website: "https://ke7mvi.com/"
+city: "PHOENIX"
+region: "OR"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ke7mvi.com; the site names the callsign"

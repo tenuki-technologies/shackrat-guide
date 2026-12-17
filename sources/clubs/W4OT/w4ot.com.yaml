@@ -1,0 +1,10 @@
+name: "VERO BEACH AMATEUR RADIO CLUB INC"
+callsign: "W4OT"
+website: "https://w4ot.com/"
+city: "Vero Beach"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4ot.org; the site names the callsign"

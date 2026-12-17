@@ -1,0 +1,10 @@
+name: "GALVESTON COUNTY EMERGENCY COMMUNICATION GROUP"
+callsign: "WR5GC"
+website: "https://gcecg.org/"
+city: "Dickinson"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried gcecg.org; the site names the club's name"

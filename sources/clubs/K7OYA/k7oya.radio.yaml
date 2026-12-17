@@ -1,0 +1,10 @@
+name: "Oregon Youth Amateur Radio Club"
+callsign: "K7OYA"
+website: "https://k7oya.radio/"
+city: "Albany"
+region: "OR"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k7oya.radio; the site names the callsign"

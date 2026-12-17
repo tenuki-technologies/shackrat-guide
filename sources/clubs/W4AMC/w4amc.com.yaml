@@ -1,0 +1,10 @@
+name: "BRIGHT LEAF AMATEUR RADIO CLUB"
+callsign: "W4AMC"
+website: "https://w4amc.com/"
+city: "Greenville"
+region: "NC"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4amc.com; the site names the callsign"

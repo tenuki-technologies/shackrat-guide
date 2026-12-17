@@ -1,0 +1,10 @@
+name: "PRINCETON HAM RADIO CLUB"
+callsign: "W4KBL"
+website: "https://w4kbl.org/"
+city: "Fredonia"
+region: "KY"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4kbl.org; the site names the callsign"

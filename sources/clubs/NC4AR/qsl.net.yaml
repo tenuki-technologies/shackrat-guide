@@ -1,0 +1,10 @@
+name: "TRI COUNTY ARC"
+callsign: "NC4AR"
+website: "https://www.qsl.net/nc4ar/"
+city: "Trinity"
+region: "NC"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried nc4ar.com; the site names the callsign"

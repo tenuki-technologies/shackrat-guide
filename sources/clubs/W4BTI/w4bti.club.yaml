@@ -1,0 +1,10 @@
+name: "KENNEHOOCHEE AMATEUR RADIO CLUB"
+callsign: "W4BTI"
+website: "https://w4bti.club/"
+city: "Mableton"
+region: "GA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4bti.com; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "CALIFORNIA NEVADA ARIZONA REPEATER NETWORK"
+callsign: "NC4CN"
+website: "https://cnarn.net/"
+city: "ANAHEIM"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried cnarn.net; the site names the club's name"

@@ -1,0 +1,10 @@
+name: "TULARE COUNTY AMATEUR RADIO CLUB"
+callsign: "WA6BAI"
+website: "https://tcarc.net/"
+city: "Visalia"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried tcarc.net; the site names the club's name"

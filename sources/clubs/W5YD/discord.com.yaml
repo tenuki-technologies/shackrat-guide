@@ -1,0 +1,10 @@
+name: "MISSISSIPPI STATE UNIVERSITY AMATEUR RADIO CLUB"
+callsign: "W5YD"
+website: "https://discord.com/invite/GwtEVpHNKF"
+city: "Mississippi State"
+region: "MS"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w5yd.org; the site names the callsign"

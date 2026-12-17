@@ -1,0 +1,10 @@
+name: "SENECA RADIO CLUB"
+callsign: "W8ID"
+website: "https://w8id.org/"
+city: "Tiffin"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w8id.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "UCNARC"
+callsign: "WN4RC"
+website: "https://wn4rc.com/"
+city: "Cookeville"
+region: "TN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wn4rc.org; the site names the callsign"

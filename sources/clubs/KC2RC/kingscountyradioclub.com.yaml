@@ -1,0 +1,10 @@
+name: "Kings County Radio Club"
+callsign: "KC2RC"
+website: "https://www.kingscountyradioclub.com/"
+city: "Brooklyn"
+region: "NY"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried kc2rc.com; the site names the callsign"

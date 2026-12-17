@@ -1,0 +1,10 @@
+name: "TRI COUNTY RADIO ASSN INC"
+callsign: "W2LI"
+website: "https://tcra.org/"
+city: "Union"
+region: "NJ"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried tcra.org; the site names the club's name"

@@ -1,0 +1,10 @@
+name: "ALLEN CO AMA RAD TECHNICAL SOC INC"
+callsign: "W9INX"
+website: "https://acarts.com/"
+city: "Fort Wayne"
+region: "IN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried acarts.com; the site names the callsign"

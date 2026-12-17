@@ -1,0 +1,10 @@
+name: "Saline County ARES"
+callsign: "KF0ULO"
+website: "https://salinecountyares.org/"
+city: "Marshall"
+region: "MO"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried salinecountyares.org; the site names the club's name"

@@ -1,0 +1,10 @@
+name: "ROADRUNNERS MICROWAVE GROUP"
+callsign: "K5RMG"
+website: "https://k5rmg.com/"
+city: "Austin"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k5rmg.com; the site names the club's name"

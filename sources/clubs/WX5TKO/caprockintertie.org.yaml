@@ -1,0 +1,10 @@
+name: "CAPROCK INTERTIE INC"
+callsign: "WX5TKO"
+website: "https://caprockintertie.org/"
+city: "AMARILLO"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried caprockintertie.org; the site names the club's name"

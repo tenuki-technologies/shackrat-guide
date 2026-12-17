@@ -1,0 +1,10 @@
+name: "Lake Cumberland Amateur Radio Association"
+callsign: "N4LCA"
+website: "https://www.lcara.net/"
+city: "Ingle"
+region: "KY"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried lcara.net; the site names the club's name"

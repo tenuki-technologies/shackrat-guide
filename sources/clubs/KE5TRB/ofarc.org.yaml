@@ -1,0 +1,10 @@
+name: "Oak Forest Amateur Radio Club"
+callsign: "KE5TRB"
+website: "https://ofarc.org/"
+city: "Houston"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ofarc.org; the site names the callsign"

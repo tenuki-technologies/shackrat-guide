@@ -1,0 +1,10 @@
+name: "Henderson County ARES"
+callsign: "NC4HC"
+website: "https://nc4hc.com/"
+city: "Hendersonville"
+region: "NC"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried nc4hc.com; the site names the callsign"

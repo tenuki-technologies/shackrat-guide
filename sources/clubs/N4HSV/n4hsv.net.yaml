@@ -1,0 +1,10 @@
+name: "NORTH ALA REPEATER ASSOCIATION"
+callsign: "N4HSV"
+website: "https://n4hsv.net/"
+city: "HUNTSVILLE"
+region: "AL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n4hsv.net; the site names the callsign"

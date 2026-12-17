@@ -1,0 +1,10 @@
+name: "Amateur Radio Of Churchill County"
+callsign: "NV7CC"
+website: "https://nv7cc.org/"
+city: "Fallon"
+region: "NV"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried nv7cc.org; the site names the callsign"

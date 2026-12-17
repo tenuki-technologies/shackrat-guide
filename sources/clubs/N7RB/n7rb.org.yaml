@@ -1,0 +1,10 @@
+name: "CAPITAL CITY AMATEUR RADIO CLUB"
+callsign: "N7RB"
+website: "https://www.n7rb.org/"
+city: "Helena"
+region: "MT"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n7rb.org; the site names the callsign"

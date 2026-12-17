@@ -1,0 +1,10 @@
+name: "WEST ALLIS RADIO AMATEUR CLUB"
+callsign: "W9FK"
+website: "https://warac.org/"
+city: "New Berlin"
+region: "WI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried warac.org; the site names the club's name"

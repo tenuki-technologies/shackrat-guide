@@ -1,0 +1,10 @@
+name: "GWINNETT AMATEUR RADIO SOCIETY"
+callsign: "W4GR"
+website: "https://www.gars.org/gars/"
+city: "Lawrenceville"
+region: "GA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried gars.org; the site names the callsign"

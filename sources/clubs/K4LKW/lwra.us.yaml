@@ -1,0 +1,10 @@
+name: "LAKE WALES REPEATER ASSOC"
+callsign: "K4LKW"
+website: "https://lwra.us/"
+city: "LAKE WALES"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried lwra.us; the site names the callsign"

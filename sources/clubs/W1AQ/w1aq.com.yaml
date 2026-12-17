@@ -1,0 +1,10 @@
+name: "ASSOCIATED RAD AMTS OF S NEW ENGLAND INC"
+callsign: "W1AQ"
+website: "https://www.w1aq.com/"
+city: "Rumford"
+region: "RI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w1aq.com; the site names the callsign"

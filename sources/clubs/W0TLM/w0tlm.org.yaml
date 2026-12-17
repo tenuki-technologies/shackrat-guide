@@ -1,0 +1,10 @@
+name: "Tri-Lakes Monument Radio Association"
+callsign: "W0TLM"
+website: "https://w0tlm.org/"
+city: "Monument"
+region: "CO"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w0tlm.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "K0TO HF Society"
+callsign: "K0TO"
+website: "https://k0to.us/"
+city: "Idaho Falls"
+region: "ID"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k0to.us; the site names the callsign"

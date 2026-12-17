@@ -1,0 +1,10 @@
+name: "Highland Lakes Amateur Radio Emergency Service"
+callsign: "KM5ES"
+website: "https://hlares.org/"
+city: "Marble Falls"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried hlares.org; the site names the club's name"

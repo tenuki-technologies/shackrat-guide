@@ -1,0 +1,10 @@
+name: "JACKSON HOLE AREA AMATEUR RADIO CLUB"
+callsign: "WY7JH"
+website: "https://jhaarc.org/"
+city: "Jackson"
+region: "WY"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried jhaarc.org; the site names the callsign"

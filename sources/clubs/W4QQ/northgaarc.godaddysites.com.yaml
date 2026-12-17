@@ -1,0 +1,10 @@
+name: "NORTH GEORGIA AMATEUR RADIO CLUB"
+callsign: "W4QQ"
+website: "https://northgaarc.godaddysites.com/"
+city: "Dahlonega"
+region: "GA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4qq.com; the site names the callsign"

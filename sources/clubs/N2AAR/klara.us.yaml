@@ -1,0 +1,10 @@
+name: "Keuka Lake Amateur Radio Association"
+callsign: "N2AAR"
+website: "https://www.klara.us"
+city: "Bath"
+region: "NY"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried klara.us; the site names the club's name"

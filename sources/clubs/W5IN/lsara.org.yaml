@@ -1,0 +1,10 @@
+name: "LONE STAR AMATEUR RADIO ASSOCIATION"
+callsign: "W5IN"
+website: "http://www.lsara.org/"
+city: "GEORGETOWN"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried lsara.org; the site names the club's name"

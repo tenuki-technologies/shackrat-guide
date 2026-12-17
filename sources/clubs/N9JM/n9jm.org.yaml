@@ -1,0 +1,10 @@
+name: "WHITEWATER VALLEY RADIO CLUB"
+callsign: "N9JM"
+website: "https://www.n9jm.org/"
+city: "Richmond"
+region: "IN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried www.n9jm.org; the site names the club's name"

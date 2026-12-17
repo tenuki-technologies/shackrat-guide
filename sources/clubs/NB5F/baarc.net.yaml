@@ -1,0 +1,10 @@
+name: "BAY AREA AMATEUR RADIO CLUB"
+callsign: "NB5F"
+website: "https://baarc.net/"
+city: "HOUSTON"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried baarc.net; the site names the club's name"

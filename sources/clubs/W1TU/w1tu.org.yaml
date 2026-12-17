@@ -1,0 +1,10 @@
+name: "ELLSWORTH AMATEUR WIRELESS ASSOCIATION"
+callsign: "W1TU"
+website: "https://w1tu.org/"
+city: "Lamoine"
+region: "ME"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w1tu.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "RADIO ASSOCIATION OF ERIE INC"
+callsign: "W3GV"
+website: "https://w3gv.org/"
+city: "Erie"
+region: "PA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w3gv.org; the site names the callsign"

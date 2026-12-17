@@ -1,0 +1,10 @@
+name: "ELLIS COUNTY AMATEUR RADIO CLUB INC"
+callsign: "WD5DDH"
+website: "https://wd5ddh.org/"
+city: "WAXAHACHIE"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wd5ddh.org; the site names the callsign"

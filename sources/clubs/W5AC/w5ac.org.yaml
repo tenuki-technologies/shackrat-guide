@@ -1,0 +1,10 @@
+name: "TEXAS A & M UNIVERSITY AMATEUR RADIO CLUB"
+callsign: "W5AC"
+website: "https://w5ac.org/"
+city: "College Station"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w5ac.org; the site names the callsign"

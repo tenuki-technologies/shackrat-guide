@@ -1,0 +1,10 @@
+name: "Houston Christian University Amateur Radio Club"
+callsign: "N5HCU"
+website: "https://n5hcu.club/"
+city: "Houston"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n5hcu.club; the site names the callsign"

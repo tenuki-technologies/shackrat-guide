@@ -1,0 +1,10 @@
+name: "41ST AVE CONTEST GROUP"
+callsign: "NN4N"
+website: "https://nn4n.org/"
+city: "MELBOURNE"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried nn4n.org; the site names the callsign"

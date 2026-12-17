@@ -1,0 +1,10 @@
+name: "SCHAUMBURG AMATEUR RADIO CLUB"
+callsign: "N9RJV"
+website: "https://www.n9rjv.org/"
+city: "Schaumburg"
+region: "IL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n9rjv.org; the site names the callsign"

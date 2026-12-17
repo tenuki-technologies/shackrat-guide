@@ -1,0 +1,10 @@
+name: "BINGHAMTON AMRT RADIO ASSOC INC"
+callsign: "W2OW"
+website: "https://w2ow.org/"
+city: "Vestal"
+region: "NY"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w2ow.org; the site names the callsign"

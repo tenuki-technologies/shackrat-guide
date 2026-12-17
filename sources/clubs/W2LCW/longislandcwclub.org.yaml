@@ -1,0 +1,10 @@
+name: "Long Island CW Club"
+callsign: "W2LCW"
+website: "https://longislandcwclub.org/"
+city: "Hicksville"
+region: "NY"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried longislandcwclub.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "LANE COUNTY SHERIFF AMATEUR RADIO OPERATORS"
+callsign: "W7EUG"
+website: "https://www.lcsaro.org/"
+city: "EUGENE"
+region: "OR"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried lcsaro.org; the site names the callsign"

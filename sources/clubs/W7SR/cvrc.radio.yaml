@@ -1,0 +1,10 @@
+name: "Carson Valley Radio Club"
+callsign: "W7SR"
+website: "https://www.cvrc.radio"
+city: "Minden"
+region: "NV"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried cvrc.radio; the site names the callsign"

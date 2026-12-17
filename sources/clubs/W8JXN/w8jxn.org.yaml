@@ -1,0 +1,10 @@
+name: "CASCADES AMATEUR RADIO SOCIETY INC"
+callsign: "W8JXN"
+website: "https://w8jxn.org/"
+city: "Jackson"
+region: "MI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w8jxn.org; the site names the callsign"

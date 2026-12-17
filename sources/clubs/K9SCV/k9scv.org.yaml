@@ -1,0 +1,10 @@
+name: "St Croix Amateur Radio Assoc"
+callsign: "K9SCV"
+website: "https://www.k9scv.org/"
+city: "River Falls"
+region: "WI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k9scv.org; the site names the callsign"

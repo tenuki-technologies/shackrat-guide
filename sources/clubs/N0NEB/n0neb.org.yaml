@@ -1,0 +1,10 @@
+name: "TRI CITY RADIO AMATEUR CLUB"
+callsign: "N0NEB"
+website: "https://n0neb.org/"
+city: "Gering"
+region: "NE"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n0neb.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "Big Rapids Area Amateur Radio Club"
+callsign: "K8MEC"
+website: "https://braarc.net/"
+city: "Paris"
+region: "MI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried braarc.net; the site names the club's name"

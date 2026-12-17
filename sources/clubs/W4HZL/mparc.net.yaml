@@ -1,0 +1,10 @@
+name: "MIDDLE PENINSULA AMATEUR RADIO CLUB"
+callsign: "W4HZL"
+website: "https://mparc.net/"
+city: "White Marsh"
+region: "VA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried mparc.net; the site names the callsign"

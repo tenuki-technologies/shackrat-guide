@@ -1,0 +1,10 @@
+name: "Wahkiakum Amateur Radio Club"
+callsign: "N7WAH"
+website: "https://n7wah.net/"
+city: "Cathlamet"
+region: "WA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n7wah.net; the site names the callsign"

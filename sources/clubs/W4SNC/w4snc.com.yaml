@@ -1,0 +1,10 @@
+name: "IREDELL COUNTY AMATEUR RADIO SOCIETY"
+callsign: "W4SNC"
+website: "https://w4snc.com/"
+city: "STATESVILLE"
+region: "NC"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4snc.org; the site names the callsign"

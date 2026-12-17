@@ -1,0 +1,10 @@
+name: "CONTRA COSTA REPEATER ASSOCIATION"
+callsign: "K6HR"
+website: "https://k6hr.com/"
+city: "CONCORD"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k6hr.com; the site names the callsign"

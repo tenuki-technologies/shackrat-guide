@@ -1,0 +1,10 @@
+name: "Susquehanna County Amateur Radio Club"
+callsign: "N3SRC"
+website: "https://n3src.org/"
+city: "Montrose"
+region: "PA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n3src.org; the site names the callsign"

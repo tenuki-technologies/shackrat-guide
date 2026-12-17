@@ -1,0 +1,10 @@
+name: "Bearlake Emergency Amateur Radio Service"
+callsign: "AG7BL"
+website: "http://www.zb-net.com/bears/"
+city: "Montpelier"
+region: "ID"
+country: "US"
+found:
+  via: "coordinator-link"
+  on: "2026-10-12"
+  detail: "linked beside AG7BL on https://www.idahoarrl.info/repeaters2.html; the site does not name the callsign"

@@ -1,0 +1,10 @@
+name: "Hendricks County Amateur Radio Society"
+callsign: "N9HC"
+website: "https://n9hc.org/"
+city: "Plainfield"
+region: "IN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n9hc.org; the site names the callsign"

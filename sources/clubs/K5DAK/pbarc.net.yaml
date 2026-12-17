@@ -1,0 +1,10 @@
+name: "PINE BLUFF AMATEUR RADIO CLUB"
+callsign: "K5DAK"
+website: "https://pbarc.net/"
+city: "White Hall"
+region: "AR"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried pbarc.net; the site names the club's name"

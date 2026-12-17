@@ -1,0 +1,10 @@
+name: "Hillsdale County Amateur Radio Club"
+callsign: "K8HRC"
+website: "https://hcarc.club/"
+city: "Hillsdale"
+region: "MI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried hcarc.club; the site names the club's name"

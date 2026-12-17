@@ -1,0 +1,10 @@
+name: "WESTERN COLORADO AMATEUR RADIO CLUB"
+callsign: "W0RRZ"
+website: "https://www.w0rrz.org/"
+city: "Grand Junction"
+region: "CO"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w0rrz.org; the site names the callsign"

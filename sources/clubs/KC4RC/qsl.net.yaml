@@ -1,0 +1,10 @@
+name: "Kershaw County Amateur Radio Club"
+callsign: "KC4RC"
+website: "https://qsl.net/kc4rc/"
+city: "Camden"
+region: "SC"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried kc4rc.com; the site names the callsign"

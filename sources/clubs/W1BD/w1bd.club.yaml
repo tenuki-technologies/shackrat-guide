@@ -1,0 +1,10 @@
+name: "CENTRAL VERMONT AMATEUR RADIO CLUB"
+callsign: "W1BD"
+website: "https://w1bd.club/"
+city: "Montpelier"
+region: "VT"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w1bd.com; the site names the callsign"

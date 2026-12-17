@@ -1,0 +1,10 @@
+name: "SUMNER COUNTY AMATEUR RADIO ASSOCIATION"
+callsign: "W4LKZ"
+website: "https://www.scara.net/"
+city: "Gallatin"
+region: "TN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4lkz.org; the site names the club's name"

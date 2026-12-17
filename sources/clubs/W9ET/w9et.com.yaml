@@ -1,0 +1,10 @@
+name: "Driftless Zone Contesters"
+callsign: "W9ET"
+website: "https://w9et.com/"
+city: "La Valle"
+region: "WI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w9et.com; the site names the callsign"

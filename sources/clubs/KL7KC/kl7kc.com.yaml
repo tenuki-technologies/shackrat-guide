@@ -1,0 +1,10 @@
+name: "ARCTIC AMATEUR RADIO CLUB"
+callsign: "KL7KC"
+website: "https://www.kl7kc.com/"
+city: "Fairbanks"
+region: "AK"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried kl7kc.com; the site names the callsign"

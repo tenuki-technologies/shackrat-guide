@@ -1,0 +1,10 @@
+name: "TUSCO AMATEUR RADIO CLUB INC"
+callsign: "W8ZX"
+website: "https://www.w8zx.net/"
+city: "Dover"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w8zx.net; the site names the callsign"

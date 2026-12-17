@@ -1,0 +1,10 @@
+name: "NORTHERN LAKES AMATEUR RADIO CLUB"
+callsign: "K0GPZ"
+website: "https://northernlakesamateurradioclub.org/"
+city: "Grand Rapids"
+region: "MN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried northernlakesamateurradioclub.org; the site names the callsign"

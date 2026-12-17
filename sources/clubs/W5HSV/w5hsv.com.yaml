@@ -1,0 +1,10 @@
+name: "HOT SPRINGS VILLAGE AMATEUR RADIO CLUB"
+callsign: "W5HSV"
+website: "https://w5hsv.com/"
+city: "Hot Springs Village"
+region: "AR"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w5hsv.com; the site names the club's name"

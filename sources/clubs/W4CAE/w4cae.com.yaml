@@ -1,0 +1,10 @@
+name: "COLUMBIA AMATEUR RADIO CLUB"
+callsign: "W4CAE"
+website: "https://w4cae.com/"
+city: "Columbia"
+region: "SC"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4cae.com; the site names the callsign"

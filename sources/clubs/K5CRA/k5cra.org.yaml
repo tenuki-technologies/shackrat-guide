@@ -1,0 +1,10 @@
+name: "COVE REPEATER ASSN"
+callsign: "K5CRA"
+website: "https://k5cra.org/"
+city: "COPPERAS COVE"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k5cra.org; the site names the callsign"

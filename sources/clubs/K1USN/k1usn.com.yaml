@@ -1,0 +1,10 @@
+name: "K1USN RADIO CLUB"
+callsign: "K1USN"
+website: "https://k1usn.com/"
+city: "ABINGTON"
+region: "MA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k1usn.com; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "COLLINS AMATEUR RADIO CLUB"
+callsign: "W4CRC"
+website: "https://w4crc.us/"
+city: "Melbourne"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4crc.us; the site names the callsign"

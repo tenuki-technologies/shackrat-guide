@@ -1,0 +1,10 @@
+name: "Top Of Michigan Amateur Radio Club"
+callsign: "NM8RC"
+website: "https://nm8rc.org/"
+city: "Gaylord"
+region: "MI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried nm8rc.org; the site names the callsign"

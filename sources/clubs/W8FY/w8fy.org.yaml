@@ -1,0 +1,10 @@
+name: "VAN WERT AMATEUR RADIO CLUB INC"
+callsign: "W8FY"
+website: "https://w8fy.org/"
+city: "Van Wert"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w8fy.org; the site names the callsign"

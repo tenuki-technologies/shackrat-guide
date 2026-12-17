@@ -1,0 +1,10 @@
+name: "Monongalia Wireless Association"
+callsign: "W8MWA"
+website: "https://w8mwa.org/"
+city: "Morgantown"
+region: "WV"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w8mwa.org; the site names the callsign"

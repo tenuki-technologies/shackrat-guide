@@ -1,0 +1,10 @@
+name: "MINDEN AMATEUR RADIO ASSOCIATION INC"
+callsign: "N5RD"
+website: "https://www.n5rd.com/"
+city: "Minden"
+region: "LA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n5rd.com; the site names the callsign"

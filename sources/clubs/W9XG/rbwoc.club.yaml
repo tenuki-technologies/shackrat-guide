@@ -1,0 +1,10 @@
+name: "River Bend Wireless Operators Club"
+callsign: "W9XG"
+website: "https://rbwoc.club/"
+city: "Milan"
+region: "IL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried rbwoc.club; the site names the callsign"

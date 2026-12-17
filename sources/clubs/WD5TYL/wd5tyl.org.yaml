@@ -1,0 +1,10 @@
+name: "Tyler County Amateur Radio Association"
+callsign: "WD5TYL"
+website: "https://wd5tyl.org/"
+city: "Colmesneil"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wd5tyl.org; the site names the callsign"

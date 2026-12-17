@@ -1,0 +1,10 @@
+name: "DELAWARE AMATEUR RADIO ASSOCIATION, INC."
+callsign: "K8ES"
+website: "https://www.k8es.org/"
+city: "Sunbury"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k8es.org; the site names the callsign"

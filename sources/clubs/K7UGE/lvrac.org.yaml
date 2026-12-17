@@ -1,0 +1,10 @@
+name: "LAS VEGAS RADIO AMATEUR CLUB"
+callsign: "K7UGE"
+website: "https://www.lvrac.org/"
+city: "Las Vegas"
+region: "NV"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried lvrac.org; the site names the callsign"

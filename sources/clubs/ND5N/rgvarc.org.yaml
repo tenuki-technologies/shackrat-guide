@@ -1,0 +1,10 @@
+name: "Rio Grande Valley Amateur Radio Club"
+callsign: "ND5N"
+website: "https://rgvarc.org/"
+city: "Mission"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried rgvarc.org; the site names the club's name"

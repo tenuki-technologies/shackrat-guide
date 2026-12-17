@@ -1,0 +1,10 @@
+name: "Iowa Radio Operators"
+callsign: "K0IRO"
+website: "https://k0iro.com/"
+city: "Newton"
+region: "IA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k0iro.com; the site names the callsign"

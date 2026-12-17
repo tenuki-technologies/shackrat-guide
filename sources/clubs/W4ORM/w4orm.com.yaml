@@ -1,0 +1,10 @@
+name: "GLORIOUS SOCIETY OF THE WORMHOLE"
+callsign: "W4ORM"
+website: "https://w4orm.com"
+city: "Clearwater"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4orm.org; the site names the callsign"

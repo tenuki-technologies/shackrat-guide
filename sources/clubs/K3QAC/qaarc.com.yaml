@@ -1,0 +1,10 @@
+name: "Queen Annes Amateur Radio Club Inc"
+callsign: "K3QAC"
+website: "https://qaarc.com/"
+city: "Centreville"
+region: "MD"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried qaarc.org; the site names the callsign"

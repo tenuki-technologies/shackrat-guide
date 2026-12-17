@@ -1,0 +1,10 @@
+name: "GREATER FAIRFIELD AMATEUR RADIO ASSN"
+callsign: "N1ZU"
+website: "https://gfara.org/"
+city: "Fairfield"
+region: "CT"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried gfara.org; the site names the club's name"

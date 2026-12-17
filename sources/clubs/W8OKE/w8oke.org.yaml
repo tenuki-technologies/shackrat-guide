@@ -1,0 +1,10 @@
+name: "Northern Ohio Repeater Management Association"
+callsign: "W8OKE"
+website: "https://w8oke.org/"
+city: "BURTON"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w8oke.org; the site names the callsign"

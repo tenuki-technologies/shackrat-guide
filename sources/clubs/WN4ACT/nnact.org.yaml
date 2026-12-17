@@ -1,0 +1,10 @@
+name: "Newport News Amateur Communications Team"
+callsign: "WN4ACT"
+website: "https://nnact.org/"
+city: "Newport News"
+region: "VA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried nnact.org; the site names the club's name"

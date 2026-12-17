@@ -1,0 +1,10 @@
+name: "JEFFERSON COUNTY AMATEUR RADIO CLUB"
+callsign: "W5SSV"
+website: "https://w5ssv.com/"
+city: "Nederland"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w5ssv.com; the site names the callsign"

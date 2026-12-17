@@ -1,0 +1,10 @@
+name: "Granite State Amateur Radio Association"
+callsign: "N1QC"
+website: "https://www.gsara.org/"
+city: "Milford"
+region: "NH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried gsara.org; the site names the club's name"

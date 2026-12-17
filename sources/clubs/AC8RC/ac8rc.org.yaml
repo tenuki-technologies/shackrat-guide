@@ -1,0 +1,10 @@
+name: "ALLEGAN COUNTY AMATEUR RADIO CLUB"
+callsign: "AC8RC"
+website: "https://www.ac8rc.org/"
+city: "Plainwell"
+region: "MI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ac8rc.org; the site names the callsign"

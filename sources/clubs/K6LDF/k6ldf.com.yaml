@@ -1,0 +1,10 @@
+name: "Lee DeForest Amateur Radio Club"
+callsign: "K6LDF"
+website: "https://www.k6ldf.com/"
+city: "San Jacinto"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k6ldf.com; the site names the callsign"

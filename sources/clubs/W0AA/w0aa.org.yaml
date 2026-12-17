@@ -1,0 +1,10 @@
+name: "MINNESOTA WIRELESS ASSOCIATION"
+callsign: "W0AA"
+website: "https://www.w0aa.org/"
+city: "Ham Lake"
+region: "MN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w0aa.org; the site names the club's name"

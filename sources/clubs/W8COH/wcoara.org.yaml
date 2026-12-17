@@ -1,0 +1,10 @@
+name: "West Central Ohio Amateur Radio Association"
+callsign: "W8COH"
+website: "https://wcoara.org/"
+city: "Dayton"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wcoara.org; the site names the club's name"

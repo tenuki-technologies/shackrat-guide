@@ -1,0 +1,10 @@
+name: "FLORENCE AMATEUR RADIO CLUB"
+callsign: "W4ULH"
+website: "https://www.w4ulh.net/"
+city: "FLORENCE"
+region: "SC"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried www.w4ulh.net; the site names the callsign"

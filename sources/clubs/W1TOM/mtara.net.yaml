@@ -1,0 +1,10 @@
+name: "MOUNT TOM AMATEUR REPEATER ASSN INC"
+callsign: "W1TOM"
+website: "https://www.mtara.net/"
+city: "SPRINGFIELD"
+region: "MA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried mtara.net; the site names the club's name"

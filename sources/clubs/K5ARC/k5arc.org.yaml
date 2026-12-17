@@ -1,0 +1,10 @@
+name: "ASCENSION AMATEUR RADIO CLUB"
+callsign: "K5ARC"
+website: "https://k5arc.org/"
+city: "Gonzales"
+region: "LA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k5arc.org; the site names the callsign"

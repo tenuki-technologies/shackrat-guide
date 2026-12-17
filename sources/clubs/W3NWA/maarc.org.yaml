@@ -1,0 +1,10 @@
+name: "MID ATLANTIC AMATEUR RADIO CLUB INC"
+callsign: "W3NWA"
+website: "https://maarc.org/"
+city: "Garnet Valley"
+region: "PA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried maarc.org; the site names the club's name"

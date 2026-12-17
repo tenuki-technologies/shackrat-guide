@@ -1,0 +1,10 @@
+name: "Yo And Friends Radio Club"
+callsign: "NU2A"
+website: "https://nu2a.org/"
+city: "Hillsdale"
+region: "NJ"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried nu2a.org; the site names the callsign"

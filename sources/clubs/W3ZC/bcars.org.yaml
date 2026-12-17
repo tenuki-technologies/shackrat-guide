@@ -1,0 +1,10 @@
+name: "BEDFORD COUNTY AMATEUR RADIO SOCIETY"
+callsign: "W3ZC"
+website: "https://bcars.org/"
+city: "Bedford"
+region: "PA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried bcars.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "SOUTH SHORE AMATEUR RADIO SOCIETY"
+callsign: "WR8SS"
+website: "https://ssars.org/"
+city: "CLEVELAND"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ssars.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "Rip Van Winkle Amateur Radio Soc"
+callsign: "K2RVW"
+website: "https://rvwars.org/"
+city: "East Chatham"
+region: "NY"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried rvwars.org; the site names the club's name"

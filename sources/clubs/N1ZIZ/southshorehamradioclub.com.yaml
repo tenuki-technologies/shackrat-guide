@@ -1,0 +1,10 @@
+name: "South Shore Ham Radio Club"
+callsign: "N1ZIZ"
+website: "https://southshorehamradioclub.com/"
+city: "North Scituate"
+region: "MA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried southshorehamradioclub.com; the site names the callsign"

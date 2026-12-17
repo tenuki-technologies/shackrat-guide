@@ -1,0 +1,10 @@
+name: "FRAMINGHAM AMATEUR RADIO ASSOCIATION"
+callsign: "W1FY"
+website: "https://w1fy.org/"
+city: "Framingham"
+region: "MA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w1fy.org; the site names the callsign"

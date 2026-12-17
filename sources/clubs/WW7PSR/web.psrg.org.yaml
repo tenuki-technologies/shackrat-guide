@@ -1,0 +1,10 @@
+name: "PUGET SOUND REPEATER GROUP"
+callsign: "WW7PSR"
+website: "https://web.psrg.org/"
+city: "SEATTLE"
+region: "WA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried psrg.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "LAKE WHITNEY AMATEUR RADIO SOCIETY"
+callsign: "NZ5T"
+website: "https://www.lwars.com"
+city: "Whitney"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried nz5t.org; the site names the callsign"

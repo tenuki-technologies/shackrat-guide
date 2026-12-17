@@ -1,0 +1,10 @@
+name: "MOUNT BEACON AMATEUR RADIO CLUB"
+callsign: "WR2ABB"
+website: "https://wr2abb.org/home/"
+city: "WAPPINGER FALLS"
+region: "NY"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wr2abb.org; the site names the callsign"

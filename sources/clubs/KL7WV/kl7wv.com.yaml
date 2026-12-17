@@ -1,0 +1,10 @@
+name: "DUKIES ISLAND AMATEUR RADIO CLUB"
+callsign: "KL7WV"
+website: "https://kl7wv.com/"
+city: "West Middlesex"
+region: "PA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried kl7wv.com; the site names the callsign"

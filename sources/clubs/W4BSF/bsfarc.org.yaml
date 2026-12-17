@@ -1,0 +1,10 @@
+name: "BIG SOUTH FORK AMATEUR RADIO CLUB"
+callsign: "W4BSF"
+website: "https://bsfarc.org/"
+city: "Oneida"
+region: "TN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried bsfarc.org; the site names the club's name"

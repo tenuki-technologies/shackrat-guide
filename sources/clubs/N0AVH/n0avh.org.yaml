@@ -1,0 +1,10 @@
+name: "Arkansas Valley Radio Club"
+callsign: "N0AVH"
+website: "https://www.n0avh.org/"
+city: "La Junta"
+region: "CO"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried www.n0avh.org; the site names the club's name"

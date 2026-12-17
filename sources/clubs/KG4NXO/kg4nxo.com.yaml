@@ -1,0 +1,10 @@
+name: "MARION COUNTY EMERGENCY RADIO COMM TEAM"
+callsign: "KG4NXO"
+website: "https://kg4nxo.com/"
+city: "Ocala"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried kg4nxo.com; the site names the callsign"

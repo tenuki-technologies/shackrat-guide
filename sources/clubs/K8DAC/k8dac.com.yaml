@@ -1,0 +1,10 @@
+name: "SAGINAW VALLEY AMATEUR RADIO ASSN"
+callsign: "K8DAC"
+website: "https://k8dac.com/"
+city: "Saginaw"
+region: "MI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k8dac.com; the site names the club's name"

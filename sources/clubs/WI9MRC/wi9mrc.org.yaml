@@ -1,0 +1,10 @@
+name: "Milwaukee Repeater Club"
+callsign: "WI9MRC"
+website: "https://wi9mrc.org/"
+city: "Milwaukee"
+region: "WI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wi9mrc.org; the site names the callsign"

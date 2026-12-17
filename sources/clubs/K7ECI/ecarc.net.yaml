@@ -1,0 +1,10 @@
+name: "Elmore County Amateur Radio Club"
+callsign: "K7ECI"
+website: "https://ecarc.net/"
+city: "Mountain Home"
+region: "ID"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ecarc.net; the site names the club's name"

@@ -1,0 +1,10 @@
+name: "AZ SCQRPIONS"
+callsign: "NQ7RP"
+website: "https://azscqrpions.org/"
+city: "PEORIA"
+region: "AZ"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried azscqrpions.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "BIBLE FELLOWSHIP NET"
+callsign: "K4BFN"
+website: "https://biblefellowshipnet.com/"
+city: "BEDFORD"
+region: "VA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried biblefellowshipnet.com; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "OREGON COAST EMERGENCY REPEATER INC"
+callsign: "W7FLO"
+website: "https://w7flo.com/"
+city: "Florence"
+region: "OR"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w7flo.com; the site names the callsign"

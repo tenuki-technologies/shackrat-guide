@@ -1,0 +1,10 @@
+name: "BLUE SPRINGS AMATEUR RADIO CLUB"
+callsign: "KB0VBN"
+website: "https://www.bsarc.club/"
+city: "Blue Springs"
+region: "MO"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried bsarc.club; the site names the club's name"

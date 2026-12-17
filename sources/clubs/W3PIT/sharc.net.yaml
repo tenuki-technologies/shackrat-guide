@@ -1,0 +1,10 @@
+name: "SOUTH HILLS AMATEUR RADIO CLUB INC"
+callsign: "W3PIT"
+website: "https://sharc.net/"
+city: "PITTSBURGH"
+region: "PA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried sharc.net; the site names the callsign"

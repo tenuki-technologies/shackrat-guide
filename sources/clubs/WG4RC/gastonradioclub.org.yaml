@@ -1,0 +1,10 @@
+name: "Gaston Radio Club"
+callsign: "WG4RC"
+website: "http://www.gastonradioclub.org"
+city: "Gastonia"
+region: "NC"
+country: "US"
+found:
+  via: "club-link"
+  on: "2026-10-16"
+  detail: "linked from https://www.ncarrl.org/clubs/index.html as \"Gaston Amateur Radio Society\"; the site names the callsign"

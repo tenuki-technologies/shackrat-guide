@@ -1,0 +1,10 @@
+name: "Mid Ohio Valley Amateur Radio Club"
+callsign: "KC8ZAB"
+website: "https://movarc.com/"
+city: "Thurman"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried movarc.com; the site names the club's name"

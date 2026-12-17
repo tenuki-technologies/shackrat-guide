@@ -1,0 +1,10 @@
+name: "SOUTHEASTERN EMERGENCY COMMUNICATIONS NETWORK"
+callsign: "KO4CYN"
+website: "https://carolina440.net/"
+city: "RALEIGH"
+region: "NC"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried secn.us; the site names the callsign"

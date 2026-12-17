@@ -1,0 +1,10 @@
+name: "PANHANDLE AMATEUR RADIO CLUB INC"
+callsign: "W5WX"
+website: "https://w5wx.net/"
+city: "Amarillo"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w5wx.net; the site names the callsign"

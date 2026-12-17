@@ -1,0 +1,10 @@
+name: "WESTERN PIEDMONT AMATEUR RADIO CLUB"
+callsign: "KM4VIQ"
+website: "https://www.wparc.com/"
+city: "Morganton"
+region: "NC"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wparc.com; the site names the callsign"

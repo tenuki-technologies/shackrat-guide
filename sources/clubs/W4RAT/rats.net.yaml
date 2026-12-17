@@ -1,0 +1,10 @@
+name: "RICHMOND AMATEUR TELECOMMUNICATIONS SOCIETY"
+callsign: "W4RAT"
+website: "https://www.rats.net/"
+city: "Richmond"
+region: "VA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried rats.net; the site names the callsign"

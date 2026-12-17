@@ -1,0 +1,10 @@
+name: "Wisconsin Valley Radio Association"
+callsign: "W9NA"
+website: "https://wvra.club/"
+city: "Wausau"
+region: "WI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wvra.club; the site names the callsign"

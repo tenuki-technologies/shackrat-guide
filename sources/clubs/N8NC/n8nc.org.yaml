@@ -1,0 +1,10 @@
+name: "NORTH COAST AMATEUR RADIO CLUB"
+callsign: "N8NC"
+website: "https://n8nc.org/"
+city: "Brunswick"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n8nc.org; the site names the callsign"

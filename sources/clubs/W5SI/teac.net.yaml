@@ -1,0 +1,10 @@
+name: "TEXAS EMERGENCY AMATEUR COMMUNICATORS INC"
+callsign: "W5SI"
+website: "https://www.teac.net/"
+city: "New Caney"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried teac.net; the site names the club's name"

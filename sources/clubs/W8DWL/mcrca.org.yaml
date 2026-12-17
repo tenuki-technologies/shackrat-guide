@@ -1,0 +1,10 @@
+name: "MONROE COUNTY RADIO COMM ASSOC"
+callsign: "W8DWL"
+website: "https://mcrca.org/"
+city: "Monroe"
+region: "MI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried mcrca.org; the site names the club's name"

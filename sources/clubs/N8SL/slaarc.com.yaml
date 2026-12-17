@@ -1,0 +1,10 @@
+name: "SOUTH LYON AREA AMATEUR RADIO CLUB"
+callsign: "N8SL"
+website: "https://www.slaarc.com/"
+city: "South Lyon"
+region: "MI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried slaarc.com; the site names the callsign"

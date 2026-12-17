@@ -1,0 +1,10 @@
+name: "BEACHES AMATEUR RADIO SOCIETY"
+callsign: "KB4ARS"
+website: "https://kb4ars.com/"
+city: "Jacksonville"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried kb4ars.com; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "CRESCENTA VALLEY RADIO CLUB"
+callsign: "WB6ZTY"
+website: "https://www.cvradio.club/"
+city: "GLENDALE"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried cvrc.club; the site names the callsign"

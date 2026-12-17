@@ -1,0 +1,10 @@
+name: "Vashon-Maury Island Radio Club"
+callsign: "W7VMI"
+website: "https://www.w7vmi.org"
+city: "Vashon"
+region: "WA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w7vmi.org; the site names the callsign"

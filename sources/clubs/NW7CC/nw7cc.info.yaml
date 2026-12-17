@@ -1,0 +1,10 @@
+name: "NORTHWEST COUNTRY COUSINS"
+callsign: "NW7CC"
+website: "https://www.nw7cc.info/"
+city: "ENUMCLAW"
+region: "WA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried nw7cc.info; the site names the club's name"

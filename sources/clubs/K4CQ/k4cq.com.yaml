@@ -1,0 +1,10 @@
+name: "LYNCHBURG AMATEUR RADIO CLUB INC"
+callsign: "K4CQ"
+website: "https://k4cq.com"
+city: "Bedford"
+region: "VA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k4cq.org; the site names the callsign"

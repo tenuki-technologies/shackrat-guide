@@ -1,0 +1,10 @@
+name: "JOHNSON CITY AMATEUR RADIO ASSN"
+callsign: "W4ABR"
+website: "https://jcara.org/wp/"
+city: "JONESBOROUGH"
+region: "TN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried jcara.org; the site names the callsign"

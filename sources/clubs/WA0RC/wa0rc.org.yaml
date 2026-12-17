@@ -1,0 +1,10 @@
+name: "Waypoint Amateur Radio Club"
+callsign: "WA0RC"
+website: "https://wa0rc.org/"
+city: "Olathe"
+region: "KS"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wa0rc.org; the site names the callsign"

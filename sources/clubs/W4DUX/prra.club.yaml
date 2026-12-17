@@ -1,0 +1,10 @@
+name: "PEACE RIVER RADIO ASSOCIATION INC"
+callsign: "W4DUX"
+website: "https://www.prra.club/"
+city: "Punta Gorda"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried prra.club; the site names the callsign"

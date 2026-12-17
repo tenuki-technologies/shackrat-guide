@@ -1,0 +1,10 @@
+name: "VALLEY WIDE REACT"
+callsign: "W7VWR"
+website: "http://www.vwreact.org"
+city: "BOISE"
+region: "ID"
+country: "US"
+found:
+  via: "coordinator-link"
+  on: "2026-10-12"
+  detail: "linked beside W7VWR on https://www.idahoarrl.info/repeaters2.html; the site does not name the callsign"

@@ -1,0 +1,10 @@
+name: "Amateur Radio Association Of Nebraska"
+callsign: "W0WWV"
+website: "https://www.w0wwv.org/cms/"
+city: "Hastings"
+region: "NE"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w0wwv.org; the site names the callsign"

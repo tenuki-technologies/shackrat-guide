@@ -1,0 +1,10 @@
+name: "Kennedy Space Center Amateur Radio Club"
+callsign: "N1KSC"
+website: "https://www.n1ksc.org"
+city: "Kennedy Space Center"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n1ksc.org; the site names the callsign"

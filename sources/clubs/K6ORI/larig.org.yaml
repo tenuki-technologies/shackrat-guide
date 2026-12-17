@@ -1,0 +1,10 @@
+name: "Lamorinda Amateur Radio Interest Group"
+callsign: "K6ORI"
+website: "http://www.larig.org/"
+city: "Orinda"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried larig.org; the site names the callsign"

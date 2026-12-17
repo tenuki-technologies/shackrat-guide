@@ -1,0 +1,10 @@
+name: "OLD BARNEY AMATEUR RADIO CLUB"
+callsign: "N2OB"
+website: "https://obarc.org/"
+city: "TUCKERTON"
+region: "NJ"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried obarc.org; the site names the callsign"

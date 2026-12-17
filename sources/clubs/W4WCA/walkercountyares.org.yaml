@@ -1,0 +1,10 @@
+name: "Walker County ARES"
+callsign: "W4WCA"
+website: "https://www.walkercountyares.org/"
+city: "Jasper"
+region: "AL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried walkercountyares.org; the site names the callsign"

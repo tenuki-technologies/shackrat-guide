@@ -1,0 +1,10 @@
+name: "SCIOTO VALLEY AMATEUR RADIO CLUB"
+callsign: "W8BAP"
+website: "https://w8bap.com/"
+city: "Waverly"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w8bap.com; the site names the callsign"

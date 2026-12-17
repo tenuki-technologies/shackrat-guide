@@ -1,0 +1,10 @@
+name: "Happy Saturday Klub"
+callsign: "KR4KEX"
+website: "https://happysaturdayklub.com/"
+city: "Sunset Beach"
+region: "NC"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried happysaturdayklub.com; the site names the club's name"

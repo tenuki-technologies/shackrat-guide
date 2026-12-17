@@ -1,0 +1,10 @@
+name: "YOUNG LADIES RADIO LEAGUE INC"
+callsign: "K4LMB"
+website: "https://ylrl.net/"
+city: "Wellington"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ylrl.org; the site names the callsign"

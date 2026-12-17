@@ -1,0 +1,10 @@
+name: "Foothills Amateur Radio Club, Inc"
+callsign: "W4FAR"
+website: "http://www.foothillsarc.org/"
+city: "Hays"
+region: "NC"
+country: "US"
+found:
+  via: "club-link"
+  on: "2026-10-16"
+  detail: "linked from https://www.ncarrl.org/clubs/index.html as \"Foothills Amateur Radio Club\"; it redirects to https://www.foothillsarc.org/; the site names the callsign"

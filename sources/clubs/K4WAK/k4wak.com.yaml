@@ -1,0 +1,10 @@
+name: "Sportsman's Paradise Amateur Radio Club"
+callsign: "K4WAK"
+website: "https://k4wak.com/"
+city: "Crawfordville"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k4wak.com; the site names the callsign"

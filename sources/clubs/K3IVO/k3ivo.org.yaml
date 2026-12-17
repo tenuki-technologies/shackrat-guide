@@ -1,0 +1,10 @@
+name: "FREE STATE AMATEUR RADIO CLUB"
+callsign: "K3IVO"
+website: "https://k3ivo.org/"
+city: "Purcellville"
+region: "VA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k3ivo.org; the site names the callsign"

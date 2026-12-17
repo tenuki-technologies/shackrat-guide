@@ -1,0 +1,10 @@
+name: "THE W5YI VEC"
+callsign: "W5YI"
+website: "https://w5yi.org/"
+city: "PLANO"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w5yi.org; the site names the callsign"

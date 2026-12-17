@@ -1,0 +1,10 @@
+name: "MARION COUNTY AMATEUR RADIO EMERGENCY SERV"
+callsign: "K7MAR"
+website: "https://k7mar.com/"
+city: "Woodburn"
+region: "OR"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k7mar.com; the site names the callsign"

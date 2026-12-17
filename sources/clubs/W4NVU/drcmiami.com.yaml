@@ -1,0 +1,10 @@
+name: "DADE RADIO CLUB"
+callsign: "W4NVU"
+website: "https://www.drcmiami.com/"
+city: "MIAMI"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4nvu.org; the site names the callsign"

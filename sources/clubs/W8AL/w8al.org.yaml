@@ -1,0 +1,10 @@
+name: "CANTON AMATEUR RADIO CLUB"
+callsign: "W8AL"
+website: "https://w8al.org/"
+city: "Canton"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w8al.org; the site names the callsign"

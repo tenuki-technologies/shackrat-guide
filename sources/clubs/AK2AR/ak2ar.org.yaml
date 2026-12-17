@@ -1,0 +1,10 @@
+name: "OUTDOOR RADIO CLUB"
+callsign: "AK2AR"
+website: "https://www.ak2ar.org"
+city: "Sacramento"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ak2ar.org; the site names the callsign"

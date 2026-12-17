@@ -1,0 +1,10 @@
+name: "ROBERT F. HEYTOW MEMORIAL RADIO CLUB"
+callsign: "K9YA"
+website: "https://k9ya.org/"
+city: "SKOKIE"
+region: "IL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k9ya.org; the site names the callsign"

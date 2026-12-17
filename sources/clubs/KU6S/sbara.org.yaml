@@ -1,0 +1,10 @@
+name: "SOUTH BAY AMATEUR RADIO ASSOCIATION"
+callsign: "KU6S"
+website: "https://sbara.org/"
+city: "Fremont"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried sbara.org; the site names the callsign"

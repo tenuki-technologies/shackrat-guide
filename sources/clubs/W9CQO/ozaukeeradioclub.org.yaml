@@ -1,0 +1,10 @@
+name: "OZAUKEE RADIO CLUB INC"
+callsign: "W9CQO"
+website: "https://ozaukeeradioclub.org/"
+city: "Cedarburg"
+region: "WI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ozaukeeradioclub.org; the site names the callsign"

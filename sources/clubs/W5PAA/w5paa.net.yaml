@@ -1,0 +1,10 @@
+name: "AERONAUTICAL CENTER AMAT RAD CLUB"
+callsign: "W5PAA"
+website: "https://w5paa.net/"
+city: "Oklahoma City"
+region: "OK"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w5paa.org; the site names the callsign"

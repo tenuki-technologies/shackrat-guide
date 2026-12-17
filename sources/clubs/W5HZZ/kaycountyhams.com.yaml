@@ -1,0 +1,10 @@
+name: "KAY COUNTY AMATEUR RADIO CLUB"
+callsign: "W5HZZ"
+website: "https://www.kaycountyhams.com/"
+city: "Ponca City"
+region: "OK"
+country: "US"
+found:
+  via: "coordinator-link"
+  on: "2026-10-12"
+  detail: "linked beside W5HZZ on https://oklahomarepeatersociety.org/ORSIFreqs.html; the site does not name the callsign"

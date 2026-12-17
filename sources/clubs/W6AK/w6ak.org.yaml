@@ -1,0 +1,10 @@
+name: "SACRAMENTO AMATEUR RADIO CLUB INC"
+callsign: "W6AK"
+website: "https://w6ak.org/"
+city: "CITRUS HEIGHTS"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w6ak.org; the site names the callsign"

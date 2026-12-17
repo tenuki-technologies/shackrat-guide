@@ -1,0 +1,10 @@
+name: "EASTERN ARIZONA AMATEUR RADIO SOCIETY INC"
+callsign: "K7EAR"
+website: "https://www.eaars.com/"
+city: "Solomon"
+region: "AZ"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried eaars.org; the site names the club's name"

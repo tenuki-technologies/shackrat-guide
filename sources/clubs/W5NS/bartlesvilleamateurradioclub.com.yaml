@@ -1,0 +1,10 @@
+name: "BARTLESVILLE AMATEUR RADIO CLUB"
+callsign: "W5NS"
+website: "https://bartlesvilleamateurradioclub.com/"
+city: "Bartlesville"
+region: "OK"
+country: "US"
+found:
+  via: "coordinator-link"
+  on: "2026-10-12"
+  detail: "linked beside W5NS on https://oklahomarepeatersociety.org/ORSIFreqs.html; the site names the callsign"

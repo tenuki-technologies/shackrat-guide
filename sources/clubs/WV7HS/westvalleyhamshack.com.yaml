@@ -1,0 +1,10 @@
+name: "West Valley Ham Shack"
+callsign: "WV7HS"
+website: "https://www.westvalleyhamshack.com/"
+city: "Youngtown"
+region: "AZ"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried westvalleyhamshack.com; the site names the club's name"

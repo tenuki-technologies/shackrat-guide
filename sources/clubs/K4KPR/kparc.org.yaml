@@ -1,0 +1,10 @@
+name: "KINGS POINT AMATEUR RADIO CLUB"
+callsign: "K4KPR"
+website: "https://kparc.org/"
+city: "Sun City Center"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried kparc.org; the site names the club's name"

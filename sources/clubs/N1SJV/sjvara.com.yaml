@@ -1,0 +1,10 @@
+name: "Saint John Valley Amateur Radio Association"
+callsign: "N1SJV"
+website: "https://sjvara.com/"
+city: "Caribou"
+region: "ME"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried sjvara.com; the site names the callsign"

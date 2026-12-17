@@ -1,0 +1,10 @@
+name: "CRES AMATEUR RADIO CLUB"
+callsign: "W8ZPF"
+website: "https://w8zpf.com/"
+city: "Pickerington"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w8zpf.com; the site names the callsign"

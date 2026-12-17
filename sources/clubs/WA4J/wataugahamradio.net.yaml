@@ -1,0 +1,10 @@
+name: "WATAUGA AMATEUR RADIO CLUB INC"
+callsign: "WA4J"
+website: "https://wataugahamradio.net"
+city: "Boone"
+region: "NC"
+country: "US"
+found:
+  via: "club-link"
+  on: "2026-10-16"
+  detail: "linked from https://www.ncarrl.org/clubs/index.html as \"Watauga Amateur Radio Club\"; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "Baraga County Repeater Association Inc"
+callsign: "WB8CRA"
+website: "https://bcra.us/"
+city: "Lanse"
+region: "MI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried bcra.us; the site names the club's name"

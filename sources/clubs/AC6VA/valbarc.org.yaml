@@ -1,0 +1,10 @@
+name: "Veterans Administration Long Beach Amateur Radio Club"
+callsign: "AC6VA"
+website: "https://valbarc.org/"
+city: "Long Beach"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried valbarc.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "Event Support Group"
+callsign: "N8ESG"
+website: "https://n8esg.org/"
+city: "Chagrin Falls"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n8esg.org; the site names the callsign"

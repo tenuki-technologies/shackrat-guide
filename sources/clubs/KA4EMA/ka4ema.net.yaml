@@ -1,0 +1,10 @@
+name: "Hamilton County Emergency Services"
+callsign: "KA4EMA"
+website: "https://ka4ema.net/"
+city: "Cleveland"
+region: "TN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ka4ema.net; the site names the callsign"

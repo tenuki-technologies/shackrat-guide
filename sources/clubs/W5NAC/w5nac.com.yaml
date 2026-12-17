@@ -1,0 +1,10 @@
+name: "NACOGDOCHES AMATEUR RADIO CLUB"
+callsign: "W5NAC"
+website: "https://w5nac.com/"
+city: "Douglass"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w5nac.com; the site names the callsign"

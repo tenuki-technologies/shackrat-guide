@@ -1,0 +1,10 @@
+name: "Micro HAMS"
+callsign: "N7OS"
+website: "https://microhams.com/"
+city: "Bellevue"
+region: "WA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried microhams.com; the site names the callsign"

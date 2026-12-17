@@ -1,0 +1,10 @@
+name: "ASHE COUNTY AMATEUR RADIO CLUB INC"
+callsign: "W4YSB"
+website: "https://w4ysb.org/"
+city: "Jefferson"
+region: "NC"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4ysb.org; the site names the callsign"

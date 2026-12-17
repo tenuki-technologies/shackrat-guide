@@ -1,0 +1,10 @@
+name: "HAMPSTEAD HAMS"
+callsign: "NC4PC"
+website: "https://www.hampsteadhams.com/"
+city: "HAMPSTEAD"
+region: "NC"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried hampsteadhams.com; the site names the callsign"

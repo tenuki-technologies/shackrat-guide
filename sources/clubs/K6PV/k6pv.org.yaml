@@ -1,0 +1,10 @@
+name: "Palos Verdes Amateur Radio Club"
+callsign: "K6PV"
+website: "https://k6pv.org/pvarc/index.html"
+city: "Palos Verdes Peninsu"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k6pv.org; the site names the callsign"

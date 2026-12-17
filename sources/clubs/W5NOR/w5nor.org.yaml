@@ -1,0 +1,10 @@
+name: "SOUTH CANADIAN AMATEUR RADIO SOCIETY"
+callsign: "W5NOR"
+website: "https://w5nor.org/"
+city: "Norman"
+region: "OK"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w5nor.org; the site names the callsign"

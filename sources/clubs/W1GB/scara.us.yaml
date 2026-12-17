@@ -1,0 +1,10 @@
+name: "Southcentral Connecticut Amateur Radio Association"
+callsign: "W1GB"
+website: "https://scara.us/"
+city: "New Haven"
+region: "CT"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried scara.us; the site names the callsign"

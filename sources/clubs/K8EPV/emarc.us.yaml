@@ -1,0 +1,10 @@
+name: "EASTERN MICHIGAN AMAT RAD CLUB"
+callsign: "K8EPV"
+website: "https://emarc.us/"
+city: "Kimball"
+region: "MI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried emarc.club; the site names the callsign"

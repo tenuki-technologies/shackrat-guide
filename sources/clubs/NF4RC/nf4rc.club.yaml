@@ -1,0 +1,10 @@
+name: "North Florida Amateur Radio Club"
+callsign: "NF4RC"
+website: "https://www.nf4rc.club/"
+city: "Newberry"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried nf4rc.club; the site names the callsign"

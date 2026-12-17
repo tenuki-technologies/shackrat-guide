@@ -1,0 +1,10 @@
+name: "MUSCLE SHOALS AMATEUR RADIO CLUB"
+callsign: "W4JNB"
+website: "https://msarc.org/"
+city: "Muscle Shoals"
+region: "AL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried msarc.org; the site names the club's name"

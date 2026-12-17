@@ -1,0 +1,10 @@
+name: "WALLA WALLA VALLEY AMATEUR RADIO CLUB"
+callsign: "W7DP"
+website: "https://www.w7dp.club/"
+city: "Walla Walla"
+region: "WA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w7dp.club; the site names the callsign"

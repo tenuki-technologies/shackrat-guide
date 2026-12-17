@@ -1,0 +1,10 @@
+name: "CHATTANOOGA AMATEUR RADIO CLUB"
+callsign: "W4AM"
+website: "https://w4am.net/"
+city: "Hixson"
+region: "TN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4am.org; the site names the callsign"

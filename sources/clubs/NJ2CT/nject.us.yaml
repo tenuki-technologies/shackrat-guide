@@ -1,0 +1,10 @@
+name: "New Jersey Emergency Communications Team"
+callsign: "NJ2CT"
+website: "https://nject.us/"
+city: "Toms River"
+region: "NJ"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried nject.us; the site names the club's name"

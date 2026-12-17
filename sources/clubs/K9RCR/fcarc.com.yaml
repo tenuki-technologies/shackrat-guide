@@ -1,0 +1,10 @@
+name: "Fulton County Amateur Radio Club"
+callsign: "K9RCR"
+website: "https://fcarc.com/"
+city: "Rochester"
+region: "IN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried fcarc.com; the site names the club's name"

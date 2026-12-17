@@ -1,0 +1,10 @@
+name: "Amateur Radio Alliance Inc"
+callsign: "KP4ARA"
+website: "https://kp4ara.org/"
+city: "Sabana Grande"
+region: "PR"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried kp4ara.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "HAMILTON COUNTY AMATEUR RADIO EMERGENCY SERVICE"
+callsign: "N9EOC"
+website: "https://n9eoc.org/"
+city: "Noblesville"
+region: "IN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n9eoc.org; the site names the callsign"

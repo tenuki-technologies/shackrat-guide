@@ -1,0 +1,10 @@
+name: "AMATEUR RADIO CLUB OF PARKER COUNTY"
+callsign: "W5PC"
+website: "https://w5pc.org/"
+city: "WEATHERFORD"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w5pc.org; the site names the callsign"

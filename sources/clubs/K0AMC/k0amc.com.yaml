@@ -1,0 +1,10 @@
+name: "THE ANCIENT MODULATORS CLUB"
+callsign: "K0AMC"
+website: "https://k0amc.com/"
+city: "Arnold"
+region: "MO"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k0amc.com; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "Indiana Link South"
+callsign: "W9ILS"
+website: "https://w9ils.com/"
+city: "Washington"
+region: "IN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w9ils.com; the site names the callsign"

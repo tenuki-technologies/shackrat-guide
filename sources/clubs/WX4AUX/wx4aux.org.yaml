@@ -1,0 +1,10 @@
+name: "Cherokee County GA Auxiliary Communications"
+callsign: "WX4AUX"
+website: "https://www.wx4aux.org/"
+city: "Acworth"
+region: "GA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wx4aux.org; the site names the club's name"

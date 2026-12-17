@@ -1,0 +1,10 @@
+name: "Spout Springs Repeater Association"
+callsign: "WF7S"
+website: "https://ssra.club/"
+city: "Kennewick"
+region: "WA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ssra.club; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "YAVAPAI AMATEUR RADIO CLUB, INC"
+callsign: "W7YRC"
+website: "https://www.w7yrc.org/"
+city: "Prescott"
+region: "AZ"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w7yrc.org; the site names the callsign"

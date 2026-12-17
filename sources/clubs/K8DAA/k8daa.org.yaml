@@ -1,0 +1,10 @@
+name: "HOLLAND AMATEUR RADIO CLUB"
+callsign: "K8DAA"
+website: "https://www.k8daa.org/"
+city: "Zeeland"
+region: "MI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k8daa.org; the site names the callsign"

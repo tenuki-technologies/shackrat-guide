@@ -1,0 +1,10 @@
+name: "RADIO AMATEURS OF THE GORGE"
+callsign: "W7RAG"
+website: "https://w7rag.radio/"
+city: "Mosier"
+region: "OR"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w7rag.radio; the site names the callsign"

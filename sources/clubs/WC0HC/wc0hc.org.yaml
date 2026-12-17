@@ -1,0 +1,10 @@
+name: "HENNEPIN COUNTY RADIO CLUB"
+callsign: "WC0HC"
+website: "https://wc0hc.org/"
+city: "Medina"
+region: "MN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wc0hc.org; the site names the callsign"

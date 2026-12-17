@@ -1,0 +1,10 @@
+name: "SARASOTA EMERGENCY RADIO CLUB"
+callsign: "N4SER"
+website: "https://n4ser.org/"
+city: "Sarasota"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n4ser.org; the site names the callsign"

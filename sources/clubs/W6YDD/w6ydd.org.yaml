@@ -1,0 +1,10 @@
+name: "YABBA - DABBA - DO 1 DOT 2"
+callsign: "W6YDD"
+website: "https://w6ydd.org/"
+city: "CHICO"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w6ydd.org; the site names the callsign"

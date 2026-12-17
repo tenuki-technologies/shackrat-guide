@@ -1,0 +1,10 @@
+name: "Pacificia Amateur Radio CERT"
+callsign: "N6PCF"
+website: "https://n6pcf.org/"
+city: "Pacifica"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n6pcf.org; the site names the callsign"

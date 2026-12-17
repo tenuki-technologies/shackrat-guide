@@ -1,0 +1,10 @@
+name: "Villa Rica Radio Club"
+callsign: "WR4VR"
+website: "https://wr4vr.org/"
+city: "Villa Rica"
+region: "GA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wr4vr.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "New England Digital Emergency Comm Netwk"
+callsign: "N1IW"
+website: "https://nedecn.org/"
+city: "North Billerica"
+region: "MA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried nedecn.org; the site names the callsign"

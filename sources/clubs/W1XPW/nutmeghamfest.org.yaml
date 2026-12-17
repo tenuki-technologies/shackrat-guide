@@ -1,0 +1,10 @@
+name: "Nutmeg Hamfest Inc."
+callsign: "W1XPW"
+website: "https://nutmeghamfest.org/"
+city: "Meriden"
+region: "CT"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried nutmeghamfest.org; the site names the club's name"

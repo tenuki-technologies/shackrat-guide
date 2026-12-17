@@ -1,0 +1,10 @@
+name: "PEND OREILLE COUNTY RADIO GROUP"
+callsign: "W7POC"
+website: "https://pocrg.org/"
+city: "NEWPORT"
+region: "WA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried pocrg.org; the site names the club's name"

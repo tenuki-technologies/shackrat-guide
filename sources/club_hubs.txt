@@ -1,0 +1,8 @@
+# Pages that list clubs, which `guide_crawler club-links` reads for links to
+# clubs the FCC lists. A club a page links to is read only if it passes the
+# block list and robots.txt, and kept only if its own page shows it is the
+# club's. One address a line; # starts a comment.
+
+https://www.ws4va.org/Resources.html
+https://www.arrlva.com/clubs.php
+https://www.ncarrl.org/clubs/index.html

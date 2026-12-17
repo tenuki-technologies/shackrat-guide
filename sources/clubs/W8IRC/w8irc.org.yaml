@@ -1,0 +1,10 @@
+name: "INTERNET RELAY CHAT AMATEUR RADIO CLUB"
+callsign: "W8IRC"
+website: "https://www.w8irc.org/"
+city: "CINCINNATI"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w8irc.org; the site names the callsign"

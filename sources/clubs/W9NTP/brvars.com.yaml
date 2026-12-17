@@ -1,0 +1,10 @@
+name: "BLUE RIVER VALLEY AMATEUR RADIO SOCIETY"
+callsign: "W9NTP"
+website: "https://brvars.com/"
+city: "Shelbyville"
+region: "IN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried brvars.com; the site names the callsign"

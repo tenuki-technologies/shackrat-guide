@@ -1,0 +1,10 @@
+name: "Washington Experimenters TCP IP Network"
+callsign: "N7RIG"
+website: "https://www.zeroretries.org/p/steve-stroh-n8gnj-temporary-landing"
+city: "Redmond"
+region: "WA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n7rig.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "The Noise Blankers"
+callsign: "WR5P"
+website: "https://www.noiseblankers.com/"
+city: "Bella Vista"
+region: "AR"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried noiseblankers.com; the site names the callsign"

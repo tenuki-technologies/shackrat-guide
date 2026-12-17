@@ -1,0 +1,10 @@
+name: "Chippewa Valley Amateur Radio Club"
+callsign: "W9CVA"
+website: "https://w9cva.org/"
+city: "Chippewa Falls"
+region: "WI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w9cva.org; the site names the club's name"

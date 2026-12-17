@@ -1,0 +1,10 @@
+name: "USS HORNET AMATEUR RADIO CLUB"
+callsign: "NB6GC"
+website: "https://nb6gc.org/"
+city: "Alameda"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried nb6gc.org; the site names the callsign"

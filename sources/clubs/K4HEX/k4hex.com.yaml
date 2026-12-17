@@ -1,0 +1,10 @@
+name: "Hex Beam Radio Club"
+callsign: "K4HEX"
+website: "https://k4hex.com/"
+city: "Pensacola"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k4hex.com; the site names the club's name"

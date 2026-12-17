@@ -1,0 +1,10 @@
+name: "JACKSON COUNTY ARES RACES"
+callsign: "K4SCO"
+website: "https://jcar.us/"
+city: "Scottsboro"
+region: "AL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried jcar.us; the site names the callsign"

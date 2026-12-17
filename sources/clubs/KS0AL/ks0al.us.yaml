@@ -1,0 +1,10 @@
+name: "Allen County Repeater Group"
+callsign: "KS0AL"
+website: "https://www.ks0al.us/"
+city: "Iola"
+region: "KS"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ks0al.us; the site names the callsign"

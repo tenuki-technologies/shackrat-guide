@@ -1,0 +1,10 @@
+name: "BOEING EMPLOYEES AMATEUR RADIO SOC ST LOUIS"
+callsign: "W0MA"
+website: "https://w0ma.org/"
+city: "University City"
+region: "MO"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w0ma.org; the site names the club's name"

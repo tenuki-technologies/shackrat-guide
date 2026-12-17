@@ -1,0 +1,10 @@
+name: "Virgin Valley Amateur Radio Club"
+callsign: "KE7END"
+website: "https://vvarc.net/"
+city: "Mesquite"
+region: "NV"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried vvarc.net; the site names the club's name"

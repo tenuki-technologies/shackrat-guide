@@ -1,0 +1,10 @@
+name: "FIVE FLAGS AMATEUR RADIO ASSOCIATION INC"
+callsign: "W4UC"
+website: "https://w4uc.org/"
+city: "GONZALEZ"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4uc.org; the site names the callsign"

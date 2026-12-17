@@ -1,0 +1,10 @@
+name: "VOLUSIA ARES"
+callsign: "KV4EOC"
+website: "https://www.volusiaares.org/"
+city: "HARBOR OAKS"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried volusiaares.org; the site names the club's name"

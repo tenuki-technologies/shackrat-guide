@@ -1,0 +1,10 @@
+name: "Oldham County Amateur Radio Club"
+callsign: "KY4OC"
+website: "https://ky4oc.com/"
+city: "La Grange"
+region: "KY"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ky4oc.com; the site names the club's name"

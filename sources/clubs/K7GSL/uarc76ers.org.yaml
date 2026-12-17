@@ -1,0 +1,10 @@
+name: "UARC 76ers"
+callsign: "K7GSL"
+website: "https://uarc76ers.org/"
+city: "American Fork"
+region: "UT"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried uarc76ers.org; the site names the club's name"

@@ -1,0 +1,10 @@
+name: "NORTH CENTRAL ARKANSAS AMAT RAD SERV"
+callsign: "AB5ER"
+website: "https://ab5er.org/"
+city: "SEARCY"
+region: "AR"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ab5er.org; the site names the club's name"

@@ -1,0 +1,10 @@
+name: "Garlic Valley Amateur Radio Club"
+callsign: "W6GGF"
+website: "https://www.gvarc.net/"
+city: "Morgan Hill"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried gvarc.net; the site names the callsign"

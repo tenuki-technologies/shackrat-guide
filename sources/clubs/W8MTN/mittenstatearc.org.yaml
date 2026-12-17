@@ -1,0 +1,10 @@
+name: "MITTEN STATE ARC"
+callsign: "W8MTN"
+website: "https://mittenstatearc.org/"
+city: "OXFORD"
+region: "MI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried mittenstatearc.org; the site names the club's name"

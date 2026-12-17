@@ -1,0 +1,10 @@
+name: "IVESDALE RADIO CLUB"
+callsign: "K9USA"
+website: "https://www.k9usa.org/"
+city: "MONTICELLO"
+region: "IL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried www.k9usa.org; the site names the callsign"

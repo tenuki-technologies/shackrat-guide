@@ -1,0 +1,10 @@
+name: "Green Valley Amateur Radio Club"
+callsign: "N7GV"
+website: "https://www.gvarc.us/"
+city: "Green Valley"
+region: "AZ"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n7gv.club; the site names the callsign"

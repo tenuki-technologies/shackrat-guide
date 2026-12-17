@@ -1,0 +1,10 @@
+name: "Moore County Amateur Radio Society"
+callsign: "NC4ML"
+website: "http://www.mocars.org"
+city: "Carthage"
+region: "NC"
+country: "US"
+found:
+  via: "club-link"
+  on: "2026-10-16"
+  detail: "linked from https://www.ncarrl.org/clubs/index.html as \"Moore County Amateur Radio Society\"; it redirects to https://mocars.org/; the site names the callsign"

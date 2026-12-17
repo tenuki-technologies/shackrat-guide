@@ -1,0 +1,10 @@
+name: "The Sierra Amateur Radio Club OfThe High Desert"
+callsign: "WA6YBN"
+website: "https://wa6ybn.com/"
+city: "Ridgecrest"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wa6ybn.com; the site names the callsign"

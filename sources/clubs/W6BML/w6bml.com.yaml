@@ -1,0 +1,10 @@
+name: "MOUNT SHASTA AMATEUR RADIO CLUB"
+callsign: "W6BML"
+website: "https://www.w6bml.com/"
+city: "MOUNT SHASTA"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w6bml.com; the site names the callsign"

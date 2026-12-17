@@ -1,0 +1,10 @@
+name: "LA CQ Club"
+callsign: "AB6CQ"
+website: "https://lacqclub.com/"
+city: "Los Angeles"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried lacqclub.com; the site names the callsign"

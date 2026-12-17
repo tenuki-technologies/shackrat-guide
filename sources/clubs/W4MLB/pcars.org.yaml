@@ -1,0 +1,10 @@
+name: "PLATINUM COAST AMATEUR RADIO SOCIETY"
+callsign: "W4MLB"
+website: "https://pcars.org/wp/"
+city: "Melbourne"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried pcars.org; the site names the callsign"

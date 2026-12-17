@@ -1,0 +1,10 @@
+name: "SAINT PAUL RADIO CLUB INC"
+callsign: "K0AGF"
+website: "https://saintpaulradioclub.org/"
+city: "Saint Paul"
+region: "MN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried saintpaulradioclub.org; the site names the club's name"

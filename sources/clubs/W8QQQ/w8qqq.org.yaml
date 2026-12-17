@@ -1,0 +1,10 @@
+name: "SHIAWASSEE AMATEUR RADIO ASSN INC"
+callsign: "W8QQQ"
+website: "https://www.w8qqq.org/"
+city: "Owosso"
+region: "MI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w8qqq.org; the site names the callsign"

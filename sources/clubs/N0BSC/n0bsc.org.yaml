@@ -1,0 +1,10 @@
+name: "Bismarck State College Amateur Radio Association"
+callsign: "N0BSC"
+website: "https://n0bsc.org/"
+city: "Bismarck"
+region: "ND"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n0bsc.org; the site names the callsign"

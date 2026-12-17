@@ -1,0 +1,10 @@
+name: "WALDO COUNTY AMATEUR RADIO ASSOCIATION"
+callsign: "N1TN"
+website: "https://www.wcara.org/"
+city: "KNOX"
+region: "ME"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wcara.org; the site names the club's name"

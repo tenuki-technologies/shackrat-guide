@@ -1,0 +1,10 @@
+name: "Calhoun County Amateur Radio Group"
+callsign: "W4CEM"
+website: "https://w4cem.com/"
+city: "Swansea"
+region: "SC"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4cem.com; the site names the callsign"

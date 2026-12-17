@@ -1,0 +1,10 @@
+name: "AMATEUR RADIO CLUB OF COLUMBIA COUNTY, INC"
+callsign: "K4KNS"
+website: "https://www.arccc.org/"
+city: "EVANS"
+region: "GA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried arccc.org; the site names the callsign"

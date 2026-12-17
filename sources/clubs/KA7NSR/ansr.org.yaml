@@ -1,0 +1,10 @@
+name: "Arizona Near Space Research"
+callsign: "KA7NSR"
+website: "https://www.ansr.org/"
+city: "Mesa"
+region: "AZ"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ansr.org; the site names the club's name"

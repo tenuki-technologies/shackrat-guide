@@ -1,0 +1,10 @@
+name: "AMATEUR RADIO CLUB OF EL CAJON"
+callsign: "WA6BGS"
+website: "https://www.wa6bgs.us"
+city: "El Cajon"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wa6bgs.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "Beach And Inland Group Of The Emergency Amateur Repeater System"
+callsign: "NE4SC"
+website: "https://ne4sc.org/"
+city: "Green Sea"
+region: "SC"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ne4sc.org; the site names the callsign"

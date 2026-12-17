@@ -1,0 +1,10 @@
+name: "Hampton Public-Service Team"
+callsign: "W4HPT"
+website: "https://w4hpt.net/"
+city: "Hampton"
+region: "VA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4hpt.net; the site names the club's name"

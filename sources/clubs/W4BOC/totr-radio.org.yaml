@@ -1,0 +1,10 @@
+name: "ALFORD MEMORIAL RADIO CLUB"
+callsign: "W4BOC"
+website: "https://totr-radio.org"
+city: "Stone Mountain"
+region: "GA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4boc.org; the site names the callsign"

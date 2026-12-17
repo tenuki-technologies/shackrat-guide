@@ -1,0 +1,10 @@
+name: "LASD TEMPLE STATION HAMWATCH"
+callsign: "K6TEM"
+website: "https://k6tem.com/"
+city: "TEMPLE CITY"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k6tem.com; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "COSHOCTON COUNTY AMATEUR RADIO ASSOCIATION"
+callsign: "W8CCA"
+website: "https://idigit4u.com/ccara/"
+city: "Coshocton"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w8cca.org; the site names the callsign"

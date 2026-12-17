@@ -1,0 +1,10 @@
+name: "CITRUS BELT AMATEUR RADIO CLUB INC"
+callsign: "W6JBT"
+website: "https://w6jbt.org/"
+city: "SAN BERNARDINO"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w6jbt.org; the site names the callsign"

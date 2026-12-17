@@ -1,0 +1,10 @@
+name: "Dillmans Amateur Radio Experimenters"
+callsign: "KO9F"
+website: "https://ko9f.org/"
+city: "Plainfield"
+region: "IN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ko9f.org; the site names the callsign"

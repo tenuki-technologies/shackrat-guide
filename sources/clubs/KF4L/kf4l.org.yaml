@@ -1,0 +1,10 @@
+name: "CLARKSVILLE AMATEUR TRANSMITTING SOCIETY"
+callsign: "KF4L"
+website: "https://kf4l.org/"
+city: "Clarksville"
+region: "TN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried kf4l.org; the site names the club's name"

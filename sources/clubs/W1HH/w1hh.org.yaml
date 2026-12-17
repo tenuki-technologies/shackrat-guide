@@ -1,0 +1,10 @@
+name: "Billerica Amateur Radio Society"
+callsign: "W1HH"
+website: "https://www.w1hh.org/"
+city: "Chelmsford"
+region: "MA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w1hh.org; the site names the callsign"

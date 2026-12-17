@@ -1,0 +1,10 @@
+name: "LAKESHORE REPEATER ASSOCIATION INC"
+callsign: "KR9RK"
+website: "https://www.kr9rk.org/"
+city: "Franksville"
+region: "WI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried kr9rk.org; the site names the callsign"

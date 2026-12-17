@@ -1,0 +1,10 @@
+name: "Secret Underground Organization Of Amateur Radio"
+callsign: "W6VCE"
+website: "https://w6vce.com/"
+city: "San Diego"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w6vce.com; the site names the callsign"

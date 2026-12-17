@@ -1,0 +1,10 @@
+name: "The James Millen Society"
+callsign: "W1HRX"
+website: "https://jamesmillensociety.org/"
+city: "THOUSAND OAKS"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried jamesmillensociety.org; the site names the callsign"

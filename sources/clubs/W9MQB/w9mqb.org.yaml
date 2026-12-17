@@ -1,0 +1,10 @@
+name: "TRI COUNTY AMATEUR RADIO CLUB"
+callsign: "W9MQB"
+website: "https://www.w9mqb.org/"
+city: "Fort Atkinson"
+region: "WI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w9mqb.org; the site names the callsign"

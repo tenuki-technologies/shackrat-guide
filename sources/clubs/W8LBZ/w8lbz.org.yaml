@@ -1,0 +1,10 @@
+name: "SANDUSKY RADIO EXPERIMENTAL LEAGUE INC"
+callsign: "W8LBZ"
+website: "https://w8lbz.org/"
+city: "Sandusky"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w8lbz.org; the site names the callsign"

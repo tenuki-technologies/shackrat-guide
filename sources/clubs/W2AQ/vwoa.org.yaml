@@ -1,0 +1,10 @@
+name: "Veteran Wireless Operators Assoc., Inc."
+callsign: "W2AQ"
+website: "https://vwoa.org/"
+city: "Caldwell"
+region: "NJ"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried vwoa.org; the site names the club's name"

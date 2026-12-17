@@ -1,0 +1,10 @@
+name: "FOX RIVER RADIO LEAGUE INC"
+callsign: "W9NE"
+website: "https://www.frrl.org/"
+city: "BATAVIA"
+region: "IL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried frrl.org; the site names the club's name"

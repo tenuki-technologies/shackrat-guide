@@ -1,0 +1,10 @@
+name: "EDGEFIELD COUNTY AMATEUR RADIO CLUB"
+callsign: "WR4EC"
+website: "https://www.wr4ec.club/"
+city: "EDGEFIELD"
+region: "SC"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wr4ec.club; the site names the callsign"

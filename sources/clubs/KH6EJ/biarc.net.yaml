@@ -1,0 +1,10 @@
+name: "BIG ISLAND AMATEUR RADIO CLUB"
+callsign: "KH6EJ"
+website: "https://www.biarc.net/"
+city: "Hilo"
+region: "HI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried biarc.net; the site names the callsign"

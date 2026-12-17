@@ -1,0 +1,10 @@
+name: "Cambridge Amateur Radio Association"
+callsign: "W8VP"
+website: "https://www.w8vp.org/"
+city: "New Concord"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w8vp.org; the site names the callsign"

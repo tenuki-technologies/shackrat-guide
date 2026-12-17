@@ -1,0 +1,10 @@
+name: "VALLEY AMATEUR RADIO ASSN"
+callsign: "W4XD"
+website: "http://varava.club/"
+city: "Staunton"
+region: "VA"
+country: "US"
+found:
+  via: "club-link"
+  on: "2026-10-16"
+  detail: "linked from https://www.arrlva.com/clubs.php as \"Valley Amateur Radio Assoc\"; it redirects to https://varava.club/; the site names the callsign"

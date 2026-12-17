@@ -1,0 +1,10 @@
+name: "SEDALIA PETTIS AMATEUR RADIO KLUB"
+callsign: "WA0SDO"
+website: "https://wa0sdo.org/"
+city: "Green Ridge"
+region: "MO"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wa0sdo.org; the site names the callsign"

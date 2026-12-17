@@ -1,0 +1,10 @@
+name: "CENTRAL & EASTERN VIRGINIA SKYWARN"
+callsign: "WX4AKQ"
+website: "https://wx4akq.org/"
+city: "WAKEFIELD"
+region: "VA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wx4akq.org; the site names the callsign"

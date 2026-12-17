@@ -1,0 +1,10 @@
+name: "Massanutten Amateur Radio Association, Inc"
+callsign: "K4MRA"
+website: "https://k4mra.club/"
+city: "Harrisonburg"
+region: "VA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k4mra.club; the site names the callsign"

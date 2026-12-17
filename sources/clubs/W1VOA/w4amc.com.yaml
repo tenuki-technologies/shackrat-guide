@@ -1,0 +1,10 @@
+name: "BRIGHT LEAF AMATEUR RADIO CLUB"
+callsign: "W1VOA"
+website: "https://w4amc.com/"
+city: "GREENVILLE"
+region: "NC"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w1voa.com; the site names the callsign"

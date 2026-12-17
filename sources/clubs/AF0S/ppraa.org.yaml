@@ -1,0 +1,10 @@
+name: "Pikes Peak Radio Amateur Association"
+callsign: "AF0S"
+website: "https://ppraa.org/"
+city: "Colorado Springs"
+region: "CO"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ppraa.org; the site names the callsign"

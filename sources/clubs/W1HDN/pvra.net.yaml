@@ -1,0 +1,10 @@
+name: "PIONEER VALLEY RADIO ASSN INC"
+callsign: "W1HDN"
+website: "https://pvra.net/"
+city: "MANCHESTER"
+region: "CT"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried pvra.net; the site names the callsign"

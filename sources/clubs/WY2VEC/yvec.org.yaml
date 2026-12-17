@@ -1,0 +1,10 @@
+name: "Young Volunteer Examiners Club"
+callsign: "WY2VEC"
+website: "https://www.yvec.org/"
+city: "Yonkers"
+region: "NY"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried yvec.org; the site names the callsign"

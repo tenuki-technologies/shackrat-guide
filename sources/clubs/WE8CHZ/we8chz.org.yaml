@@ -1,0 +1,10 @@
+name: "Michigan Radio Amateurs Technological Society"
+callsign: "WE8CHZ"
+website: "https://www.we8chz.org/"
+city: "Zeeland"
+region: "MI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried we8chz.org; the site names the callsign"

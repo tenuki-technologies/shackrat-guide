@@ -1,0 +1,10 @@
+name: "Catastrophic Amateur Tactical Squad"
+callsign: "KC4TS"
+website: "https://kc4ts.org/"
+city: "Chesterfield"
+region: "VA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried kc4ts.org; the site names the callsign"

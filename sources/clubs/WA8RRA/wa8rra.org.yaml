@@ -1,0 +1,10 @@
+name: "Riverside Radio Amateurs"
+callsign: "WA8RRA"
+website: "https://www.wa8rra.org/"
+city: "Saranac"
+region: "MI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wa8rra.org; the site names the callsign"

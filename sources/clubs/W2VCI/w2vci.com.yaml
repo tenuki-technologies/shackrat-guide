@@ -1,0 +1,10 @@
+name: "AMATEUR RADIO ASSN OF TONAWANDAS INC"
+callsign: "W2VCI"
+website: "https://www.w2vci.com/"
+city: "Tonawanda"
+region: "NY"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w2vci.com; the site names the callsign"

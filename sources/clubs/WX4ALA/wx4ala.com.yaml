@@ -1,0 +1,10 @@
+name: "NORTH ALABAMA DIGITAL GROUP"
+callsign: "WX4ALA"
+website: "https://wx4ala.com/"
+city: "HARVEST"
+region: "AL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wx4ala.com; the site names the callsign"

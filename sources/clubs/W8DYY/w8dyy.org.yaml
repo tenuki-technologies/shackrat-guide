@@ -1,0 +1,10 @@
+name: "MOUND AMATEUR RADIO ASSN INC"
+callsign: "W8DYY"
+website: "https://www.w8dyy.org/"
+city: "MIAMISBURG"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w8dyy.org; the site names the callsign"

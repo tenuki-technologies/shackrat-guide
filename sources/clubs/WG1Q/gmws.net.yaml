@@ -1,0 +1,10 @@
+name: "GREEN MOUNTAIN WIRELESS SOCIETY"
+callsign: "WG1Q"
+website: "https://www.gmws.net/"
+city: "Rutland"
+region: "VT"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried gmws.net; the site names the club's name"

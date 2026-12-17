@@ -1,0 +1,10 @@
+name: "WHITE MOUNTAIN AMATEUR RADIO CLUB"
+callsign: "W1MWV"
+website: "https://w1mwv.org/"
+city: "Conway"
+region: "NH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w1mwv.org; the site names the callsign"

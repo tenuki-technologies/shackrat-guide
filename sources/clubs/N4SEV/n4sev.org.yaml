@@ -1,0 +1,10 @@
+name: "LIMESTONE ARES"
+callsign: "N4SEV"
+website: "https://n4sev.org/"
+city: "ATHENS"
+region: "AL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n4sev.org; the site names the callsign"

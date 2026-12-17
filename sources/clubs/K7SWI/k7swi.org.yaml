@@ -1,0 +1,10 @@
+name: "Southwest Idaho Amateur Radio Club"
+callsign: "K7SWI"
+website: "https://k7swi.org/"
+city: "Nampa"
+region: "ID"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k7swi.org; the site names the callsign"

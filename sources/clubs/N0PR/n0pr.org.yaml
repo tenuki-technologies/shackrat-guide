@@ -1,0 +1,10 @@
+name: "MACON COUNTY AMATEUR RADIO CLUB"
+callsign: "N0PR"
+website: "https://n0pr.org/"
+city: "MACON"
+region: "MO"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n0pr.org; the site names the callsign"

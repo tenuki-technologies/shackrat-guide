@@ -1,0 +1,10 @@
+name: "PELICAN BAY AMATEUR RADIO CLUB"
+callsign: "KI7SFL"
+website: "https://pbarc.club/"
+city: "BROOKINGS"
+region: "OR"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried pbarc.club; the site names the club's name"

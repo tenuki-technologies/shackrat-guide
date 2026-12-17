@@ -1,0 +1,10 @@
+name: "Wayne County Amateur Radio Club"
+callsign: "W3ARO"
+website: "https://w3aro.org/"
+city: "White Mills"
+region: "PA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w3aro.org; the site names the callsign"

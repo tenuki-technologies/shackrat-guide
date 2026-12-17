@@ -1,0 +1,10 @@
+name: "NORTH RICHLAND HILLS ARC"
+callsign: "K5NRH"
+website: "https://k5nrh.com/"
+city: "NORTH RICHLAND HILLS"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k5nrh.com; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "Mendocino County Amateur Radio C S"
+callsign: "NC6MC"
+website: "https://mcarcs.org/doku.php?id=start"
+city: "Willits"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried mcarcs.org; the site names the callsign"

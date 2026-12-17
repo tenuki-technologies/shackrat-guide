@@ -1,0 +1,10 @@
+name: "READING RADIO CLUB INC"
+callsign: "W3BN"
+website: "https://w3bn.org/"
+city: "Blandon"
+region: "PA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w3bn.org; the site names the callsign"

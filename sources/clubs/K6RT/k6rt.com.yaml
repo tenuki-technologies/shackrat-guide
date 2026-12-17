@@ -1,0 +1,10 @@
+name: "RAINBOW RIDGE RADIO ASSOCIATION"
+callsign: "K6RT"
+website: "https://www.k6rt.com/"
+city: "CYPRESS"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k6rt.com; the site names the callsign"

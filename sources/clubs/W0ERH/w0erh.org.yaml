@@ -1,0 +1,10 @@
+name: "JOHNSON COUNTY RAD AMATEURS CLUB INC"
+callsign: "W0ERH"
+website: "https://www.w0erh.org/"
+city: "Mission"
+region: "KS"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w0erh.org; the site names the club's name"

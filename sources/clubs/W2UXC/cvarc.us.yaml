@@ -1,0 +1,10 @@
+name: "CHAMPLAIN VALLEY AMATEUR RADIO CLUB"
+callsign: "W2UXC"
+website: "https://www.cvarc.us/"
+city: "West Chazy"
+region: "NY"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried cvarc.us; the site names the callsign"

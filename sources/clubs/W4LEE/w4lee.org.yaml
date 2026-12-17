@@ -1,0 +1,10 @@
+name: "EAST ALABAMA AMATEUR RADIO CLUB"
+callsign: "W4LEE"
+website: "https://w4lee.org/"
+city: "Opelika"
+region: "AL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4lee.org; the site names the callsign"

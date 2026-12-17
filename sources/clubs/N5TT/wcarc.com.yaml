@@ -1,0 +1,10 @@
+name: "WILLIAMSON COUNTY AMATEUR RADIO CLUB"
+callsign: "N5TT"
+website: "https://www.wcarc.com/"
+city: "GEORGETOWN"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wcarc.com; the site names the callsign"

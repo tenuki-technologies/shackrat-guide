@@ -1,0 +1,10 @@
+name: "FAIR LAWN AMATEUR RADIO CLUB"
+callsign: "W2NPT"
+website: "https://flarc.net/"
+city: "Fairlawn"
+region: "NJ"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried flarc.net; the site names the club's name"

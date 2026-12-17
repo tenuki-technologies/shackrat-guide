@@ -1,0 +1,10 @@
+name: "MAGIC VALLEY AMATEUR RADIO CLUB"
+callsign: "K7MVA"
+website: "https://www.k7mva.org/repeaters.html"
+city: "Twin Falls"
+region: "ID"
+country: "US"
+found:
+  via: "coordinator-link"
+  on: "2026-10-12"
+  detail: "linked beside K7MVA on https://www.idahoarrl.info/repeaters2.html; the site names the callsign"

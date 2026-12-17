@@ -1,0 +1,10 @@
+name: "Amateur Radio League Of Lawrence County"
+callsign: "K3ACS"
+website: "https://k3acs.org/"
+city: "New Castle"
+region: "PA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k3acs.org; the site names the callsign"

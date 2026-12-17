@@ -1,0 +1,10 @@
+name: "DESERT CIRCLE AMATEUR RADIO CLUB"
+callsign: "NU7DE"
+website: "https://thecatdragdinn.org/NU7DE/"
+city: "TONOPAH"
+region: "AZ"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried nu7de.net; the site names the callsign"

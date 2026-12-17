@@ -1,0 +1,10 @@
+name: "OLE VIRGINIA HAMS AMATEUR RADIO CLUB INC"
+callsign: "W4OVH"
+website: "https://w4ovh.net/"
+city: "Manassas"
+region: "VA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4ovh.net; the site names the callsign"

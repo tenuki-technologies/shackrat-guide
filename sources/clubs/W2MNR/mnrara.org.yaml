@@ -1,0 +1,10 @@
+name: "METRO NORTH RAILROAD AMATEUR RADIO ASSOCIATION"
+callsign: "W2MNR"
+website: "https://mnrara.org/"
+city: "POUGHKEEPSIE"
+region: "NY"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried mnrara.org; the site names the club's name"

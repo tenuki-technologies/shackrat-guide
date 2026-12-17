@@ -1,0 +1,10 @@
+name: "TREATY CITY AMA RAD ASSOCIATION INC"
+callsign: "W8UMD"
+website: "https://tcara.club/"
+city: "Greenville"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried tcara.club; the site names the callsign"

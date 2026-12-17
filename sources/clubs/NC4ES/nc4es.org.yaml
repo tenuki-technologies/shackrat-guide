@@ -1,0 +1,10 @@
+name: "Eastern Healthcare Prepardness Coalition"
+callsign: "NC4ES"
+website: "https://www.nc4es.org/"
+city: "Greenville"
+region: "NC"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried nc4es.org; the site names the callsign"

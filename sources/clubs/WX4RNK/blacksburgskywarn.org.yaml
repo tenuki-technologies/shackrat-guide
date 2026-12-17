@@ -1,0 +1,10 @@
+name: "BLACKSBURG SKYWARN"
+callsign: "WX4RNK"
+website: "https://www.blacksburgskywarn.org"
+city: "BLACKSBURG"
+region: "VA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wx4rnk.org; the site names the callsign"

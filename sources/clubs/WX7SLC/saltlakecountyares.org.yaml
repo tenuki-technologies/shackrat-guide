@@ -1,0 +1,10 @@
+name: "SALT LAKE COUNTY ARES INC"
+callsign: "WX7SLC"
+website: "https://saltlakecountyares.org/"
+city: "Kearns"
+region: "UT"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried saltlakecountyares.org; the site names the club's name"

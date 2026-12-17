@@ -1,0 +1,10 @@
+name: "AERO AMATEUR RADIO CLUB"
+callsign: "W3PGA"
+website: "https://w3pga.net/"
+city: "Middle River"
+region: "MD"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w3pga.net; the site names the callsign"

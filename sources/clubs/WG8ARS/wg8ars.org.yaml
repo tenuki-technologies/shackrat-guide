@@ -1,0 +1,10 @@
+name: "Germantown Amateur Radio Society"
+callsign: "WG8ARS"
+website: "https://wg8ars.org/"
+city: "Germantown"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wg8ars.org; the site names the callsign"

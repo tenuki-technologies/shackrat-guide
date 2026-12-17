@@ -1,0 +1,10 @@
+name: "Skagit Amateur Radio Emergency Comm Club"
+callsign: "KI7CPC"
+website: "https://sarecc.org/"
+city: "Anacortes"
+region: "WA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried sarecc.org; the site names the club's name"

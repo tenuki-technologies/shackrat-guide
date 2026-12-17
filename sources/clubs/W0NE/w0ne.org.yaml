@@ -1,0 +1,10 @@
+name: "WINONA AMATEUR RADIO CLUB"
+callsign: "W0NE"
+website: "https://w0ne.org/"
+city: "Winona"
+region: "MN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w0ne.org; the site names the callsign"

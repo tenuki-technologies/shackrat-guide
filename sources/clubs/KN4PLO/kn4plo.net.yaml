@@ -1,0 +1,10 @@
+name: "West Georgia EmComm"
+callsign: "KN4PLO"
+website: "https://kn4plo.net/"
+city: "Carrollton"
+region: "GA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried kn4plo.org; the site names the callsign"

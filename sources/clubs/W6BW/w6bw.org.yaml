@@ -1,0 +1,10 @@
+name: "MOUNTAIN AMATEUR RADIO CLUB"
+callsign: "W6BW"
+website: "https://w6bw.org/"
+city: "Oakhurst"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w6bw.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "SONOMA COUNTY RADIO AMATEURS, INC."
+callsign: "W6SON"
+website: "https://sonomacountyradioamateurs.com/"
+city: "Santa Rosa"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried sonomacountyradioamateurs.com; the site names the club's name"

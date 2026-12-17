@@ -1,0 +1,10 @@
+name: "Jim Bell Wireless Association"
+callsign: "K4TNS"
+website: "https://www.k4tns.com/"
+city: "Greenville"
+region: "AL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k4tns.com; the site names the callsign"

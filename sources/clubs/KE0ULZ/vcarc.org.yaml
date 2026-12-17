@@ -1,0 +1,10 @@
+name: "VALLEY CENTER AMATEUR RADIO CLUB"
+callsign: "KE0ULZ"
+website: "https://www.vcarc.org"
+city: "VALLEY CENTER"
+region: "KS"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried vcarc.org; the site names the club's name"

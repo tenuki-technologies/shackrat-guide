@@ -1,0 +1,10 @@
+name: "VALENCIA COUNTY AMATEUR RADIO ASSN"
+callsign: "KC5OUR"
+website: "https://kc5our.com/wordpress/"
+city: "Peralta"
+region: "NM"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried kc5our.com; the site names the callsign"

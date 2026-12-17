@@ -1,0 +1,10 @@
+name: "GRAYSON COUNTY AMATEUR RADIO CLUB"
+callsign: "K5GCC"
+website: "https://graysoncountyarc.org/"
+city: "Sherman"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k5gcc.org; the site names the club's name"

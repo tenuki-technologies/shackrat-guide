@@ -1,0 +1,10 @@
+name: "Midland Amateur Radio CLUB"
+callsign: "W5QGG"
+website: "https://w5qgg.org/wp/"
+city: "Midland"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w5qgg.org; the site names the callsign"

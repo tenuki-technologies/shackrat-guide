@@ -1,0 +1,10 @@
+name: "Alhambra High School Amateur Radio Club"
+callsign: "W7AHS"
+website: "https://www.ahsarc.org/"
+city: "Phoenix"
+region: "AZ"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried www.ahsarc.org; the site names the callsign"

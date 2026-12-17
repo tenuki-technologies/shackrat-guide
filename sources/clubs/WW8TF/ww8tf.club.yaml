@@ -1,0 +1,10 @@
+name: "Wayne Technical Fanatics"
+callsign: "WW8TF"
+website: "https://ww8tf.club/"
+city: "Rittman"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ww8tf.club; the site names the callsign"

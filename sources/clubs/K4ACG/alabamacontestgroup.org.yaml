@@ -1,0 +1,10 @@
+name: "Alabama Contest Group"
+callsign: "K4ACG"
+website: "https://alabamacontestgroup.org/"
+city: "Rogersville"
+region: "AL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried alabamacontestgroup.org; the site names the callsign"

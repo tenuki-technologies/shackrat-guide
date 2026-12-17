@@ -1,0 +1,10 @@
+name: "Tadmuck Swamp VHF Society"
+callsign: "W4RI"
+website: "https://www.w4ri.com/"
+city: "Venice"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4ri.com; the site names the callsign"

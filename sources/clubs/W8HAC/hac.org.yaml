@@ -1,0 +1,10 @@
+name: "HAMFEST ASSOCIATION OF CLEVELAND INC"
+callsign: "W8HAC"
+website: "https://www.hac.org/"
+city: "Cleveland"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried hac.org; the site names the club's name"

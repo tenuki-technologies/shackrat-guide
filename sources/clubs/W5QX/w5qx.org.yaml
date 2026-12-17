@@ -1,0 +1,10 @@
+name: "SAN ANGELO AMATEUR RADIO CLUB"
+callsign: "W5QX"
+website: "https://www.w5qx.org/"
+city: "SAN ANGELO"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w5qx.org; the site names the callsign"

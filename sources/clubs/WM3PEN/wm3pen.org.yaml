@@ -1,0 +1,10 @@
+name: "HOLMESBURG AMATEUR RADIO CLUB"
+callsign: "WM3PEN"
+website: "https://wm3pen.org/"
+city: "PHILADELPHIA"
+region: "PA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wm3pen.org; the site names the callsign"

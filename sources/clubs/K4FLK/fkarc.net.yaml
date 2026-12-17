@@ -1,0 +1,10 @@
+name: "FLORIDA KEYS AMATEUR RADIO CLUB"
+callsign: "K4FLK"
+website: "https://fkarc.net/"
+city: "KEY WEST"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried fkarc.net; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "CARNEGIE TECH RADIO CLUB"
+callsign: "W3VC"
+website: "https://w3vc.org/"
+city: "Pittsburgh"
+region: "PA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w3vc.org; the site names the callsign"

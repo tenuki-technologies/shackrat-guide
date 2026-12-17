@@ -1,0 +1,10 @@
+name: "NEW JERSEY REPEATER ASSOCIATION"
+callsign: "W2NJR"
+website: "https://w2njr.net/"
+city: "Manahawkin"
+region: "NJ"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w2njr.net; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "GREAT FALLS AREA AMATEUR RADIO CLB"
+callsign: "W7ECA"
+website: "https://www.w7eca.org/"
+city: "GREAT FALLS"
+region: "MT"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w7eca.org; the site names the callsign"

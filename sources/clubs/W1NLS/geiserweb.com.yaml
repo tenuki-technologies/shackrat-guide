@@ -1,0 +1,10 @@
+name: "Nantucket Lightship Amateur Radio Club"
+callsign: "W1NLS"
+website: "http://www.geiserweb.com/W1NLS/"
+city: "Tewksbury"
+region: "MA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w1nls.com; the site names the callsign"

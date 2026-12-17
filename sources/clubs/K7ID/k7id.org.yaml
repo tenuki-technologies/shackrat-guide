@@ -1,0 +1,10 @@
+name: "KOOTENAI AMATEUR RADIO SOCIETY"
+callsign: "K7ID"
+website: "https://k7id.org/"
+city: "HAYDEN"
+region: "ID"
+country: "US"
+found:
+  via: "coordinator-link"
+  on: "2026-10-12"
+  detail: "linked beside K7ID on https://www.idahoarrl.info/repeaters2.html; the site does not name the callsign"

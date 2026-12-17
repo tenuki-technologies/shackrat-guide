@@ -1,0 +1,10 @@
+name: "CENTRALIA WIRELESS ASSN INC"
+callsign: "W9CWA"
+website: "https://cwa.w9cwa.net/"
+city: "Centralia"
+region: "IL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w9cwa.net; the site names the callsign"

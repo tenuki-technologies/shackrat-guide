@@ -1,0 +1,10 @@
+name: "FALCON (Fellowship Of Amateurs Linking Counties Over Networks)"
+callsign: "KG5A"
+website: "https://kg5a.us/"
+city: "Somerville"
+region: "TN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried kg5a.us; the site names the callsign"

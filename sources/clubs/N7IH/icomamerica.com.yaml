@@ -1,0 +1,10 @@
+name: "ICOM AMERICA INC"
+callsign: "N7IH"
+website: "https://icomamerica.com/"
+city: "Kirkland"
+region: "WA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried icomamerica.com; the site names the club's name"

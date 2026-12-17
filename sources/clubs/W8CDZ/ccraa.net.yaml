@@ -1,0 +1,10 @@
+name: "COPPER COUNTRY RADIO AMAT ASSN"
+callsign: "W8CDZ"
+website: "https://ccraa.net/"
+city: "Dollar Bay"
+region: "MI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ccraa.net; the site names the callsign"

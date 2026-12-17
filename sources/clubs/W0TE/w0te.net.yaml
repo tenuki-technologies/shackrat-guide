@@ -1,0 +1,10 @@
+name: "CLAY COUNTY AMATEUR RADIO CLUB"
+callsign: "W0TE"
+website: "https://www.w0te.net/"
+city: "Kansas City"
+region: "MO"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w0te.net; the site names the callsign"

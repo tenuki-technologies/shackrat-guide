@@ -1,0 +1,10 @@
+name: "RIM COUNTRY AMATEUR RADIO CLUB"
+callsign: "W7RIM"
+website: "https://w7rim.com/"
+city: "OVERGAARD"
+region: "AZ"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w7rim.com; the site names the callsign"

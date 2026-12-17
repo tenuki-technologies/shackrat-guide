@@ -1,0 +1,10 @@
+name: "RENSSELAER COUNTY ARES/RACES AMATEUR RADIO ASSOCIATION"
+callsign: "K2REN"
+website: "https://k2ren.com/"
+city: "Troy"
+region: "NY"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k2ren.com; the site names the club's name"

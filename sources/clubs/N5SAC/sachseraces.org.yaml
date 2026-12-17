@@ -1,0 +1,10 @@
+name: "ARES RACES Of Sachse Dallas County"
+callsign: "N5SAC"
+website: "https://www.sachseraces.org/"
+city: "Sachse"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n5sac.org; the site names the callsign"

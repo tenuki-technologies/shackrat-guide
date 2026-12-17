@@ -1,0 +1,10 @@
+name: "TRI-LAKES AMATEUR RADIO CLUB"
+callsign: "W0TRI"
+website: "https://bransonarc.com/"
+city: "BRANSON"
+region: "MO"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w0tri.com; the site names the club's name"

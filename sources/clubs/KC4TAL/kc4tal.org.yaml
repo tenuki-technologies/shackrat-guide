@@ -1,0 +1,10 @@
+name: "American Legion Post 289 Amateur Radio Club"
+callsign: "KC4TAL"
+website: "https://kc4tal.org/"
+city: "Clarksville"
+region: "TN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried kc4tal.org; the site names the callsign"

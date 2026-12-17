@@ -1,0 +1,10 @@
+name: "BAINBRIDGE ISLAND AMATEUR RADIO CLUB"
+callsign: "W7NPC"
+website: "https://www.w7npc.org/"
+city: "Bainbridge Island"
+region: "WA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w7npc.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "TITUSVILLE AMATEUR RADIO CLUB"
+callsign: "K4KSC"
+website: "https://k4ksc.com/"
+city: "Titusville"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k4ksc.com; the site names the callsign"

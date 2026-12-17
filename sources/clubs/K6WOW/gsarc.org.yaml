@@ -1,0 +1,10 @@
+name: "GOLDEN STATE AMATEUR RADIO CLUB"
+callsign: "K6WOW"
+website: "https://www.gsarc.org/"
+city: "LA MIRADA"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried www.gsarc.org; the site names the club's name"

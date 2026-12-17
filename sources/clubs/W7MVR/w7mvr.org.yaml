@@ -1,0 +1,10 @@
+name: "MOAPA VALLEY AMATEUR RADIO CLUB"
+callsign: "W7MVR"
+website: "https://w7mvr.org/"
+city: "LOGANDALE"
+region: "NV"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w7mvr.org; the site names the callsign"

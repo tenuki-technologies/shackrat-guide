@@ -1,0 +1,10 @@
+name: "EMERGENCY COMMUNICATIONS ASSN OF ST CHARLES"
+callsign: "W0ECA"
+website: "https://w0eca.org/"
+city: "Saint Peters"
+region: "MO"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w0eca.org; the site names the callsign"

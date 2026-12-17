@@ -1,0 +1,10 @@
+name: "ASAODA FAMILY HAM CLUB"
+callsign: "N2RJ"
+website: "https://www.n2rj.com/"
+city: "DEERFIELD BEACH"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n2rj.com; the site names the callsign"

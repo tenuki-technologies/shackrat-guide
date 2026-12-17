@@ -1,0 +1,10 @@
+name: "NWS Gray Skywarn Amateur Radio Club"
+callsign: "WX1GYX"
+website: "https://wx1gyx.net/"
+city: "Portland"
+region: "ME"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wx1gyx.net; the site names the callsign"

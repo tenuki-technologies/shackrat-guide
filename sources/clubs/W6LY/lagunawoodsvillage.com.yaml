@@ -1,0 +1,10 @@
+name: "LAGUNA WOODS AMATEUR RADIO CLUB"
+callsign: "W6LY"
+website: "https://lagunawoodsvillage.com/amenities/clubs/radio-club-amateur/"
+city: "Laguna Woods"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w6ly.org; the site names the callsign"

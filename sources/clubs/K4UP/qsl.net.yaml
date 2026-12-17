@@ -1,0 +1,10 @@
+name: "Castalia Island DX Association"
+callsign: "K4UP"
+website: "http://www.qsl.net/w4rmt/"
+city: "Castalia"
+region: "NC"
+country: "US"
+found:
+  via: "club-link"
+  on: "2026-10-16"
+  detail: "linked from https://www.ncarrl.org/clubs/index.html as \"Rocky Mount Amateur Telecommunications Association/Castalia Island DX Association - W4RMT\"; it redirects to https://www.qsl.net/w4rmt/; the site names the callsign"

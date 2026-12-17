@@ -1,0 +1,10 @@
+name: "KLAMATH BASIN AMATEUR RADIO ASSOCIATION"
+callsign: "W7VW"
+website: "https://w7vw.org/"
+city: "Klamath Falls"
+region: "OR"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w7vw.org; the site names the callsign"

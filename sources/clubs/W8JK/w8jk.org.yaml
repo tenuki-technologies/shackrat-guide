@@ -1,0 +1,10 @@
+name: "John D Kraus Memorial Amateur Radio Club"
+callsign: "W8JK"
+website: "https://w8jk.org/"
+city: "Delaware"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w8jk.org; the site names the callsign"

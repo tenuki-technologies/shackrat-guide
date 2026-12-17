@@ -1,0 +1,10 @@
+name: "UPPER LAKE LIVINGSTON WIRELESS ASSOCIATION"
+callsign: "W5LWA"
+website: "https://www.ullwa.com/"
+city: "Livingston"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ullwa.com; the site names the callsign"

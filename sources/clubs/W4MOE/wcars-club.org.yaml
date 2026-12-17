@@ -1,0 +1,10 @@
+name: "Western Carolina Amateur Radio Society"
+callsign: "W4MOE"
+website: "https://wcars-club.org/"
+city: "Asheville"
+region: "NC"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wcars.club; the site names the club's name"

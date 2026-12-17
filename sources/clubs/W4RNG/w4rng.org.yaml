@@ -1,0 +1,10 @@
+name: "JACKSONVILLE RANGE ASSOCIATION INC"
+callsign: "W4RNG"
+website: "https://w4rng.org/"
+city: "Jacksonville"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4rng.org; the site names the callsign"

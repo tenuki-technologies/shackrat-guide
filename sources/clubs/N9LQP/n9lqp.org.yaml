@@ -1,0 +1,10 @@
+name: "AMATEUR RADIO OF DECATUR COUNTY INC"
+callsign: "N9LQP"
+website: "https://n9lqp.org/"
+city: "Greensburg"
+region: "IN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n9lqp.org; the site names the callsign"

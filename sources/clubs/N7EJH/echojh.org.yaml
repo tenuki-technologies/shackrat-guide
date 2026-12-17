@@ -1,0 +1,10 @@
+name: "Emergency Communications Ham Operators Jackson Hole"
+callsign: "N7EJH"
+website: "https://echojh.org/"
+city: "Jackson"
+region: "WY"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried echojh.org; the site names the callsign"

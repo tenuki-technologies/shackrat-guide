@@ -1,0 +1,10 @@
+name: "Lake Region Amateur Radio Club"
+callsign: "K0QIK"
+website: "https://www.k0qik.net/"
+city: "Fergus Falls"
+region: "MN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k0qik.net; the site names the callsign"

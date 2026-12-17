@@ -1,0 +1,10 @@
+name: "WISCONSIN VALLEY RADIO ASSN INC"
+callsign: "W9SM"
+website: "https://wvra.club/"
+city: "SCHOFIELD"
+region: "WI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wvra.club; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "WALKER COUNTY AMATEUR RADIO GROUP"
+callsign: "W5HVL"
+website: "https://wcarg.org/"
+city: "New Waverly"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wcarg.org; the site names the club's name"

@@ -1,0 +1,10 @@
+name: "ATLANTA RADIO CLUB INC"
+callsign: "W4DOC"
+website: "https://www.atlantaradioclub.org/"
+city: "Atlanta"
+region: "GA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4doc.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "Colorado Traffic League"
+callsign: "K0NTS"
+website: "https://k0nts.org/"
+city: "Evergreen"
+region: "CO"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k0nts.org; the site names the club's name"

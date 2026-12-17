@@ -1,0 +1,10 @@
+name: "ISLIP REPEATER GROUP"
+callsign: "K2IRG"
+website: "https://k2irg.com/"
+city: "West Islip"
+region: "NY"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k2irg.com; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "BEAUMONT AMATEUR RADIO CLUB"
+callsign: "W5RIN"
+website: "https://qsl.net/w5rin/"
+city: "Beaumont"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w5rin.com; the site names the callsign"

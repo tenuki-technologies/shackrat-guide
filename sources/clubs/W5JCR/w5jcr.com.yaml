@@ -1,0 +1,10 @@
+name: "JOHNSON COUNTY AMATEUR RADIO CLUB"
+callsign: "W5JCR"
+website: "https://www.w5jcr.com/"
+city: "CLEBURNE"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w5jcr.com; the site names the callsign"

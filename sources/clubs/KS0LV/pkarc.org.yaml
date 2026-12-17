@@ -1,0 +1,10 @@
+name: "PILOT KNOB AMATEUR RADIO CLUB"
+callsign: "KS0LV"
+website: "https://pkarc.org/"
+city: "LEAVENWORTH"
+region: "KS"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried pkarc.org; the site names the club's name"

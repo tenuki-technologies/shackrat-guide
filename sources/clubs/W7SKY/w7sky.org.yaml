@@ -1,0 +1,10 @@
+name: "SKY VALLEY AMATEUR RADIO CLUB"
+callsign: "W7SKY"
+website: "https://www.w7sky.org/"
+city: "Sultan"
+region: "WA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w7sky.org; the site names the club's name"

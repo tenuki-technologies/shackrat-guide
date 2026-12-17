@@ -1,0 +1,10 @@
+name: "Barnstable Amateur Radio Club"
+callsign: "W1MA"
+website: "https://www.barnstablearc.org/?q=station-w1ma"
+city: "South Dennis"
+region: "MA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w1ma.org; the site names the callsign"

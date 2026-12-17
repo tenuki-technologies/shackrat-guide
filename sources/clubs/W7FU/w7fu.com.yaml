@@ -1,0 +1,10 @@
+name: "ROSEBUD RADIO CLUB"
+callsign: "W7FU"
+website: "https://w7fu.com/"
+city: "MANCHESTER"
+region: "MI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w7fu.com; the site names the callsign"

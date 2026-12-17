@@ -1,0 +1,10 @@
+name: "Blue Mountain Amateur Radio Club"
+callsign: "W7WF"
+website: "https://bmarc.org/"
+city: "Enterprise"
+region: "OR"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried bmarc.org; the site names the club's name"

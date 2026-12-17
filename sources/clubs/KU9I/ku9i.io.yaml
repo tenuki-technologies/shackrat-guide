@@ -1,0 +1,10 @@
+name: "Ivy Tech Northeast Amateur Radio Club"
+callsign: "KU9I"
+website: "https://ku9i.io/"
+city: "Fort Wayne"
+region: "IN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ku9i.io; the site names the callsign"

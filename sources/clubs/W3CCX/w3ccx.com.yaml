@@ -1,0 +1,10 @@
+name: "MT AIRY VHF RADIO CLUB INC"
+callsign: "W3CCX"
+website: "https://w3ccx.com/"
+city: "Roslyn"
+region: "PA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w3ccx.com; the site names the club's name"

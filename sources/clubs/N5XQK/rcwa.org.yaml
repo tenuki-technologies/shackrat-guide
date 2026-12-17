@@ -1,0 +1,10 @@
+name: "ROGERS COUNTY WIRELESS ASSOCIATION INC"
+callsign: "N5XQK"
+website: "https://www.rcwa.org/"
+city: "Claremore"
+region: "OK"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried rcwa.org; the site names the callsign"

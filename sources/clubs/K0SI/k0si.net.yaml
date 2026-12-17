@@ -1,0 +1,10 @@
+name: "CENTRAL MISSOURI RADIO ASSOCIATION"
+callsign: "K0SI"
+website: "https://k0si.net/"
+city: "Columbia"
+region: "MO"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k0si.net; the site names the callsign"

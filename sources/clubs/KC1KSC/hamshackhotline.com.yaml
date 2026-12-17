@@ -1,0 +1,10 @@
+name: "Hamshack Hotline"
+callsign: "KC1KSC"
+website: "https://hamshackhotline.com/"
+city: "Tiverton"
+region: "RI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried hamshackhotline.com; the site names the club's name"

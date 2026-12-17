@@ -1,0 +1,10 @@
+name: "Lookout Mountain Amateur Radio Club"
+callsign: "KR4GXS"
+website: "https://lmarc.net/club/"
+city: "Lookout Mountain"
+region: "GA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried lmarc.net; the site names the callsign"

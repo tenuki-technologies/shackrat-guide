@@ -1,0 +1,10 @@
+name: "PEORIA AREA AMATEUR RADIO CLUB INC"
+callsign: "W9UVI"
+website: "https://www.w9uvi.net/"
+city: "Peoria"
+region: "IL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w9uvi.com; the site names the callsign"

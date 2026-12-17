@@ -1,0 +1,10 @@
+name: "NORTH BAY AMATEUR RADIO ASSOCIATION"
+callsign: "K6LI"
+website: "https://wp.nbara.org/"
+city: "VALLEJO"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried nbara.org; the site names the callsign"

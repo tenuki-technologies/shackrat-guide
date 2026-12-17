@@ -1,0 +1,10 @@
+name: "Spark To Space Amateur Radio Group"
+callsign: "K3DTS"
+website: "https://k3dts.com/"
+city: "West Chester"
+region: "PA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k3dts.com; the site names the club's name"

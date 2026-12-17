@@ -1,0 +1,10 @@
+name: "WEST VIRGINIA AMATEUR RADIO INC"
+callsign: "WV8AR"
+website: "https://www.wv8ar.com/"
+city: "Hurricane"
+region: "WV"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wv8ar.com; the site names the callsign"

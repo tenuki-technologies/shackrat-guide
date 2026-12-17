@@ -1,0 +1,10 @@
+name: "Gulf Coast Contest Club"
+callsign: "NE2CC"
+website: "https://gulfcoastcontestclub.org/"
+city: "Redington Beach"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried gulfcoastcontestclub.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "Cherokee Amateur Radio Emergency Services"
+callsign: "WX4SC"
+website: "https://wx4sc.org/"
+city: "Gaffney"
+region: "SC"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wx4sc.org; the site names the club's name"

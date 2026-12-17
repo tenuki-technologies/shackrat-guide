@@ -1,0 +1,10 @@
+name: "Dstar Users"
+callsign: "W3VG"
+website: "https://w3vg.com/"
+city: "Bradford"
+region: "PA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w3vg.com; the site names the callsign"

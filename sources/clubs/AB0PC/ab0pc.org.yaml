@@ -1,0 +1,10 @@
+name: "PARK COUNTY RADIO CLUB INC"
+callsign: "AB0PC"
+website: "https://ab0pc.org/"
+city: "BAILEY"
+region: "CO"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ab0pc.org; the site names the callsign"

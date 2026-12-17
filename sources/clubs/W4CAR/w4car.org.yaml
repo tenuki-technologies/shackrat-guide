@@ -1,0 +1,10 @@
+name: "CHESAPEAKE AMATEUR RADIO SERVICE INC"
+callsign: "W4CAR"
+website: "https://www.w4car.org/"
+city: "Chesapeake"
+region: "VA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4car.org; the site names the callsign"

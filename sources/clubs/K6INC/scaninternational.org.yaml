@@ -1,0 +1,10 @@
+name: "SCAN INTERNATIONAL"
+callsign: "K6INC"
+website: "https://www.scaninternational.org/"
+city: "ELK GROVE"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried scaninternational.org; the site names the club's name"

@@ -1,0 +1,10 @@
+name: "BOCA RATON AMATEUR RADIO ASSOCIATION INC"
+callsign: "N4BRF"
+website: "https://n4brf.com/"
+city: "Boca Raton"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n4brf.com; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "York County Emergency Communications Team"
+callsign: "K1YEM"
+website: "https://k1yem.com/"
+city: "Alfred"
+region: "ME"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k1yem.com; the site names the callsign"

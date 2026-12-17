@@ -1,0 +1,10 @@
+name: "WILMINGTON VHF ASSOCIATION INC"
+callsign: "N4ILM"
+website: "http://www.n4ilm.org"
+city: "WILMINGTON"
+region: "NC"
+country: "US"
+found:
+  via: "club-link"
+  on: "2026-10-16"
+  detail: "linked from https://www.ncarrl.org/clubs/index.html as \"Wilmington VHF Association\"; it redirects to https://www.n4ilm.org/; the site names the callsign"

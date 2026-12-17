@@ -1,0 +1,10 @@
+name: "FELLOWSHIP OF ENTHUSIASTS FOR AMATEUR RADIO"
+callsign: "WA7SJI"
+website: "https://www.wa7sji.org/"
+city: "Friday Harbor"
+region: "WA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wa7sji.org; the site names the callsign"

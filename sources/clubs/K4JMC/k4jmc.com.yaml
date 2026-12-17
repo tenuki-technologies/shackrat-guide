@@ -1,0 +1,10 @@
+name: "GADSDEN AMATEUR RADIO CLUB"
+callsign: "K4JMC"
+website: "https://k4jmc.com/"
+city: "Gadsden"
+region: "AL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k4jmc.com; the site names the callsign"

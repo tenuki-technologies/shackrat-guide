@@ -1,0 +1,10 @@
+name: "California City Amateur Radio Club"
+callsign: "KE6RN"
+website: "https://ke6rn.com/"
+city: "California City"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ke6rn.com; the site names the club's name"

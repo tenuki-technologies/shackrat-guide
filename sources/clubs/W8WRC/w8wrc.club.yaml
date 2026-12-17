@@ -1,0 +1,10 @@
+name: "WESTERN RESERVE AMATEUR RADIO CLUB"
+callsign: "W8WRC"
+website: "https://www.w8wrc.club/"
+city: "Youngstown"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w8wrc.club; the site names the club's name"

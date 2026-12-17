@@ -1,0 +1,10 @@
+name: "SAGUARO AMATEUR REMOTE BASE ASSOCIATION"
+callsign: "N7CI"
+website: "https://sarba.org/"
+city: "PHOENIX"
+region: "AZ"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried sarba.org; the site names the club's name"

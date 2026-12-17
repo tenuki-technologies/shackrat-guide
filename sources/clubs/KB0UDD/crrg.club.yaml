@@ -1,0 +1,10 @@
+name: "CASTLE ROCK REPEATER GROUP INC"
+callsign: "KB0UDD"
+website: "https://crrg.club/"
+city: "Aurora"
+region: "CO"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried crrg.club; the site names the club's name"

@@ -1,0 +1,10 @@
+name: "Pender AUXCOMM"
+callsign: "AG4PC"
+website: "https://www.penderauxcomm.org/"
+city: "Wilmington"
+region: "NC"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried penderauxcomm.org; the site names the club's name"

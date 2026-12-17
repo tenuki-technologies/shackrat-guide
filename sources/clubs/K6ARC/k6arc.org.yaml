@@ -1,0 +1,10 @@
+name: "AMADOR COUNTY AMATEUR RADIO CLUB"
+callsign: "K6ARC"
+website: "https://k6arc.org/"
+city: "PINE GROVE"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k6arc.org; the site names the callsign"

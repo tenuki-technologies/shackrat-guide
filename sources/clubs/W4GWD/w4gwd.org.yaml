@@ -1,0 +1,10 @@
+name: "GREENWOOD AMATEUR RADIO SOCIETY INC"
+callsign: "W4GWD"
+website: "https://w4gwd.org/"
+city: "Greenwood"
+region: "SC"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4gwd.org; the site names the callsign"

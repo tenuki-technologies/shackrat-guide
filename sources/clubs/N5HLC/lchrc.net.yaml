@@ -1,0 +1,10 @@
+name: "Leon County Ham Radio Club"
+callsign: "N5HLC"
+website: "https://lchrc.net/"
+city: "Centerville"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried lchrc.net; the site names the club's name"

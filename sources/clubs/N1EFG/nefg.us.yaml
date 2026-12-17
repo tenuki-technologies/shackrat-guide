@@ -1,0 +1,10 @@
+name: "New England Fusion Group"
+callsign: "N1EFG"
+website: "https://nefg.us/"
+city: "Hudson"
+region: "NH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried nefg.us; the site names the callsign"

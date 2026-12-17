@@ -1,0 +1,10 @@
+name: "STEEL CITY AMATEUR RADIO CLUB INC"
+callsign: "W3KWH"
+website: "https://w3kwh.com/"
+city: "Carnegie"
+region: "PA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w3kwh.com; the site names the club's name"

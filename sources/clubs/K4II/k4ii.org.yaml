@@ -1,0 +1,10 @@
+name: "SPARTANBURG AMATEUR RADIO CLUB INC"
+callsign: "K4II"
+website: "https://k4ii.org/"
+city: "Spartanburg"
+region: "SC"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k4ii.org; the site names the callsign"

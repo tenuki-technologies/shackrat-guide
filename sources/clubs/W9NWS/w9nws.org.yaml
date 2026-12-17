@@ -1,0 +1,10 @@
+name: "CENTRAL INDIANA SKYWARN CLUB"
+callsign: "W9NWS"
+website: "https://w9nws.org/"
+city: "Brownsburg"
+region: "IN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w9nws.org; the site names the club's name"

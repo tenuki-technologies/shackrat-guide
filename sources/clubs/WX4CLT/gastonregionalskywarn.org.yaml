@@ -1,0 +1,10 @@
+name: "Gaston Regional Skywarn Group"
+callsign: "WX4CLT"
+website: "https://www.gastonregionalskywarn.org/"
+city: "Mcadenville"
+region: "NC"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wx4clt.org; the site names the callsign"

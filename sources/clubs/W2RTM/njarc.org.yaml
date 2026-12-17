@@ -1,0 +1,10 @@
+name: "New Jersey Antique Radio Club"
+callsign: "W2RTM"
+website: "https://njarc.org/"
+city: "Wall"
+region: "NJ"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried njarc.org; the site names the club's name"

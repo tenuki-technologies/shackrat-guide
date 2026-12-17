@@ -1,0 +1,10 @@
+name: "BIG RAPIDS AREA AMATEUR RADIO CLUB"
+callsign: "N8OE"
+website: "https://braarc.net/"
+city: "Paris"
+region: "MI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried braarc.net; the site names the club's name"

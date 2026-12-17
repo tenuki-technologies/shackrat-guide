@@ -1,0 +1,10 @@
+name: "BIRMINGHAM AMATEUR RADIO CLUB"
+callsign: "W4CUE"
+website: "https://w4cue.com/"
+city: "BIRMINGHAM"
+region: "AL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4cue.com; the site names the callsign"

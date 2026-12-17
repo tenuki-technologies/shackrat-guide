@@ -1,0 +1,10 @@
+name: "Tahlequah Amateur Radio Club"
+callsign: "N5ROX"
+website: "https://w5ias.com/"
+city: "Tahlequah"
+region: "OK"
+country: "US"
+found:
+  via: "coordinator-link"
+  on: "2026-10-12"
+  detail: "linked beside N5ROX on https://oklahomarepeatersociety.org/ORSIFreqs.html; the site does not name the callsign"

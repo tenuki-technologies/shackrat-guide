@@ -1,0 +1,10 @@
+name: "LAKE AMATEUR RADIO ASSOCIATION"
+callsign: "K4FC"
+website: "https://k4fc.org/"
+city: "Leesburg"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k4fc.org; the site names the callsign"

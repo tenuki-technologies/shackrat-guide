@@ -1,0 +1,10 @@
+name: "LINCOLN COUNTY AMATEUR RADIO CLUB"
+callsign: "N7OY"
+website: "https://n7oy.org/"
+city: "Newport"
+region: "OR"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n7oy.org; the site names the callsign"

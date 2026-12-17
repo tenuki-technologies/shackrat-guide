@@ -1,0 +1,10 @@
+name: "Franklin Amateur Radio Club"
+callsign: "KF4RC"
+website: "https://kf4rc.org/"
+city: "Franklin"
+region: "NC"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried kf4rc.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "YAKIMA AMATEUR RADIO CLUB"
+callsign: "W7AQ"
+website: "https://www.w7aq.com/"
+city: "Yakima"
+region: "WA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w7aq.org; the site names the callsign"

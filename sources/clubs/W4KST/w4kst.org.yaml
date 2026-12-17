@@ -1,0 +1,10 @@
+name: "KENNESAW STATE UNIVERSITY AMATEUR RADIO CLUB"
+callsign: "W4KST"
+website: "https://w4kst.org/"
+city: "Marietta"
+region: "GA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4kst.org; the site names the callsign"

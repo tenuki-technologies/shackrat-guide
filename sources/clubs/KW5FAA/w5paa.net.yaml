@@ -1,0 +1,10 @@
+name: "Aeronautical Center FAA"
+callsign: "KW5FAA"
+website: "https://w5paa.net/"
+city: "Yukon"
+region: "OK"
+country: "US"
+found:
+  via: "coordinator-link"
+  on: "2026-10-12"
+  detail: "linked beside KW5FAA on https://oklahomarepeatersociety.org/ORSIFreqs.html; the site does not name the callsign"

@@ -1,0 +1,10 @@
+name: "BROKEN ARROW AMATEUR RADIO CLUB INC"
+callsign: "W5DRZ"
+website: "https://w5drz.org/"
+city: "Broken Arrow"
+region: "OK"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w5drz.org; the site names the callsign"

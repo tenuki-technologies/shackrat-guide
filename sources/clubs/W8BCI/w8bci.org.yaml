@@ -1,0 +1,10 @@
+name: "LANSING CIVIL DEFENSE REPEATER ASSOCIATION"
+callsign: "W8BCI"
+website: "https://w8bci.org/"
+city: "East Lansing"
+region: "MI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w8bci.org; the site names the club's name"

@@ -1,0 +1,10 @@
+name: "RPI AMATEUR RADIO CLUB"
+callsign: "W2SZ"
+website: "https://w2sz.org/"
+city: "Troy"
+region: "NY"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w2sz.org; the site names the callsign"

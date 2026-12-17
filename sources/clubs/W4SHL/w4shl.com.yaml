@@ -1,0 +1,10 @@
+name: "SHELBY COUNTY AMATEUR RAD CLUB"
+callsign: "W4SHL"
+website: "https://w4shl.com/"
+city: "Alabaster"
+region: "AL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4shl.com; the site names the club's name"

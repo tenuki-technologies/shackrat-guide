@@ -1,0 +1,10 @@
+name: "Musselshell Amateur Radio Club"
+callsign: "KF7ELT"
+website: "https://kf7elt.org/"
+city: "Roundup"
+region: "MT"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried kf7elt.org; the site names the callsign"

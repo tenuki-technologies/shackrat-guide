@@ -1,0 +1,10 @@
+name: "Acton-Agua Dulce Amateur Radio Club"
+callsign: "KK6MTQ"
+website: "https://aadarc.org/"
+city: "Acton"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried aadarc.org; the site names the callsign"

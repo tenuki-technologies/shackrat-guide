@@ -1,0 +1,10 @@
+name: "PALO ALTO AMATEUR RADIO ASSN INC"
+callsign: "W6OTX"
+website: "https://paara.org/"
+city: "Menlo Park"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried paara.org; the site names the club's name"

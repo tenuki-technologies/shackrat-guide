@@ -1,0 +1,10 @@
+name: "Skamania County ARES"
+callsign: "W6TQF"
+website: "https://w6tqf.radio/"
+city: "Underwood"
+region: "WA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w6tqf.radio; the site names the callsign"

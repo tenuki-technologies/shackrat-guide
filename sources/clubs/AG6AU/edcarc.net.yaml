@@ -1,0 +1,10 @@
+name: "EL DORADO COUNTY AMATEUR RADIO CLUB"
+callsign: "AG6AU"
+website: "https://edcarc.net/"
+city: "PLACERVILLE"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried edcarc.net; the site names the callsign"

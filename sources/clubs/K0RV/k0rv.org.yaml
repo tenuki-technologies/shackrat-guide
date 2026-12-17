@@ -1,0 +1,10 @@
+name: "SKI COUNTRY AMATEUR RADIO CLUB"
+callsign: "K0RV"
+website: "https://k0rv.org/"
+city: "Glenwood Springs"
+region: "CO"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k0rv.org; the site names the callsign"

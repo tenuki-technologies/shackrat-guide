@@ -1,0 +1,10 @@
+name: "Scott County Amateur Radio Service"
+callsign: "NE4ST"
+website: "https://www.ne4st.net/"
+city: "Georgetown"
+region: "KY"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ne4st.net; the site names the club's name"

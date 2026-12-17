@@ -1,0 +1,10 @@
+name: "SOCIETY OF MIDWEST CONTESTERS"
+callsign: "W9SMC"
+website: "https://www.w9smc.com/"
+city: "Algonquin"
+region: "IL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w9smc.com; the site names the club's name"

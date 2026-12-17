@@ -1,0 +1,10 @@
+name: "EAST VALLEY AMATEUR RADIO (EVAR)"
+callsign: "K7EVR"
+website: "https://k7evr.org/"
+city: "MESA"
+region: "AZ"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k7evr.org; the site names the callsign"

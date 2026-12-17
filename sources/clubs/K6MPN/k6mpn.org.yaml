@@ -1,0 +1,10 @@
+name: "SOUTH COUNTY AMATEUR RADIO EMERG SERVS INC"
+callsign: "K6MPN"
+website: "https://k6mpn.org/"
+city: "REDWOOD CITY"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k6mpn.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "Rib Mountain Repeater Association"
+callsign: "KC9TNN"
+website: "https://rmra.club/"
+city: "Schofield"
+region: "WI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried rmra.club; the site names the club's name"

@@ -1,0 +1,10 @@
+name: "MATANUSKA AMATEUR RADIO ASSN"
+callsign: "KL7JFU"
+website: "https://kl7jfu.com/"
+city: "Wasilla"
+region: "AK"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried kl7jfu.com; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "FULTON COUNTY AMATEUR RADIO CLUB"
+callsign: "K9ILS"
+website: "https://fcarc.com/"
+city: "Canton"
+region: "IL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried fcarc.com; the site names the callsign"

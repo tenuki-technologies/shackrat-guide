@@ -1,0 +1,10 @@
+name: "CENTRAL GEORGIA AMATEUR RADIO CLUB INC"
+callsign: "WA4ORT"
+website: "https://wa4ort.com/"
+city: "Warner Robins"
+region: "GA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wa4ort.com; the site names the callsign"

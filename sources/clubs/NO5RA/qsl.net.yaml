@@ -1,0 +1,10 @@
+name: "NORTHEAST OKLAHOMA RADIO AMATEURS"
+callsign: "NO5RA"
+website: "https://www.qsl.net/404.html"
+city: "Vinita"
+region: "OK"
+country: "US"
+found:
+  via: "coordinator-link"
+  on: "2026-10-12"
+  detail: "linked beside NO5RA on https://oklahomarepeatersociety.org/ORSIFreqs.html; the site does not name the callsign"

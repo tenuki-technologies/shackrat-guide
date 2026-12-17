@@ -1,0 +1,10 @@
+name: "NWS- FT WORTH SKYWARN TEAM"
+callsign: "WX5FWD"
+website: "https://wx5fwd.org/"
+city: "HURST"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wx5fwd.org; the site names the callsign"

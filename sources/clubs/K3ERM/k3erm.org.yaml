@@ -1,0 +1,10 @@
+name: "FREDERICK AMATEUR RADIO CLUB"
+callsign: "K3ERM"
+website: "https://k3erm.org/"
+city: "Frederick"
+region: "MD"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k3erm.org; the site names the callsign"

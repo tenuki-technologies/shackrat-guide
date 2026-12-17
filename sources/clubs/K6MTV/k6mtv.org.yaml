@@ -1,0 +1,10 @@
+name: "MOUNTAIN VIEW AMATEUR RADIO EMERGENCY SERV"
+callsign: "K6MTV"
+website: "https://www.k6mtv.org"
+city: "Mountain View"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k6mtv.org; the site names the callsign"

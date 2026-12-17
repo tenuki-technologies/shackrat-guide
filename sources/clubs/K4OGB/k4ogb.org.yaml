@@ -1,0 +1,10 @@
+name: "STANLY COUNTY AMATEUR RADIO CLUB"
+callsign: "K4OGB"
+website: "https://k4ogb.org/"
+city: "NEW LONDON"
+region: "NC"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k4ogb.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "Wisconsin Amateur Radio Club, Inc"
+callsign: "W9CQ"
+website: "http://www.wiarc.org"
+city: "Germantown"
+region: "WI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w9cq.org; the site names the callsign"

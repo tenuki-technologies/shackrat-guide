@@ -1,0 +1,10 @@
+name: "NORTH HILLS AMATEUR RADIO CLUB"
+callsign: "W3EXW"
+website: "https://nharc.org/"
+city: "Pittsburgh"
+region: "PA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried nharc.org; the site names the callsign"

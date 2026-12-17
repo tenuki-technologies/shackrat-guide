@@ -1,0 +1,10 @@
+name: "North Georgia Amateur Radio Association"
+callsign: "KM4GA"
+website: "https://nggmrs.org/pages/north-georgia-amateur-radio-association"
+city: "Newnan"
+region: "GA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ngara.net; the site names the callsign"

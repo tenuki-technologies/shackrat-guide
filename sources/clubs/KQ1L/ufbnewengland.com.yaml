@@ -1,0 +1,10 @@
+name: "UFB New England"
+callsign: "KQ1L"
+website: "https://ufbnewengland.com/"
+city: "Augusta"
+region: "ME"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ufbnewengland.com; the site names the club's name"

@@ -1,0 +1,10 @@
+name: "Half Moon Bay Amateur Radio Club"
+callsign: "WR6HMB"
+website: "https://www.hmbarc.org"
+city: "Half Moon Bay"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried hmbarc.org; the site names the club's name"

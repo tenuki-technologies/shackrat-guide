@@ -1,0 +1,10 @@
+name: "Jetboat Race Amateur Radio Club"
+callsign: "N7JBR"
+website: "https://n7jbr.org/"
+city: "Emmett"
+region: "ID"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n7jbr.org; the site names the callsign"

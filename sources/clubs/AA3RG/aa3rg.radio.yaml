@@ -1,0 +1,10 @@
+name: "APPALACHIAN AMATEUR RADIO GROUP"
+callsign: "AA3RG"
+website: "https://aa3rg.radio/"
+city: "Lebanon"
+region: "PA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried aa3rg.radio; the site names the callsign"

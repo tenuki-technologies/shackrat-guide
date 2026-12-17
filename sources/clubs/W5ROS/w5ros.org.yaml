@@ -1,0 +1,10 @@
+name: "RADIO OPERATORS OF SOUTH TEXAS"
+callsign: "W5ROS"
+website: "https://w5ros.org/"
+city: "San Antonio"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w5ros.org; the site names the club's name"

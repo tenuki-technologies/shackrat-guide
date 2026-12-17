@@ -1,0 +1,10 @@
+name: "Lake Of The Ozarks Amateur Radio Club"
+callsign: "N0ZS"
+website: "https://www.loarc.com/"
+city: "Linn Creek"
+region: "MO"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried loarc.com; the site names the club's name"

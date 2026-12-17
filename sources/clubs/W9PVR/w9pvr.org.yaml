@@ -1,0 +1,10 @@
+name: "Pine Valley Repeater Alliance"
+callsign: "W9PVR"
+website: "https://w9pvr.org/"
+city: "Richland Center"
+region: "WI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w9pvr.org; the site names the callsign"

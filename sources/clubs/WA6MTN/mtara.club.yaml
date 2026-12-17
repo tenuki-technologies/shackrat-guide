@@ -1,0 +1,10 @@
+name: "Mountain Top Amateur Radio Association"
+callsign: "WA6MTN"
+website: "https://mtara.club/"
+city: "LAKE ARROWHEAD"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried mtara.club; the site names the club's name"

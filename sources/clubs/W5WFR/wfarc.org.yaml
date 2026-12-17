@@ -1,0 +1,10 @@
+name: "WEST FORK AMATEUR RADIO CLUB"
+callsign: "W5WFR"
+website: "https://wfarc.org/"
+city: "BRIDGEPORT"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wfarc.org; the site names the callsign"

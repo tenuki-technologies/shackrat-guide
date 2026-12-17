@@ -1,0 +1,10 @@
+name: "CONCORD AMATEUR RADIO SOCIETY"
+callsign: "W4AMI"
+website: "https://w4ami.org/"
+city: "CONCORD"
+region: "GA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4ami.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "FORT MYERS AMATEUR RADIO CLUB"
+callsign: "W4LX"
+website: "https://fmarc.net/"
+city: "Fort Myers"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried fmarc.org; the site names the callsign"

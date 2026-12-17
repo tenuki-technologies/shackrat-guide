@@ -1,0 +1,10 @@
+name: "RAYTOWN AMATEUR RADIO CLUB"
+callsign: "K0GQ"
+website: "https://k0gq.com/"
+city: "Kansas City"
+region: "MO"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k0gq.com; the site names the callsign"

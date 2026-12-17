@@ -1,0 +1,10 @@
+name: "South Wake Amateur Radio Club"
+callsign: "N4SWC"
+website: "http://www.southwakearc.com/"
+city: "Fuquay-Varina"
+region: "NC"
+country: "US"
+found:
+  via: "club-link"
+  on: "2026-10-16"
+  detail: "linked from https://www.ncarrl.org/clubs/index.html as \"South Wake Amateur Radio Club\"; it redirects to https://www.southwakearc.com/; the site names the club's name"

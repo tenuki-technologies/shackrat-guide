@@ -1,0 +1,10 @@
+name: "GRAND RAPIDS AMATEUR RADIO ASSN"
+callsign: "W8DC"
+website: "https://w8dc.org/"
+city: "GRAND RAPIDS"
+region: "MI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w8dc.org; the site names the callsign"

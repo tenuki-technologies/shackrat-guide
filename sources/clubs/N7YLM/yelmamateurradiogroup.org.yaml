@@ -1,0 +1,10 @@
+name: "Yelm Amateur Radio Group"
+callsign: "N7YLM"
+website: "https://yelmamateurradiogroup.org/"
+city: "Yelm"
+region: "WA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried yelmamateurradiogroup.org; the site names the callsign"

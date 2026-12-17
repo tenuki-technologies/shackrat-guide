@@ -1,0 +1,10 @@
+name: "JOHNSON COUNTY AMATEUR RADIO CLUB"
+callsign: "W4MCT"
+website: "https://w4mct.com/"
+city: "MOUNTAIN CITY"
+region: "TN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4mct.com; the site names the callsign"

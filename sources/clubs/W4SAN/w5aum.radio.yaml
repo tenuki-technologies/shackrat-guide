@@ -1,0 +1,10 @@
+name: "WASHINGTON COUNTY AMATEUR RADIO CLUB"
+callsign: "W4SAN"
+website: "https://w5aum.radio/"
+city: "Sandersville"
+region: "GA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wcarc.radio; the site names the club's name"

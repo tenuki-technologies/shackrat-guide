@@ -1,0 +1,10 @@
+name: "UTAH HIGH DESERT AMATEUR RADIO CLUB"
+callsign: "KK7OZA"
+website: "https://uhdarc.org/home"
+city: "DRAPER"
+region: "UT"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried uhdarc.org; the site names the club's name"

@@ -1,0 +1,10 @@
+name: "K2BSA AMATEUR RADIO ASSOCIATION"
+callsign: "K2BSA"
+website: "https://k2bsa.net/"
+city: "Billings"
+region: "MT"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k2bsa.org; the site names the callsign"

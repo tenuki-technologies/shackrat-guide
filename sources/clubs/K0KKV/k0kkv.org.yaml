@@ -1,0 +1,10 @@
+name: "LINCOLN AMATEUR RADIO CLUB"
+callsign: "K0KKV"
+website: "https://k0kkv.org/"
+city: "Lincoln"
+region: "NE"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k0kkv.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "Northern Lights Radio Society"
+callsign: "W0AUS"
+website: "https://nlrs.club/"
+city: "Bloomington"
+region: "MN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried nlrs.club; the site names the callsign"

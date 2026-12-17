@@ -1,0 +1,10 @@
+name: "WESTON MOUNTAIN DIGITAL RADIO ASSOCIATION"
+callsign: "W7NEO"
+website: "https://w7neo.net/"
+city: "ATHENA"
+region: "OR"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w7neo.net; the site names the callsign"

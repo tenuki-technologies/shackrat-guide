@@ -1,0 +1,10 @@
+name: "UMPQUA VALLEY AMATEUR RADIO CLUB"
+callsign: "KC7UAV"
+website: "https://uvarc.net/"
+city: "Roseburg"
+region: "OR"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried uvarc.net; the site names the club's name"

@@ -1,0 +1,10 @@
+name: "Beaufort Radio Amateur Group"
+callsign: "W4BFT"
+website: "https://www.w4bft.com/"
+city: "Beaufort"
+region: "SC"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4bft.org; the site names the callsign"

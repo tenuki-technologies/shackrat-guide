@@ -1,0 +1,10 @@
+name: "NORTH OTTAWA AMATEUR RADIO CLUB"
+callsign: "W8CSO"
+website: "https://w8cso.org/"
+city: "Grand Haven"
+region: "MI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w8cso.org; the site names the club's name"

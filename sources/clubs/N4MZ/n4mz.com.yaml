@@ -1,0 +1,10 @@
+name: "Baldwin County Amateur Radio Club"
+callsign: "N4MZ"
+website: "https://n4mz.com/"
+city: "Robertsdale"
+region: "AL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n4mz.com; the site names the club's name"

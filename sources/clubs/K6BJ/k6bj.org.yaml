@@ -1,0 +1,10 @@
+name: "SANTA CRUZ COUNTY ARC INC"
+callsign: "K6BJ"
+website: "https://k6bj.org/wordpress/"
+city: "Santa Cruz"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k6bj.org; the site names the callsign"

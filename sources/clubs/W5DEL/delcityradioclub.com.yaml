@@ -1,0 +1,10 @@
+name: "Del City Radio Club"
+callsign: "W5DEL"
+website: "https://delcityradioclub.com/"
+city: "Del City"
+region: "OK"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried delcityradioclub.com; the site names the callsign"

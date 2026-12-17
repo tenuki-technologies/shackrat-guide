@@ -1,0 +1,10 @@
+name: "PRAIRIE DOG AMATEUR RADIO CLUB"
+callsign: "W0OJY"
+website: "https://pdarc.org/"
+city: "Yankton"
+region: "SD"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried pdarc.org; the site names the club's name"

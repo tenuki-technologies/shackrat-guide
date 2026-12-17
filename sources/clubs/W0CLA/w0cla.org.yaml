@@ -1,0 +1,10 @@
+name: "Chaffee Lake Amateur Radio Association"
+callsign: "W0CLA"
+website: "https://w0cla.org/"
+city: "Buena Vista"
+region: "CO"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w0cla.org; the site names the club's name"

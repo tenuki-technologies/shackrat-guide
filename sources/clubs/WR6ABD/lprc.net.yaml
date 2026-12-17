@@ -1,0 +1,10 @@
+name: "LOMA PIONEER REPEATER CLUB"
+callsign: "WR6ABD"
+website: "https://lprc.net/"
+city: "Salinas"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried lprc.net; the site names the club's name"

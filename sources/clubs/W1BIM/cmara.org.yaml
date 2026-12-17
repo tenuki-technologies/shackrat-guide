@@ -1,0 +1,10 @@
+name: "CENTRAL MASS AMATEUR RADIO ASSOC INC"
+callsign: "W1BIM"
+website: "https://cmara.org/"
+city: "Worcester"
+region: "MA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried cmara.org; the site names the callsign"

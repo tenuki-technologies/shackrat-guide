@@ -1,0 +1,10 @@
+name: "UNIVERSITY OF TENNESSEE AMATEUR RADIO CLUB"
+callsign: "AA4UT"
+website: "https://www.utarc.org"
+city: "Knoxville"
+region: "TN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried utarc.org; the site names the club's name"

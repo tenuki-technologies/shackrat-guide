@@ -1,0 +1,10 @@
+name: "Valley Center Amateur Radio Club"
+callsign: "N6VCC"
+website: "https://www.vcarc.org"
+city: "Valley Center"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried vcarc.org; the site names the club's name"

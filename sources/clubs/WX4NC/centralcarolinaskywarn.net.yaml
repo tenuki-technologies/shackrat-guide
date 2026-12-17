@@ -1,0 +1,10 @@
+name: "CENTRAL CAROLINA SKYWARN"
+callsign: "WX4NC"
+website: "http://www.centralcarolinaskywarn.net"
+city: "Raleigh"
+region: "NC"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried centralcarolinaskywarn.com; the site names the callsign"

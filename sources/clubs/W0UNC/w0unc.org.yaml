@@ -1,0 +1,10 @@
+name: "UNC CHARLOTTE AMATEUR RADIO CLUB"
+callsign: "W0UNC"
+website: "https://www.w0unc.org/"
+city: "CHARLOTTE"
+region: "NC"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w0unc.org; the site names the club's name"

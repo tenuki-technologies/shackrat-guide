@@ -1,0 +1,10 @@
+name: "Great Southern DX Association"
+callsign: "K5GDX"
+website: "https://k5gdx.org/"
+city: "Gulfport"
+region: "MS"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k5gdx.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "CHEROKEE CAPITAL AMATEUR RADIO SOCIETY"
+callsign: "K4WOC"
+website: "https://k4woc.com/"
+city: "SUGAR VALLEY"
+region: "GA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k4woc.com; the site names the callsign"

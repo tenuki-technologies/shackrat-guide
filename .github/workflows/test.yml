@@ -1,0 +1,30 @@
+name: Test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dart-lang/setup-dart@v1
+        with:
+          sdk: stable
+      - name: Packages
+        run: |
+          (cd packages/guide_data && dart pub get)
+          (cd packages/guide_crawler && dart pub get)
+      - name: Format
+        run: tool/format.sh --check
+      - name: guide_data
+        working-directory: packages/guide_data
+        run: dart analyze --fatal-infos && dart test
+      - name: guide_crawler
+        working-directory: packages/guide_crawler
+        run: dart analyze --fatal-infos && dart test

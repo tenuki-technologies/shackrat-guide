@@ -1,0 +1,10 @@
+name: "TRI STATE AMATEUR RADIO ASSN"
+callsign: "W8VA"
+website: "https://w8va.org/"
+city: "Huntington"
+region: "WV"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w8va.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "ASSN OF SAINTS CHURCH RAD AMATS INC"
+callsign: "W0SHQ"
+website: "https://ascra.net/"
+city: "INDEPENDENCE"
+region: "MO"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ascra.org; the site names the callsign"

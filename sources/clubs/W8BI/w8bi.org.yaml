@@ -1,0 +1,10 @@
+name: "DAYTON AMATEUR RADIO ASSOCIATION"
+callsign: "W8BI"
+website: "https://w8bi.org/"
+city: "Dayton"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w8bi.org; the site names the callsign"

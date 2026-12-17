@@ -1,0 +1,10 @@
+name: "Westmoreland Emergency Amateur Radio Service"
+callsign: "WC3PS"
+website: "https://wc3ps.org/"
+city: "Greensburg"
+region: "PA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wc3ps.org; the site names the club's name"

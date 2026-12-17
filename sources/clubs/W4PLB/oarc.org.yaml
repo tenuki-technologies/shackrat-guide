@@ -1,0 +1,10 @@
+name: "ORLANDO AMATEUR RADIO CLUB"
+callsign: "W4PLB"
+website: "https://oarc.org/"
+city: "ORLANDO"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried oarc.org; the site names the callsign"

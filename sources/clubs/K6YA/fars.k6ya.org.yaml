@@ -1,0 +1,10 @@
+name: "FOOTHILLS AMATEUR RADIO SOC INC"
+callsign: "K6YA"
+website: "https://www.fars.k6ya.org/"
+city: "Campbell"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k6ya.org; the site names the club's name"

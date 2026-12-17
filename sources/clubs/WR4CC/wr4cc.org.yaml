@@ -1,0 +1,10 @@
+name: "CARTER COUNTY AMATEUR RADIO ASSOCIATION"
+callsign: "WR4CC"
+website: "https://wr4cc.org/"
+city: "Elizabethton"
+region: "TN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wr4cc.org; the site names the callsign"

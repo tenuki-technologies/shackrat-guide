@@ -1,0 +1,10 @@
+name: "HAMPDEN COUNTY RADIO ASSOCIATION"
+callsign: "WB1Z"
+website: "https://hcra.org/"
+city: "Agawam"
+region: "MA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried hcra.org; the site names the club's name"

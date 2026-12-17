@@ -1,0 +1,10 @@
+name: "Scan International"
+callsign: "WX6INC"
+website: "https://www.scaninternational.org/"
+city: "San Jose"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried scaninternational.org; the site names the club's name"

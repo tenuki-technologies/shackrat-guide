@@ -1,0 +1,10 @@
+name: "MAUI AMATEUR RADIO CLUB"
+callsign: "KH6RS"
+website: "https://www.kh6rs.com/"
+city: "Kahului"
+region: "HI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried kh6rs.com; the site names the callsign"

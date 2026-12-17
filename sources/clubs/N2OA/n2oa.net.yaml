@@ -1,0 +1,10 @@
+name: "Empire Contest Club Contesters"
+callsign: "N2OA"
+website: "https://www.n2oa.net/"
+city: "Staten Island"
+region: "NY"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n2oa.net; the site names the callsign"

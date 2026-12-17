@@ -1,0 +1,10 @@
+name: "WILLIAMSBURG AREA AMATEUR RADIO CLUB"
+callsign: "K4RC"
+website: "https://www.k4rc.net/"
+city: "Williamsburg"
+region: "VA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k4rc.net; the site names the callsign"

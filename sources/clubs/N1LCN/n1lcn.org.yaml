@@ -1,0 +1,10 @@
+name: "Lincoln County RACES"
+callsign: "N1LCN"
+website: "https://www.n1lcn.org/"
+city: "Wiscasset"
+region: "ME"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n1lcn.org; the site names the club's name"

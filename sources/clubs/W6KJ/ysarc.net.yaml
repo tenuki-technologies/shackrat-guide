@@ -1,0 +1,10 @@
+name: "Yuba Sutter Amateur Radio Club"
+callsign: "W6KJ"
+website: "https://ysarc.net/"
+city: "Yuba City"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ysarc.net; the site names the club's name"

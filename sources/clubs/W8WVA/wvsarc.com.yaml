@@ -1,0 +1,10 @@
+name: "WEST VIRGINIA ST AMAT RAD COUNCIL INC"
+callsign: "W8WVA"
+website: "https://wvsarc.com/"
+city: "Hurricane"
+region: "WV"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wvsarc.com; the site names the club's name"

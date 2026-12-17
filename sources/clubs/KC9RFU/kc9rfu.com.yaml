@@ -1,0 +1,10 @@
+name: "Little Egypt Amateur Radio Society"
+callsign: "KC9RFU"
+website: "https://kc9rfu.com/"
+city: "Sesser"
+region: "IL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried kc9rfu.com; the site names the club's name"

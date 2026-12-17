@@ -1,0 +1,10 @@
+name: "Fort Pierce Amateur Radio Club"
+callsign: "W4AKH"
+website: "https://w4akh.net/"
+city: "Fort Pierce"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4akh.net; the site names the callsign"

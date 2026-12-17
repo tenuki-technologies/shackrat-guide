@@ -1,0 +1,10 @@
+name: "Crooked River Amatuer Radio Club"
+callsign: "W8CRC"
+website: "https://w8crc.org/"
+city: "Tallmadge"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w8crc.org; the site names the callsign"

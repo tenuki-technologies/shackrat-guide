@@ -1,0 +1,10 @@
+name: "OCONEE COUNTY AMATEUR RADIO SOCIETY"
+callsign: "W4EEE"
+website: "https://w4eee.com/"
+city: "STATHAM"
+region: "GA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4eee.com; the site names the callsign"

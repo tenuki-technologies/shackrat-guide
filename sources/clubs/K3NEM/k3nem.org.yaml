@@ -1,0 +1,10 @@
+name: "National Electronics Museum Amateur Radio Club"
+callsign: "K3NEM"
+website: "https://www.k3nem.org/"
+city: "Hunt Valley"
+region: "MD"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k3nem.org; the site names the callsign"

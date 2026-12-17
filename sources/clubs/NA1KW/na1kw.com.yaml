@@ -1,0 +1,10 @@
+name: "North American Kilowatt Club LLC"
+callsign: "NA1KW"
+website: "https://na1kw.com/"
+city: "Hannibal"
+region: "MO"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried na1kw.com; the site names the callsign"

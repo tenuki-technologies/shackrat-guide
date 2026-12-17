@@ -1,0 +1,10 @@
+name: "NORTH GEORGIA TRI-STATE A.R.C."
+callsign: "W4NGT"
+website: "https://w4ngt.com/"
+city: "Blairsville"
+region: "GA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4ngt.com; the site names the callsign"

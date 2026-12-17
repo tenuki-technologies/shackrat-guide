@@ -1,0 +1,10 @@
+name: "WEST VIRGINIA UNIV AMATEUR RADIO CLUB"
+callsign: "W8CUL"
+website: "https://w8cul.org/"
+city: "Morgantown"
+region: "WV"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w8cul.org; the site names the club's name"

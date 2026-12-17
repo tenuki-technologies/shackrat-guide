@@ -1,0 +1,10 @@
+name: "LOUDOUN AMATEUR RADIO GROUP"
+callsign: "K4LRG"
+website: "https://k4lrg.org/"
+city: "Leesburg"
+region: "VA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k4lrg.org; the site names the callsign"

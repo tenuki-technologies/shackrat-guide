@@ -1,0 +1,10 @@
+name: "NORTHWEST GA AMATEUR RADIO CLUB"
+callsign: "W4VO"
+website: "https://w4vo.com/"
+city: "CEDARTOWN"
+region: "GA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4vo.com; the site names the callsign"

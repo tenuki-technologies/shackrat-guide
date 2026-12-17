@@ -1,0 +1,10 @@
+name: "Hog County Amateur Radio Association Inc"
+callsign: "K4HOG"
+website: "https://k4hog.us/"
+city: "Lake Panasoffkee"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k4hog.us; the site names the callsign"

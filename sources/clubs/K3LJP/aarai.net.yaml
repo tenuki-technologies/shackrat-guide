@@ -1,0 +1,10 @@
+name: "Adventist Amateur Radio Association International"
+callsign: "K3LJP"
+website: "https://aarai.net/"
+city: "Berkeley Springs"
+region: "WV"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried aarai.org; the site names the club's name"

@@ -1,0 +1,10 @@
+name: "OAKLAND COUNTY AMATEUR RADIO PUBLIC SERV CORPS"
+callsign: "W8OAK"
+website: "https://www.arpsc.com/"
+city: "Pontiac"
+region: "MI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ocarpsc.com; the site names the callsign"

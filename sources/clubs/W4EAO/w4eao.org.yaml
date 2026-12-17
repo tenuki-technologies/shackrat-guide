@@ -1,0 +1,10 @@
+name: "WILSON COUNTY EMA AMATEUR RADIO OPERATIONS"
+callsign: "W4EAO"
+website: "https://w4eao.org/"
+city: "LEBANON"
+region: "TN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4eao.org; the site names the callsign"

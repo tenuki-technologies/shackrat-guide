@@ -1,0 +1,10 @@
+name: "South Metro VE Team"
+callsign: "N0IC"
+website: "https://southmetroveteam.org/"
+city: "Littleton"
+region: "CO"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried southmetroveteam.org; the site names the club's name"

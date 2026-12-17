@@ -1,0 +1,10 @@
+name: "Telluride Amateur Radio Club"
+callsign: "KF0R"
+website: "https://kf0r.org/"
+city: "Telluride"
+region: "CO"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried kf0r.org; the site names the callsign"

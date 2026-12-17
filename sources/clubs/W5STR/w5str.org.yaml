@@ -1,0 +1,10 @@
+name: "SMALL TOWN AMATEUR RADIO SERVICE"
+callsign: "W5STR"
+website: "https://w5str.org/"
+city: "Cabot"
+region: "AR"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w5str.org; the site names the callsign"

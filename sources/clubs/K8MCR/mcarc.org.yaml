@@ -1,0 +1,10 @@
+name: "Mon County Amateur Radio Club"
+callsign: "K8MCR"
+website: "https://mcarc.org/"
+city: "Dellslow"
+region: "WV"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried mcarc.org; the site names the club's name"

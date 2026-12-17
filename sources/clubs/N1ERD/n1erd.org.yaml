@@ -1,0 +1,10 @@
+name: "Northfield Experimental Radio Society"
+callsign: "N1ERD"
+website: "https://n1erd.org/"
+city: "Northfield"
+region: "VT"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n1erd.org; the site names the callsign"

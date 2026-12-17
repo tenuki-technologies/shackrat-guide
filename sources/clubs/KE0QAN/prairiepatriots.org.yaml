@@ -1,0 +1,10 @@
+name: "PRAIRIE PATRIOTS"
+callsign: "KE0QAN"
+website: "https://www.prairiepatriots.org/"
+city: "SIOUX FALLS"
+region: "SD"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried prairiepatriots.org; the site names the club's name"

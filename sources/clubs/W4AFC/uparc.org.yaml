@@ -1,0 +1,10 @@
+name: "Upper Pinellas Amateur Radio Club"
+callsign: "W4AFC"
+website: "https://uparc.org/"
+city: "Tarpon Springs"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried uparc.org; the site names the callsign"

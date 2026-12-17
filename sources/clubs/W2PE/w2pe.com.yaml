@@ -1,0 +1,10 @@
+name: "RADIO ASSN OF WESTERN NEW YORK INC"
+callsign: "W2PE"
+website: "https://w2pe.com/"
+city: "Depew"
+region: "NY"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w2pe.com; the site names the callsign"

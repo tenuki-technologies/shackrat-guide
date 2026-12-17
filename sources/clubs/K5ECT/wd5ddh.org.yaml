@@ -1,0 +1,10 @@
+name: "Ellis County Amateur Radio Club"
+callsign: "K5ECT"
+website: "https://www.wd5ddh.org/"
+city: "Waxahachie"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k5ect.org; the site names the club's name"

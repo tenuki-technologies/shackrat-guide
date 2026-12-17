@@ -1,0 +1,10 @@
+name: "CLARK COUNTY AMATEUR RADIO ASSOC"
+callsign: "W8OG"
+website: "https://w8og.org/"
+city: "Springfield"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w8og.org; the site names the club's name"

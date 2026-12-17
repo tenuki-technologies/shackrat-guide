@@ -1,0 +1,10 @@
+name: "HB Radio Club"
+callsign: "W6HBR"
+website: "https://hbraces.org/"
+city: "Huntington Beach"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w6hbr.net; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "SAGINAW HASLET AMATEUR RADIO CLUB"
+callsign: "W5BYT"
+website: "http://67.205.178.61/supermon/link.php?nodes=638100,638102"
+city: "FORT WORTH"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w5byt.com; the site names the callsign"

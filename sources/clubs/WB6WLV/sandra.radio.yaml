@@ -1,0 +1,10 @@
+name: "SAN DIEGO REPEATER ASSN INC"
+callsign: "WB6WLV"
+website: "https://www.sandra.radio/"
+city: "CHULA VISTA"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wb6wlv.com; the site names the club's name"

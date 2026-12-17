@@ -1,0 +1,10 @@
+name: "GREATER NEW ORLEANS AMATEUR RADIO CLUB INC"
+callsign: "W5UK"
+website: "https://w5uk.org/"
+city: "Natick"
+region: "MA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w5uk.org; the site names the callsign"

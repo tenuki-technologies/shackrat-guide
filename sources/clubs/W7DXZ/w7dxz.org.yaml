@@ -1,0 +1,10 @@
+name: "Siuslaw Amateur Radio Communicators"
+callsign: "W7DXZ"
+website: "https://w7dxz.org/"
+city: "Florence"
+region: "OR"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w7dxz.org; the site names the callsign"

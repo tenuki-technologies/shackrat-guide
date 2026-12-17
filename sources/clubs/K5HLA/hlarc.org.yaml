@@ -1,0 +1,10 @@
+name: "HIGHLAND LAKES AMATEUR RADIO CLUB"
+callsign: "K5HLA"
+website: "https://hlarc.org/"
+city: "Marble Falls"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried hlarc.org; the site names the callsign"

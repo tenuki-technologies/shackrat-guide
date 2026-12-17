@@ -1,0 +1,10 @@
+name: "TIDEWATER WIRELESS"
+callsign: "W4VB"
+website: "https://www.w4vb.org/"
+city: "Virginia Beach"
+region: "VA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4vb.org; the site names the callsign"

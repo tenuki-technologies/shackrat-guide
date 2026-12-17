@@ -1,0 +1,10 @@
+name: "SEQUOIA AMATEUR RADIO GROUP"
+callsign: "N6KRV"
+website: "https://n6krv.org/"
+city: "LAKE ISABELLA"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n6krv.org; the site names the callsign"

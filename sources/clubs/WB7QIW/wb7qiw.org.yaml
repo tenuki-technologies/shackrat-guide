@@ -1,0 +1,10 @@
+name: "HOODVIEW AMATEUR RADIO CLUB"
+callsign: "WB7QIW"
+website: "https://wb7qiw.org/"
+city: "Gresham"
+region: "OR"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wb7qiw.org; the site names the callsign"

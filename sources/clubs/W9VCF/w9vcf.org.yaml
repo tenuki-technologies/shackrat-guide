@@ -1,0 +1,10 @@
+name: "MADISON COUNTY ARC INC"
+callsign: "W9VCF"
+website: "https://w9vcf.org/"
+city: "Anderson"
+region: "IN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w9vcf.org; the site names the callsign"

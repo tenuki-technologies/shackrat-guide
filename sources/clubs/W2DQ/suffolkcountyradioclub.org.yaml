@@ -1,0 +1,10 @@
+name: "SUFFOLK COUNTY RADIO CLUB INC"
+callsign: "W2DQ"
+website: "https://www.suffolkcountyradioclub.org/"
+city: "Medford"
+region: "NY"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w2dq.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "San Luis Obispo Emergency Comm Council"
+callsign: "W6SLO"
+website: "https://www.sloecc.org/"
+city: "Los Osos"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried www.sloecc.org; the site names the callsign"

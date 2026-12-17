@@ -1,0 +1,10 @@
+name: "RADIO AMATEURS OF CORRY"
+callsign: "W3YXE"
+website: "https://w3yxe.com/"
+city: "Erie"
+region: "PA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w3yxe.com; the site names the callsign"

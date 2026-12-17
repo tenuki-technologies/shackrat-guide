@@ -1,0 +1,10 @@
+name: "MISSISSIPPI COAST AMATEUR RADIO ASSN"
+callsign: "W5SGL"
+website: "https://w5sgl.com/"
+city: "Gulfport"
+region: "MS"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w5sgl.com; the site names the callsign"

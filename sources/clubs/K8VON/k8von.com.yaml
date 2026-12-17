@@ -1,0 +1,10 @@
+name: "DEFIANCE COUNTY AMATEUR RADIO CLUB"
+callsign: "K8VON"
+website: "https://www.k8von.com/"
+city: "Defiance"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k8von.com; the site names the callsign"

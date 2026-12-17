@@ -1,0 +1,10 @@
+name: "ARIZONA AMATEUR RADIO CLUB INC"
+callsign: "W7IO"
+website: "https://w7io.org/"
+city: "Scottsdale"
+region: "AZ"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w7io.org; the site names the callsign"

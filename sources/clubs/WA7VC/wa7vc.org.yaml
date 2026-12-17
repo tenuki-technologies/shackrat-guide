@@ -1,0 +1,10 @@
+name: "Valley Camp Amateur Radio Group"
+callsign: "WA7VC"
+website: "https://wa7vc.org/"
+city: "North Bend"
+region: "WA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wa7vc.org; the site names the callsign"

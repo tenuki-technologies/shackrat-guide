@@ -1,0 +1,10 @@
+name: "Lincoln Highway Amateur Radio Group"
+callsign: "NY2SF"
+website: "https://lharg.us/"
+city: "Cedar Rapids"
+region: "IA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried lharg.us; the site names the club's name"

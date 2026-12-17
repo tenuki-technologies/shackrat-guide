@@ -1,0 +1,10 @@
+name: "SISKIYOU COUNTY AMATEUR RADIO ASSOCIATION"
+callsign: "K6SIS"
+website: "https://k6sis.com/"
+city: "Greenview"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k6sis.com; the site names the callsign"

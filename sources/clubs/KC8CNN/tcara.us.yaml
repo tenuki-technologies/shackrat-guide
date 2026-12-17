@@ -1,0 +1,10 @@
+name: "TUSCOLA COUNTY AMATEUR RADIO ASSOCIATION"
+callsign: "KC8CNN"
+website: "https://tcara.us/"
+city: "Caro"
+region: "MI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried tcara.us; the site names the callsign"

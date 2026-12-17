@@ -1,0 +1,10 @@
+name: "LA PORTE COUNTY AMATEUR RADIO CLUB"
+callsign: "K9JSI"
+website: "https://lpcarc.org/"
+city: "LA PORTE"
+region: "IN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried lpcarc.org; the site names the callsign"

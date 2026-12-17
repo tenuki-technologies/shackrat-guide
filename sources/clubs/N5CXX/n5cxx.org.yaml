@@ -1,0 +1,10 @@
+name: "Collins Amateur Radio Club"
+callsign: "N5CXX"
+website: "https://n5cxx.org/"
+city: "McKinney"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n5cxx.org; the site names the callsign"

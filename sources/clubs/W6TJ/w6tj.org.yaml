@@ -1,0 +1,10 @@
+name: "RIVERSIDE COUNTY AMATEUR RADIO ASSOCIATION"
+callsign: "W6TJ"
+website: "https://w6tj.org/"
+city: "Riverside"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w6tj.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "ALPHA SIGMA DELTA RADIO FRATERNITY OU ARC"
+callsign: "W5TC"
+website: "https://www.w5tc.org/"
+city: "NORMAN"
+region: "OK"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w5tc.org; the site names the callsign"

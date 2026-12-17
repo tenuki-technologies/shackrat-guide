@@ -1,0 +1,10 @@
+name: "Greyhound Amateur Radio Club"
+callsign: "KE5RUE"
+website: "https://www.ke5rue.org/"
+city: "Portales"
+region: "NM"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ke5rue.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "NORTHERN CALIF EMERGENCY NETWORK"
+callsign: "K6IOK"
+website: "https://k6iok.com/"
+city: "ROCKLIN"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k6iok.com; the site names the callsign"

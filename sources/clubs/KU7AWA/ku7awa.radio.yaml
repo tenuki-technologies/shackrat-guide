@@ -1,0 +1,10 @@
+name: "Kuzawa Family Amateur Radio Club"
+callsign: "KU7AWA"
+website: "https://ku7awa.radio/"
+city: "Phoenix"
+region: "AZ"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ku7awa.radio; the site names the callsign"

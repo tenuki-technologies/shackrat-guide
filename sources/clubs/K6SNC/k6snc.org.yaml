@@ -1,0 +1,10 @@
+name: "Santa Clara Amateur Radio Society"
+callsign: "K6SNC"
+website: "https://k6snc.org/"
+city: "Santa Clara"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k6snc.org; the site names the callsign"

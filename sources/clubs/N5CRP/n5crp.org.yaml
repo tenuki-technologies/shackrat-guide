@@ -1,0 +1,10 @@
+name: "South Texas Amateur Radio Club Inc."
+callsign: "N5CRP"
+website: "https://www.n5crp.org/"
+city: "Corpus Christi"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n5crp.org; the site names the club's name"

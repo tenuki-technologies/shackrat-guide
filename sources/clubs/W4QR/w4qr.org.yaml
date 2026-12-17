@@ -1,0 +1,10 @@
+name: "SOUTHERN PENINSULA AMATEUR RADIO KLUB"
+callsign: "W4QR"
+website: "https://w4qr.org/"
+city: "Hampton"
+region: "VA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4qr.org; the site names the callsign"

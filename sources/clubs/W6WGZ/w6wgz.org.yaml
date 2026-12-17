@@ -1,0 +1,10 @@
+name: "MADERA COUNTY AMATEUR RADIO CLUB"
+callsign: "W6WGZ"
+website: "https://w6wgz.org/"
+city: "MADERA"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w6wgz.org; the site names the callsign"

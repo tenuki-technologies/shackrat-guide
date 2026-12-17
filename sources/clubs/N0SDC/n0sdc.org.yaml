@@ -1,0 +1,10 @@
+name: "SANGRE DE CRISTO AMATEUR RADIO CLUB"
+callsign: "N0SDC"
+website: "https://n0sdc.org/"
+city: "Westcliffe"
+region: "CO"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n0sdc.org; the site names the callsign"

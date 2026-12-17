@@ -1,0 +1,10 @@
+name: "ROCHESTER RADIO REPEATER ASSN"
+callsign: "K2RRA"
+website: "https://k2rra.org/"
+city: "Rochester"
+region: "NY"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k2rra.org; the site names the callsign"

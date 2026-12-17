@@ -1,0 +1,10 @@
+name: "CHOLLA AMATEUR REMOTE BASE ASSN"
+callsign: "AK7Z"
+website: "https://www.carba.net/"
+city: "TUCSON"
+region: "AZ"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried carba.net; the site names the club's name"

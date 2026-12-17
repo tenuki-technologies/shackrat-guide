@@ -1,0 +1,10 @@
+name: "Pleasant Valley Amateur Radio Club"
+callsign: "WA6VUA"
+website: "https://www.pvarc.club/"
+city: "SOMIS"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried pvarc.club; the site names the club's name"

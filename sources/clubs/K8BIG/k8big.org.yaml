@@ -1,0 +1,10 @@
+name: "K8BIG Repeater Group"
+callsign: "K8BIG"
+website: "https://k8big.org/"
+city: "Cincinnati"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k8big.org; the site names the callsign"

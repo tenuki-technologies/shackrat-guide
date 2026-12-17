@@ -1,0 +1,10 @@
+name: "Pueblo West Amateur Radio Club"
+callsign: "NA0PW"
+website: "https://pwarc.com/"
+city: "Pueblo"
+region: "CO"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried pwarc.com; the site names the callsign"

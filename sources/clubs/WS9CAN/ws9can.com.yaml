@@ -1,0 +1,10 @@
+name: "Southern Counties Amateur Network"
+callsign: "WS9CAN"
+website: "https://www.ws9can.com"
+city: "Eldorado"
+region: "IL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ws9can.com; the site names the callsign"

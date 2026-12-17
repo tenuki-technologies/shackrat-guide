@@ -1,0 +1,10 @@
+name: "RADIO AMATEURS OF NORTHERN VERMONT"
+callsign: "W1NVT"
+website: "https://ranv.org/"
+city: "SOUTH BURLINGTON"
+region: "VT"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ranv.org; the site names the callsign"

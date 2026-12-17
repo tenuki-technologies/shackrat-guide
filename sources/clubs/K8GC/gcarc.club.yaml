@@ -1,0 +1,10 @@
+name: "GARDEN CITY AMATEUR RADIO CLUB"
+callsign: "K8GC"
+website: "https://gcarc.club/"
+city: "Garden City"
+region: "MI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried gcarc.club; the site names the club's name"

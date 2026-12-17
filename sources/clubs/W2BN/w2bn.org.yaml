@@ -1,0 +1,10 @@
+name: "SEA VIEW PLAY AMATEUR RADIO CLUB"
+callsign: "W2BN"
+website: "https://w2bn.org/"
+city: "Clearfield"
+region: "KY"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w2bn.org; the site names the callsign"

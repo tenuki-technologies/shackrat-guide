@@ -1,0 +1,10 @@
+name: "SUPERSTITION AMATEUR RADIO CLUB INC"
+callsign: "WB7TJD"
+website: "https://wb7tjd.org/"
+city: "MESA"
+region: "AZ"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wb7tjd.org; the site names the callsign"

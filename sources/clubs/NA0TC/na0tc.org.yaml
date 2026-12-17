@@ -1,0 +1,10 @@
+name: "285 Techconnect Radio Club"
+callsign: "NA0TC"
+website: "https://na0tc.org/"
+city: "Denver"
+region: "CO"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried na0tc.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "Dorchester County Amateur Radio Emergency Service"
+callsign: "KX4DOR"
+website: "https://kx4dor.org/"
+city: "Dorchester"
+region: "SC"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried kx4dor.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "FRANKLIN COUNTY AMATEUR RADIO CLUB"
+callsign: "K4UK"
+website: "https://k4uk.com/"
+city: "Boones Mill"
+region: "VA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k4uk.com; the site names the callsign"

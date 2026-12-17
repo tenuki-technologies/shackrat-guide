@@ -1,0 +1,10 @@
+name: "LAWTON FORT SILL AMATEUR RADIO CLUB"
+callsign: "W5KS"
+website: "https://w5ks.org/"
+city: "LAWTON"
+region: "OK"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w5ks.org; the site names the callsign"

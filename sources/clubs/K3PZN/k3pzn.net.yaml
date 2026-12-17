@@ -1,0 +1,10 @@
+name: "CARROLL COUNTY AMAT RAD CLUB INC"
+callsign: "K3PZN"
+website: "https://k3pzn.net"
+city: "Westminster"
+region: "MD"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k3pzn.org; the site names the club's name"

@@ -1,0 +1,10 @@
+name: "Triple Nickel Amateur Radio Society"
+callsign: "N4TNS"
+website: "https://n4tns.org/"
+city: "Smithfield"
+region: "KY"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n4tns.org; the site names the callsign"

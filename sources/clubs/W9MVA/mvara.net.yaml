@@ -1,0 +1,10 @@
+name: "MISSISSIPPI VALLEY AMATEUR RADIO ASSO"
+callsign: "W9MVA"
+website: "https://www.mvara.net/"
+city: "LACROSSE"
+region: "WI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried mvara.net; the site names the club's name"

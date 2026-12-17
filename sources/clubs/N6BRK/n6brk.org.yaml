@@ -1,0 +1,10 @@
+name: "Northern Alameda County Amateur Radio Emergency Service"
+callsign: "N6BRK"
+website: "https://n6brk.org/"
+city: "Berkeley"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n6brk.org; the site names the callsign"

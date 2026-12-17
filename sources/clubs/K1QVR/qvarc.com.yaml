@@ -1,0 +1,10 @@
+name: "Quaboag Valley Amateur Radio Club"
+callsign: "K1QVR"
+website: "https://qvarc.com/"
+city: "Warren"
+region: "MA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried qvarc.com; the site names the club's name"

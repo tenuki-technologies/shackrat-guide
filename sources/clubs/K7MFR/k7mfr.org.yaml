@@ -1,0 +1,10 @@
+name: "ROGUE VALLEY AMATEUR RADIO CLUB"
+callsign: "K7MFR"
+website: "https://k7mfr.org/"
+city: "Medford"
+region: "OR"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k7mfr.org; the site names the club's name"

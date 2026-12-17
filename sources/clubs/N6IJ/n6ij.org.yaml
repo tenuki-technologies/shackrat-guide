@@ -1,0 +1,10 @@
+name: "MONTEREY BAY AMATEUR RADIO ASSOCIATION"
+callsign: "N6IJ"
+website: "https://www.n6ij.org/"
+city: "MARINA"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n6ij.org; the site names the callsign"

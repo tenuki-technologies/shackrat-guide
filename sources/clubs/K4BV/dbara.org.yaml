@@ -1,0 +1,10 @@
+name: "DAYTONA BEACH AMATEUR RADIO ASSN"
+callsign: "K4BV"
+website: "https://dbara.org/"
+city: "Daytona Beach"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried dbara.org; the site names the callsign"

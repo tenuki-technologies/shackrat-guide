@@ -1,0 +1,10 @@
+name: "PANAMA CITY AMATEUR RADIO CLUB INC"
+callsign: "W4RYZ"
+website: "https://www.w4ryz.org/"
+city: "Panama City"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4ryz.org; the site names the club's name"

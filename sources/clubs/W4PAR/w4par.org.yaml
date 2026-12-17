@@ -1,0 +1,10 @@
+name: "HEALING SPRINGS MTN VHF SOCIETY INC"
+callsign: "W4PAR"
+website: "https://www.w4par.org/"
+city: "Lexington"
+region: "NC"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4par.org; the site names the callsign"

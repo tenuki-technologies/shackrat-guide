@@ -1,0 +1,10 @@
+name: "AMATEUR RADIO TRANSMITTING SOCIETY INC"
+callsign: "W4CN"
+website: "https://arts-club.org"
+city: "Louisville"
+region: "KY"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4cn.org; the site names the callsign"

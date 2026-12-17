@@ -1,0 +1,10 @@
+name: "SOUTHERN PENNSYLVANIA COMMUNICATIONS GROUP"
+callsign: "K3AE"
+website: "https://www.k3ae.org/"
+city: "Shrewsbury"
+region: "PA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k3ae.org; the site names the callsign"

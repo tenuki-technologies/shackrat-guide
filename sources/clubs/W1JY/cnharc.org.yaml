@@ -1,0 +1,10 @@
+name: "CENTRAL NEW HAMPSHIRE AMATEUR RADIO CLUB"
+callsign: "W1JY"
+website: "https://www.cnharc.org/"
+city: "Laconia"
+region: "NH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried cnharc.org; the site names the club's name"

@@ -1,0 +1,10 @@
+name: "Elk Grove Florin Amateur Radio Club"
+callsign: "W6EGF"
+website: "https://w6egf.org/wp1/"
+city: "Sacramento"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w6egf.org; the site names the callsign"

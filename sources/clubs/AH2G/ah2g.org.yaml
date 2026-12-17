@@ -1,0 +1,10 @@
+name: "Guam Marianas Amateur Radio Club"
+callsign: "AH2G"
+website: "https://ah2g.org/"
+city: "Tamuning"
+region: "GU"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ah2g.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "LOST ECHO HAMS"
+callsign: "WA7LEH"
+website: "https://www.wa7leh.net/"
+city: "SNOHOMISH"
+region: "WA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wa7leh.net; the site names the callsign"

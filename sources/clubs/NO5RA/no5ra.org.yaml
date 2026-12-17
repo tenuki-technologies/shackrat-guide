@@ -1,0 +1,10 @@
+name: "NORTHEAST OKLAHOMA RADIO AMATEURS"
+callsign: "NO5RA"
+website: "https://no5ra.org/"
+city: "Vinita"
+region: "OK"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried no5ra.org; the site names the club's name"

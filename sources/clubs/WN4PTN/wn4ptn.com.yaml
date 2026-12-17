@@ -1,0 +1,10 @@
+name: "Portland Amateur Radio Association"
+callsign: "WN4PTN"
+website: "https://wn4ptn.com/"
+city: "Portland"
+region: "TN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wn4ptn.com; the site names the callsign"

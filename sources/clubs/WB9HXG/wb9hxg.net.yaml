@@ -1,0 +1,10 @@
+name: "MUNCIE AREA AMATEUR RADIO CLUB"
+callsign: "WB9HXG"
+website: "https://wb9hxg.net/"
+city: "Muncie"
+region: "IN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wb9hxg.net; the site names the club's name"

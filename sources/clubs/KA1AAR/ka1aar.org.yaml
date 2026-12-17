@@ -1,0 +1,10 @@
+name: "Androscoggin ARES/RACES"
+callsign: "KA1AAR"
+website: "https://www.ka1aar.org/"
+city: "Lisbon"
+region: "ME"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ka1aar.org; the site names the callsign"

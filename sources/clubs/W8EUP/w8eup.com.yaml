@@ -1,0 +1,10 @@
+name: "EASTERN UPPER PENINSULA AMATEUR RADIO"
+callsign: "W8EUP"
+website: "https://w8eup.com/"
+city: "SAULT STE MARIE"
+region: "MI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w8eup.com; the site names the callsign"

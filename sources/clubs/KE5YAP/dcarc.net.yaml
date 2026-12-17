@@ -1,0 +1,10 @@
+name: "Denton County Amateur Radio Club Inc."
+callsign: "KE5YAP"
+website: "https://www.dcarc.net/"
+city: "Denton"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried dcarc.net; the site names the club's name"

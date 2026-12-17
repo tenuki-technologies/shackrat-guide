@@ -1,0 +1,10 @@
+name: "Purchase Area Amateur Radio Society"
+callsign: "K4IRU"
+website: "https://paars.org/"
+city: "Murray"
+region: "KY"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried paars.org; the site names the club's name"

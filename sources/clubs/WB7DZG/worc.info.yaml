@@ -1,0 +1,10 @@
+name: "Western Oregon Radio Club, Inc."
+callsign: "WB7DZG"
+website: "https://worc.info/"
+city: "Beaverton"
+region: "OR"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried worc.info; the site names the club's name"

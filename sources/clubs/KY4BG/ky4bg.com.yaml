@@ -1,0 +1,10 @@
+name: "KENTUCKY COLONEL AMATEUR RADIO CLUB"
+callsign: "KY4BG"
+website: "https://ky4bg.com/"
+city: "Bowling Green"
+region: "KY"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ky4bg.com; the site names the callsign"

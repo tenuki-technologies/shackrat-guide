@@ -1,0 +1,10 @@
+name: "INDIANA CTY EMERG MNGMNT AGCY RAD CLB"
+callsign: "WB3CGY"
+website: "https://icemarc.org/"
+city: "Indiana"
+region: "PA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried icemarc.org; the site names the callsign"

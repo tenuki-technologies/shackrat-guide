@@ -1,0 +1,10 @@
+name: "BUTLER CO AMATEUR RADIO ASSO INC"
+callsign: "W3UDX"
+website: "https://bcara.net/"
+city: "Butler"
+region: "PA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried bcara.net; the site names the club's name"

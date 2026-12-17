@@ -1,0 +1,10 @@
+name: "Central West Virginia Wireless Association"
+callsign: "K8DF"
+website: "https://www.cwvwa.net/"
+city: "Clarksburg"
+region: "WV"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried cwvwa.com; the site names the callsign"

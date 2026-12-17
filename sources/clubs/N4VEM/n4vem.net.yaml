@@ -1,0 +1,10 @@
+name: "VDEM-ARCA"
+callsign: "N4VEM"
+website: "https://www.n4vem.net/"
+city: "RICHMOND"
+region: "VA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n4vem.net; the site names the callsign"

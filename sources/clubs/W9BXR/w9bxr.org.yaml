@@ -1,0 +1,10 @@
+name: "MONTGOMERY CO AR EMER CORPS INC"
+callsign: "W9BXR"
+website: "https://w9bxr.org/"
+city: "HILLSBORO"
+region: "IL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w9bxr.org; the site names the callsign"

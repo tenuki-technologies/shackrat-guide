@@ -1,0 +1,10 @@
+name: "Arrow Communication Association Inc"
+callsign: "W8RP"
+website: "https://w8rp.org/"
+city: "Ann Arbor"
+region: "MI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w8rp.org; the site names the callsign"

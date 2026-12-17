@@ -1,0 +1,10 @@
+name: "Amigos Radio Club Ashtabula"
+callsign: "KC8OH"
+website: "https://www.kc8oh.org/"
+city: "Jefferson"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried kc8oh.org; the site names the club's name"

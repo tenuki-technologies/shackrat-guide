@@ -1,0 +1,10 @@
+name: "STONE COUNTY ARES GROUP"
+callsign: "K5STO"
+website: "https://k5sto.org/"
+city: "WIGGINS"
+region: "MS"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k5sto.org; the site names the callsign"

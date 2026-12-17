@@ -1,0 +1,10 @@
+name: "SAN FERNANDO VALLEY AMATEUR RADIO CLUB"
+callsign: "W6SD"
+website: "https://w6sd.com/"
+city: "West Hills"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w6sd.com; the site names the callsign"

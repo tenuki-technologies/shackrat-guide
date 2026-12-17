@@ -1,0 +1,10 @@
+name: "JEFFERSON AMATEUR RADIO CLUB INC"
+callsign: "W5GAD"
+website: "https://w5gad.org/"
+city: "Metairie"
+region: "LA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w5gad.org; the site names the callsign"

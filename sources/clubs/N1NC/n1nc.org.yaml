@@ -1,0 +1,10 @@
+name: "NASHOBA VALLEY AMATEUR RADIO CLUB"
+callsign: "N1NC"
+website: "https://n1nc.org/"
+city: "Pepperell"
+region: "MA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n1nc.org; the site names the callsign"

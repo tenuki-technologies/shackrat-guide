@@ -1,0 +1,10 @@
+name: "LIVONIA AMATEUR RADIO CLUB"
+callsign: "K8UNS"
+website: "https://livoniaarc.com/"
+city: "LIVONIA"
+region: "MI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k8uns.org; the site names the callsign"

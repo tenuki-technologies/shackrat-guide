@@ -1,0 +1,10 @@
+name: "VACA VALLEY RADIO CLUB"
+callsign: "W6VVR"
+website: "https://w6vvr.net/"
+city: "Vacaville"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w6vvr.net; the site names the callsign"

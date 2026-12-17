@@ -1,0 +1,10 @@
+name: "MOUNTAINEER AMATEUR RADIO ASSN"
+callsign: "W8SP"
+website: "https://w8sp.org/"
+city: "Grafton"
+region: "WV"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w8sp.org; the site names the callsign"

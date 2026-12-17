@@ -1,0 +1,10 @@
+name: "TALLAHASSEE AMATEUR RADIO SOCIETY INC"
+callsign: "K4TLH"
+website: "https://www.k4tlh.org/"
+city: "Tallahassee"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k4tlh.org; the site names the callsign"

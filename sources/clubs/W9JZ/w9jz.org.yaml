@@ -1,0 +1,10 @@
+name: "FOUR LAKES AMATEUR RADIO CLUB INC"
+callsign: "W9JZ"
+website: "https://w9jz.org/"
+city: "Mount Horeb"
+region: "WI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w9jz.org; the site names the club's name"

@@ -1,0 +1,10 @@
+name: "Southernmost Illinois Emergency Radio Association"
+callsign: "WS1ERA"
+website: "https://ws1era.org/"
+city: "Carbondale"
+region: "IL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ws1era.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "Pacific County Amateur Radio Club"
+callsign: "W7RDR"
+website: "https://w7rdr.org/"
+city: "Ocean Park"
+region: "WA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w7rdr.org; the site names the club's name"

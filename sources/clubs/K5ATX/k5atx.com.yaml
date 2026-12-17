@@ -1,0 +1,10 @@
+name: "Friendly Frontier ARC"
+callsign: "K5ATX"
+website: "https://www.k5atx.com/"
+city: "Abilene"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k5atx.com; the site names the callsign"

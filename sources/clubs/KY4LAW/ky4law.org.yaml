@@ -1,0 +1,10 @@
+name: "ANDERSON RADIO CLUB"
+callsign: "KY4LAW"
+website: "https://www.ky4law.org/"
+city: "Lawrenceburg"
+region: "KY"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ky4law.org; the site names the callsign"

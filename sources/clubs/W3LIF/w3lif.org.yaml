@@ -1,0 +1,10 @@
+name: "MERCER COUNTY AMATEUR RADIO CLUB"
+callsign: "W3LIF"
+website: "https://w3lif.org/"
+city: "Sharon"
+region: "PA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w3lif.org; the site names the callsign"

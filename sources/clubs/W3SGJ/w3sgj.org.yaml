@@ -1,0 +1,10 @@
+name: "BEAVER VALLEY AMAT RAD ASSN INC"
+callsign: "W3SGJ"
+website: "https://www.w3sgj.org/"
+city: "South Heights"
+region: "PA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w3sgj.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "MUSKEGON AREA AMATEUR RADIO COUNCIL"
+callsign: "W8ZHO"
+website: "http://www.w8zho.com/main/"
+city: "MUSKEGON"
+region: "MI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w8zho.org; the site names the callsign"

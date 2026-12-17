@@ -1,0 +1,10 @@
+name: "UNIVERSITY OF TEXAS AT DALLAS AMATEUR RADIO CLB"
+callsign: "K5UTD"
+website: "https://www.k5utd.org/"
+city: "Richardson"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k5utd.org; the site names the callsign"

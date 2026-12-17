@@ -1,0 +1,10 @@
+name: "Bella Vista Radio Club"
+callsign: "N5BVA"
+website: "https://bellavistaradioclub.org/"
+city: "Rogers"
+region: "AR"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried bellavistaradioclub.org; the site names the club's name"

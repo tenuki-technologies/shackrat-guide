@@ -1,0 +1,10 @@
+name: "SNAKE RIVER AMATEUR RADIO CLUB"
+callsign: "K7SI"
+website: "https://k7si.org/"
+city: "Middleton"
+region: "ID"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k7si.org; the site names the callsign"

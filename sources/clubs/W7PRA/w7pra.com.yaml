@@ -1,0 +1,10 @@
+name: "Peak Radio Association"
+callsign: "W7PRA"
+website: "https://www.w7pra.com/"
+city: "Corvallis"
+region: "OR"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w7pra.org; the site names the callsign"

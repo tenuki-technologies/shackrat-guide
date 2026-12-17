@@ -1,0 +1,10 @@
+name: "Lakes Area Amateur Radio Club, Inc."
+callsign: "WI9ELK"
+website: "https://www.wi9elk.org/"
+city: "Elkhorn"
+region: "WI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wi9elk.org; the site names the callsign"

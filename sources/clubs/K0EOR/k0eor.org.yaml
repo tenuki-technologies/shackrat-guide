@@ -1,0 +1,10 @@
+name: "EASTERN OZARKS AMATEUR RADIO CLUB"
+callsign: "K0EOR"
+website: "https://www.k0eor.org/"
+city: "Farmington"
+region: "MO"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k0eor.org; the site names the callsign"

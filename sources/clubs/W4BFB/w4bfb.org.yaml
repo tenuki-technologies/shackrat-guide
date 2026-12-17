@@ -1,0 +1,10 @@
+name: "MECKLENBURG AMATEUR RADIO SOCIETY INC"
+callsign: "W4BFB"
+website: "https://w4bfb.org/"
+city: "CHARLOTTE"
+region: "NC"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4bfb.org; the site names the callsign"

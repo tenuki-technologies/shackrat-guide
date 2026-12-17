@@ -1,0 +1,10 @@
+name: "FILIPINO AMERICAN AMATEUR RADIO SOCIETY"
+callsign: "AF6P"
+website: "https://af6p.com/"
+city: "SAN DIEGO"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried af6p.com; the site names the callsign"

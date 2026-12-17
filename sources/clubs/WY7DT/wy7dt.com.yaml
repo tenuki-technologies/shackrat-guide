@@ -1,0 +1,10 @@
+name: "Devils Tower Amateur Radio Club"
+callsign: "WY7DT"
+website: "https://wy7dt.com/"
+city: "Sundance"
+region: "WY"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wy7dt.com; the site names the club's name"

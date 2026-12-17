@@ -1,0 +1,10 @@
+name: "PENN MAR RADIO CLUB"
+callsign: "W3MUM"
+website: "https://www.w3mum.org/"
+city: "HANOVER"
+region: "PA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w3mum.org; the site names the club's name"

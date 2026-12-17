@@ -1,0 +1,10 @@
+name: "SOUTH ALABAMA RADIO CLUB"
+callsign: "WC4M"
+website: "https://www.wc4m.club/"
+city: "Opp"
+region: "AL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wc4m.net; the site names the callsign"

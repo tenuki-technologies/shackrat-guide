@@ -1,0 +1,68 @@
+# Hosts the ShackRat Guide's crawler never reads.
+#
+# The block rule (docs/GUIDE.md): a site whose terms of service and
+# robots.txt specifically prohibit scraping its data, once we become aware
+# of it, goes on this list. A host here, or any subdomain of it, is never
+# fetched, however a link or a search result led to it. Every entry says
+# why. This file names hosts because it must, to block them; nothing else
+# does.
+#
+# It is a blocklist and not a list of what's allowed (the owner, 11 Oct
+# 2026): the crawler starts from the seeds it's given and is kept to a
+# few pages, so what it reads is bounded, and this is the safety net
+# under that.
+#
+# What this list is not: it isn't where robots.txt is handled. A site's
+# robots.txt is always obeyed, by the crawler itself, for every site, and
+# a site that disallows us isn't named here for that. And a site whose
+# page says not to copy but whose robots.txt allows us is the owner's call,
+# written in docs/GUIDE.md when it's made.
+#
+# `dart run guide_crawler check <url>` says what this decides for an address.
+
+blocked:
+  - host: repeaterbook.com
+    why: >-
+      Meets the block rule: its terms of service and robots.txt prohibit
+      scraping its data. The owner's determination (11 Oct 2026); nothing
+      read from it, nothing copied from it.
+  - host: radioreference.com
+    why: >-
+      Meets the block rule: its terms of service and robots.txt prohibit
+      scraping its data. The owner's determination (11 Oct 2026); nothing
+      read from it, nothing copied from it.
+  - host: arrl.org
+    why: >-
+      Blocked by the owner (11 Oct 2026): its terms of use prohibit using any
+      robot, spider or other automatic device or process to access the site,
+      and any copying of its material, whatever its robots.txt allows. One
+      page and its terms were read to find this, at its crawl delay; the
+      pages saved for that were deleted, and nothing was kept from it.
+  - host: tmarc.org
+    why: >-
+      Its repeater directory says that it, "and all information contained
+      within", may not be copied, reproduced or published by any means without
+      the council's written permission (read 16 Dec 2026; it has no
+      robots.txt). It had been read for facts alone, on the view that facts
+      aren't copyrightable (11 Oct 2026); the owner reversed that on 16 Dec
+      2026: the Guide doesn't read a site that forbids copying, and
+      everything taken from this one was removed.
+  - host: arcc-inc.org
+    why: >-
+      Its directory says reproduction "in any form, in whole or in part,
+      without license is strictly prohibited" (read 16 Dec 2026). Read for
+      facts until then; blocked by the owner on 16 Dec 2026, and everything
+      taken from it removed.
+  - host: ilra.net
+    why: >-
+      Its directory says reproduction of material from any of its pages
+      without written permission is strictly prohibited (read 16 Dec 2026).
+      Read for facts until then; blocked by the owner on 16 Dec 2026, and
+      everything taken from it removed.
+  - host: 220sma.org
+    why: >-
+      Its list grants the right to publish it only if it is published in
+      total, with credit (read 16 Dec 2026). The Guide publishes facts, never
+      a list whole, so it can't keep that condition, and a grant it can't keep
+      is no grant. Read for facts until then; blocked by the owner on 16 Dec
+      2026, and everything taken from it removed.

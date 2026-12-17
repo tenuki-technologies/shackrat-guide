@@ -1,0 +1,10 @@
+name: "DE KALB COUNTY AMATEUR RADIO CLUB"
+callsign: "W4DGH"
+website: "https://w4dgh.org/"
+city: "Huntsville"
+region: "AL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4dgh.org; the site names the callsign"

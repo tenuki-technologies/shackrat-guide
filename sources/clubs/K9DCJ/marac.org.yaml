@@ -1,0 +1,10 @@
+name: "MOBILE AMATEUR RADIO AWARDS CLUB INC"
+callsign: "K9DCJ"
+website: "https://marac.org/"
+city: "South Sioux City"
+region: "NE"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried marac.org; the site names the club's name"

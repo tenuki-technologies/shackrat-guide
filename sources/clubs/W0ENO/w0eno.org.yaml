@@ -1,0 +1,10 @@
+name: "LONGMONT AMATEUR RADIO CLUB INC"
+callsign: "W0ENO"
+website: "https://w0eno.org/"
+city: "Longmont"
+region: "CO"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w0eno.org; the site names the callsign"

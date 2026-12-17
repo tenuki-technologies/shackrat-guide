@@ -1,0 +1,10 @@
+name: "PRINCETON UNIVERSITY AMATEUR RADIO CLUB"
+callsign: "W2PU"
+website: "https://w2pu.org/"
+city: "Princeton"
+region: "NJ"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w2pu.org; the site names the callsign"

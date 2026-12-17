@@ -1,0 +1,10 @@
+name: "DAVIS COUNTY AMATEUR RADIO CLUB"
+callsign: "K7DAV"
+website: "https://www.dcarc.net/"
+city: "BOUNTIFUL"
+region: "UT"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried dcarc.net; the site names the club's name"

@@ -1,0 +1,10 @@
+name: "TWIN STATE RADIO CLUB INC"
+callsign: "W1FN"
+website: "https://w1fn.org/"
+city: "Canaan"
+region: "NH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w1fn.org; the site names the callsign"

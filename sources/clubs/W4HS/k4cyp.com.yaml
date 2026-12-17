@@ -1,0 +1,10 @@
+name: "Wayne County Amateur Radio Association"
+callsign: "W4HS"
+website: "http://www.k4cyp.com/"
+city: "Goldsboro"
+region: "NC"
+country: "US"
+found:
+  via: "club-link"
+  on: "2026-10-16"
+  detail: "linked from https://www.ncarrl.org/clubs/index.html as \"Wayne County Amateur Radio Association\"; it redirects to https://k4cyp.com/; the site names the club's name"

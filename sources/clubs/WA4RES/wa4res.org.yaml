@@ -1,0 +1,10 @@
+name: "Loudoun County ARES"
+callsign: "WA4RES"
+website: "https://wa4res.org/"
+city: "Ashburn"
+region: "VA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wa4res.org; the site names the callsign"

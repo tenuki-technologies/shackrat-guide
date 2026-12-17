@@ -1,0 +1,10 @@
+name: "SAINT JOSEPH COUNTY EMA"
+callsign: "WB9AGX"
+website: "https://radiocommunicationsvolunteers.org/"
+city: "South Bend"
+region: "IN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wb9agx.org; the site names the callsign"

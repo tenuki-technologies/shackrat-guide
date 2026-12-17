@@ -1,0 +1,10 @@
+name: "Salinas Valley Repeater Group"
+callsign: "W6DXW"
+website: "https://w6dxw.com/"
+city: "Salinas"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w6dxw.com; the site names the callsign"

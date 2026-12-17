@@ -1,0 +1,10 @@
+name: "BERGEN AMATEUR RADIO ASSOC"
+callsign: "K2BAR"
+website: "https://www.bara.org/"
+city: "Washington Township"
+region: "NJ"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried bara.org; the site names the callsign"

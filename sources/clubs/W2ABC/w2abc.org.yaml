@@ -1,0 +1,10 @@
+name: "BROADCAST EMPLOYEES AMATEUR RADIO SOCIETY INC"
+callsign: "W2ABC"
+website: "https://w2abc.org/"
+city: "New York City"
+region: "NY"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w2abc.org; the site names the callsign"

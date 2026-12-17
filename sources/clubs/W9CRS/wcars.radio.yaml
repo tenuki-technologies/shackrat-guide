@@ -1,0 +1,10 @@
+name: "Windy City Amateur Radio Society"
+callsign: "W9CRS"
+website: "https://wcars.radio/"
+city: "Eola"
+region: "IL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wcars.radio; the site names the club's name"

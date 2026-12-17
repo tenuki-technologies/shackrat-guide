@@ -1,0 +1,10 @@
+name: "KNOX COUNTY AMATEUR RADIO CLUB"
+callsign: "W9GFD"
+website: "https://www.w9gfd.org/"
+city: "Williamsfield"
+region: "IL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w9gfd.org; the site names the callsign"

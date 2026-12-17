@@ -1,0 +1,10 @@
+name: "COWTOWN AMATEUR RADIO CLUB"
+callsign: "K5COW"
+website: "https://k5cow.org/"
+city: "FORT WORTH"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k5cow.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "Southern Ohio Amateur Radio Association, Inc"
+callsign: "W8SOE"
+website: "https://w8soe.org/"
+city: "Ironton"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w8soe.org; the site names the callsign"

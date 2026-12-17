@@ -1,0 +1,10 @@
+name: "Summit County Of Ohio Skywarn"
+callsign: "K8SCS"
+website: "https://k8scs.com/"
+city: "Akron"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k8scs.com; the site names the callsign"

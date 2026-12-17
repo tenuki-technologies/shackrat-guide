@@ -1,0 +1,10 @@
+name: "WESTERN TIDEWATER RADIO ASSOCIATION"
+callsign: "WT4RA"
+website: "https://www.wt4ra.org/"
+city: "SMITHFIELD"
+region: "VA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wt4ra.org; the site names the callsign"

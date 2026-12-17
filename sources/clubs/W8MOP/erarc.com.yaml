@@ -1,0 +1,10 @@
+name: "East River Amateur Radio Club Inc"
+callsign: "W8MOP"
+website: "https://erarc.com/"
+city: "Bluefield"
+region: "WV"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried erarc.com; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "Knights Amateur Radio Society"
+callsign: "KC2US"
+website: "https://kc2us.org/"
+city: "Bridgeton"
+region: "NJ"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried kc2us.org; the site names the callsign"

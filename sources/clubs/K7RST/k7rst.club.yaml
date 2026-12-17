@@ -1,0 +1,10 @@
+name: "RADIO SOCIETY OF TUCSON"
+callsign: "K7RST"
+website: "https://k7rst.club/"
+city: "Tucson"
+region: "AZ"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k7rst.org; the site names the callsign"

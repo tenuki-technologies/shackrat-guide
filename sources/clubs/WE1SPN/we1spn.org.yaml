@@ -1,0 +1,10 @@
+name: "Worldwide Amateur Radio Club"
+callsign: "WE1SPN"
+website: "https://we1spn.org/"
+city: "Bristol"
+region: "CT"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried we1spn.org; the site names the callsign"

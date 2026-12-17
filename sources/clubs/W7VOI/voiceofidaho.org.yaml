@@ -1,0 +1,10 @@
+name: "VOICE OF IDAHO AMATEUR RADIO CLUB"
+callsign: "W7VOI"
+website: "https://voiceofidaho.org/"
+city: "BOISE"
+region: "ID"
+country: "US"
+found:
+  via: "coordinator-link"
+  on: "2026-10-12"
+  detail: "linked beside W7VOI on https://www.idahoarrl.info/repeaters2.html; the site does not name the callsign"

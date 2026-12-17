@@ -1,0 +1,10 @@
+name: "RARITAN VALLEY RADIO CLUB"
+callsign: "W2QW"
+website: "https://www.w2qw.org/"
+city: "Raritan"
+region: "NJ"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w2qw.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "Illinois Valley Amateur Radio Club"
+callsign: "W9ACU"
+website: "https://ivarc.org/"
+city: "Frederick"
+region: "IL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ivarc.org; the site names the club's name"

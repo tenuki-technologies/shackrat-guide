@@ -1,0 +1,10 @@
+name: "OZARK AMATEUR RADIO CLUB"
+callsign: "K5OZK"
+website: "https://k5ozk.net/"
+city: "Cotter"
+region: "AR"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k5ozk.net; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "Sonoma Mountain Repeater Society"
+callsign: "KO6ORL"
+website: "https://smrs.us/"
+city: "Petaluma"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried smrs.us; the site names the club's name"

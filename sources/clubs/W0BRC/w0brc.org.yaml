@@ -1,0 +1,10 @@
+name: "Boonville Amateur Radio Club"
+callsign: "W0BRC"
+website: "https://w0brc.org/"
+city: "Boonville"
+region: "MO"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w0brc.org; the site names the callsign"

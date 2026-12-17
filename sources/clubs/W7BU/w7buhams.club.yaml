@@ -1,0 +1,10 @@
+name: "SUNSET EMPIRE AMATEUR RADIO CLUB"
+callsign: "W7BU"
+website: "https://w7buhams.club/"
+city: "Astoria"
+region: "OR"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w7bu.com; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "NATIONAL WORLD WAR 1 MUSEUM AMATEUR RADIO CLUB"
+callsign: "WW1USA"
+website: "https://theworldwar.org/amateur-radio"
+city: "KANSAS CITY"
+region: "MO"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ww1usa.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "KAMIAK BUTTE AMATEUR REPEATER ASSOCIATION"
+callsign: "KB7ARA"
+website: "https://kbara.org/"
+city: "Spokane"
+region: "WA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried kbara.org; the site names the callsign"

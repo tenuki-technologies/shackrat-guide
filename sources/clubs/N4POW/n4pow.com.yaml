@@ -1,0 +1,10 @@
+name: "Powhatan Area Radio Club"
+callsign: "N4POW"
+website: "https://www.n4pow.com/"
+city: "Powhatan"
+region: "VA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n4pow.com; the site names the callsign"

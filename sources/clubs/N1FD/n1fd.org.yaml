@@ -1,0 +1,10 @@
+name: "NASHUA AREA RADIO CLUB"
+callsign: "N1FD"
+website: "https://www.n1fd.org/"
+city: "Hollis"
+region: "NH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n1fd.org; the site names the callsign"

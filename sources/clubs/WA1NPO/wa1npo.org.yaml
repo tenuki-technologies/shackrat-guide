@@ -1,0 +1,10 @@
+name: "WHITMAN AMATEUR RADIO CLUB INC"
+callsign: "WA1NPO"
+website: "https://wa1npo.org/"
+city: "Whitman"
+region: "MA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wa1npo.org; the site names the callsign"

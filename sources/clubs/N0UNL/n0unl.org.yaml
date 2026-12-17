@@ -1,0 +1,10 @@
+name: "UNL Amateur Radio Club"
+callsign: "N0UNL"
+website: "https://n0unl.org/"
+city: "Lincoln"
+region: "NE"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n0unl.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "DETROIT LAKES AMATEUR RADIO CLUB"
+callsign: "W0EMZ"
+website: "https://www.w0emz.org/"
+city: "Detroit Lakes"
+region: "MN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w0emz.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "Antelope Valley Amateur Radio Club Inc"
+callsign: "K6OX"
+website: "https://k6ox.club/"
+city: "PALMDALE"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k6ox.club; the site names the callsign"

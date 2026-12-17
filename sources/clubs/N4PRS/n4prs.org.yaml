@@ -1,0 +1,10 @@
+name: "Pamlico Amateur Radio Society, Ltd"
+callsign: "N4PRS"
+website: "https://www.n4prs.org/"
+city: "Oriental"
+region: "NC"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n4prs.org; the site names the callsign"

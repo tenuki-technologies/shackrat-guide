@@ -1,0 +1,10 @@
+name: "MOTOROLA AMATEUR RADIO CLUB OF NORTH TEXAS"
+callsign: "K5MOT"
+website: "https://k5mot.net/node"
+city: "Rhome"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k5mot.net; the site names the callsign"

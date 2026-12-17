@@ -1,0 +1,10 @@
+name: "RAPPAHANNOCK VALLEY AMATEUR RADIO CLUB"
+callsign: "K4TS"
+website: "http://rvarc.club"
+city: "Fredericksburg"
+region: "VA"
+country: "US"
+found:
+  via: "club-link"
+  on: "2026-10-16"
+  detail: "linked from https://www.ws4va.org/Resources.html as \"Rappahannock Valley Amateur Radio Club\"; https://www.qsl.net/rvarc/ says it has moved to http://rvarc.club; it redirects to https://sites.google.com/view/rvarc-va; the site names the callsign"

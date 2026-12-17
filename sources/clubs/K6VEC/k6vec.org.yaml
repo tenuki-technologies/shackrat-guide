@@ -1,0 +1,10 @@
+name: "K6VEC Amateur Radio Group"
+callsign: "K6VEC"
+website: "https://k6vec.org/"
+city: "Laguna Hills"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k6vec.org; the site names the callsign"

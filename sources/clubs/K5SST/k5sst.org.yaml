@@ -1,0 +1,10 @@
+name: "Hopkins County Amateur Radio Club"
+callsign: "K5SST"
+website: "https://k5sst.org/"
+city: "Sulphur Springs"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k5sst.org; the site names the callsign"

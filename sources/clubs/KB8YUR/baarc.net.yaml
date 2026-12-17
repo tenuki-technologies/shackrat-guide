@@ -1,0 +1,10 @@
+name: "BAY AREA AMATEUR RADIO CLUB"
+callsign: "KB8YUR"
+website: "https://baarc.net/"
+city: "Bay City"
+region: "MI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried baarc.net; the site names the club's name"

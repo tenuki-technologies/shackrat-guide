@@ -1,0 +1,10 @@
+name: "TRI COUNTY AMATEUR RADIO CLUB"
+callsign: "WX4TC"
+website: "https://wx4tc.com/"
+city: "Hoschton"
+region: "GA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wx4tc.com; the site names the callsign"

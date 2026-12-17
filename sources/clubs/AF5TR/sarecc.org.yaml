@@ -1,0 +1,10 @@
+name: "SKAGIT AMATEUR RADIO EMERGENCY COMM CLUB"
+callsign: "AF5TR"
+website: "https://sarecc.org/"
+city: "Anacortes"
+region: "WA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried sarecc.org; the site names the club's name"

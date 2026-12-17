@@ -1,0 +1,10 @@
+name: "PILGRIM AMATEUR WIRELESS ASSN"
+callsign: "KA1GG"
+website: "https://ka1gg.org/"
+city: "ASSONET"
+region: "MA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ka1gg.org; the site names the club's name"

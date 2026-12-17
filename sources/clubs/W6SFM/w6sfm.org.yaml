@@ -1,0 +1,10 @@
+name: "SAMUEL F MORSE AMATEUR RADIO CLUB"
+callsign: "W6SFM"
+website: "https://w6sfm.org/"
+city: "Fair Oaks"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w6sfm.org; the site names the callsign"

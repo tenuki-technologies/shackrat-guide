@@ -1,0 +1,10 @@
+name: "Niagara Frontier Radiosport"
+callsign: "NF2RS"
+website: "https://www.nf2rs.org/"
+city: "North Tonawanda"
+region: "NY"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried nf2rs.org; the site names the club's name"

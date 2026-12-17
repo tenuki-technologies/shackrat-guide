@@ -1,0 +1,10 @@
+name: "GREAT RIVER AMATEUR RADIO CLUB"
+callsign: "W0DBQ"
+website: "https://www.w0dbq.org"
+city: "Dubuque"
+region: "IA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w0dbq.org; the site names the club's name"

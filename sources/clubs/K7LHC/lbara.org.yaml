@@ -1,0 +1,10 @@
+name: "LONDON BRIDGE AMATEUR RADIO ASSOCIATION"
+callsign: "K7LHC"
+website: "https://lbara.org/"
+city: "Lake Havasu City"
+region: "AZ"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried lbara.org; the site names the club's name"

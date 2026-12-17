@@ -1,0 +1,10 @@
+name: "American Legion Hale Combest Post 315 Amateur Radio Club"
+callsign: "KI5WIZ"
+website: "https://ki5wiz.org/"
+city: "Wylie"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ki5wiz.org; the site names the callsign"

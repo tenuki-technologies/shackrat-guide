@@ -1,0 +1,10 @@
+name: "MAJORS FIELD RADIO CLUB"
+callsign: "W5NNI"
+website: "https://w5nni.org/"
+city: "FARMERSVILLE"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w5nni.org; the site names the callsign"

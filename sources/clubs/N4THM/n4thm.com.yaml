@@ -1,0 +1,10 @@
+name: "TURKEY HEAVEN MT REPEATER ASSOC"
+callsign: "N4THM"
+website: "https://n4thm.com/"
+city: "Ranburne"
+region: "AL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n4thm.com; the site names the callsign"

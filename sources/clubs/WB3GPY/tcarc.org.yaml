@@ -1,0 +1,10 @@
+name: "Tioga County Amateur Radio Club"
+callsign: "WB3GPY"
+website: "https://tcarc.org/"
+city: "Wellsboro"
+region: "PA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried tcarc.org; the site names the callsign"

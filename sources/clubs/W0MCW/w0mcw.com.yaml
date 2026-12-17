@@ -1,0 +1,10 @@
+name: "NORTH IOWA AMATEUR RADIO CLUB"
+callsign: "W0MCW"
+website: "https://w0mcw.com/"
+city: "MASON CITY"
+region: "IA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w0mcw.com; the site names the callsign"

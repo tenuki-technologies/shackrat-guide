@@ -1,0 +1,10 @@
+name: "Fox Island Amateur Radio Club"
+callsign: "WA7FI"
+website: "https://fiarc.us/"
+city: "Fox Island"
+region: "WA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried fiarc.us; the site names the club's name"

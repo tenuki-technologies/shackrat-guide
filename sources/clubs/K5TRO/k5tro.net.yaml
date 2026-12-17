@@ -1,0 +1,10 @@
+name: "MILLS COUNTY AMATEUR RADIO CLUB"
+callsign: "K5TRO"
+website: "https://www.k5tro.net/"
+city: "GOLDTHWAITE"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k5tro.net; the site names the callsign"

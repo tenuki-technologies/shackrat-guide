@@ -1,0 +1,10 @@
+name: "PORT ST LUCIE AMATEUR RADIO ASSN INC"
+callsign: "K4PSL"
+website: "https://pslara.org/"
+city: "Port Saint Lucie"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried pslara.org; the site names the club's name"

@@ -1,0 +1,10 @@
+name: "HAZEL PARK AMATEUR RADIO CLUB"
+callsign: "W8HP"
+website: "https://hparc.org/"
+city: "Hazel Park"
+region: "MI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried hparc.org; the site names the club's name"

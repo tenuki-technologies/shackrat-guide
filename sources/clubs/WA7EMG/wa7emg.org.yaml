@@ -1,0 +1,10 @@
+name: "Emergency Management Group Washington"
+callsign: "WA7EMG"
+website: "https://wa7emg.org/"
+city: "Sumner"
+region: "WA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wa7emg.org; the site names the callsign"

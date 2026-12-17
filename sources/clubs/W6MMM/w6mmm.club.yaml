@@ -1,0 +1,10 @@
+name: "WILLITS AMATEUR RADIO SOCIETY"
+callsign: "W6MMM"
+website: "https://w6mmm.club/"
+city: "Willits"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w6mmm.club; the site names the callsign"

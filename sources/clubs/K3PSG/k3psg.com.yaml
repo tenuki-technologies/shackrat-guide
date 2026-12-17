@@ -1,0 +1,10 @@
+name: "BUTLER COUNTY AMATEUR RADIO PUBLIC SERVICE GRP"
+callsign: "K3PSG"
+website: "https://k3psg.com/"
+city: "Prospect"
+region: "PA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k3psg.org; the site names the callsign"

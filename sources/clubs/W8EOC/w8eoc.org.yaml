@@ -1,0 +1,10 @@
+name: "MEDINA TWO METER GROUP"
+callsign: "W8EOC"
+website: "https://w8eoc.org/"
+city: "Medina"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w8eoc.org; the site names the callsign"

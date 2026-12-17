@@ -1,0 +1,10 @@
+name: "TEMPLE AMATEUR RADIO CLUB INC"
+callsign: "W5LM"
+website: "https://tarc.org/"
+city: "TEMPLE"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried tarc.org; the site names the callsign"

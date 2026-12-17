@@ -1,0 +1,10 @@
+name: "SWLA Link"
+callsign: "KI5YIJ"
+website: "https://swlalink.com/"
+city: "Lake Charles"
+region: "LA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried swlalink.com; the site names the club's name"

@@ -1,0 +1,10 @@
+name: "MOTOROLA AMATEUR RADIO CLUB"
+callsign: "K9MOT"
+website: "https://www.qsl.net/k9mot/"
+city: "Schaumburg"
+region: "IL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k9mot.net; the site names the callsign"

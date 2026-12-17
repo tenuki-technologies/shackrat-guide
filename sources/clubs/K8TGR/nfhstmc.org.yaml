@@ -1,0 +1,10 @@
+name: "Newton Falls Technology And Multimedia Club"
+callsign: "K8TGR"
+website: "http://www.nfhstmc.org"
+city: "Newton Falls"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k8tgr.org; the site names the callsign"

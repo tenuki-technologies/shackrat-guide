@@ -1,0 +1,10 @@
+name: "NEOS AMATEUR RADIO ASSOCIATION"
+callsign: "N1ARA"
+website: "https://www.n1ara.org/"
+city: "PORTLAND"
+region: "OR"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n1ara.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "CUMBERLAND VALLEY AMATEUR RADIO CLUB"
+callsign: "W3ACH"
+website: "https://www.w3ach.com/"
+city: "Chambersburg"
+region: "PA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w3ach.com; the site names the callsign"

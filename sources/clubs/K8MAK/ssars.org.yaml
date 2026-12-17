@@ -1,0 +1,10 @@
+name: "South Shore Amateur Radio Society"
+callsign: "K8MAK"
+website: "https://ssars.org/"
+city: "Cleveland"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ssars.org; the site names the club's name"

@@ -1,0 +1,10 @@
+name: "GATEWAY AMATEUR RADIO CLUB"
+callsign: "K4GAR"
+website: "https://k4gar.com/"
+city: "CLEVELAND"
+region: "GA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k4gar.com; the site names the callsign"

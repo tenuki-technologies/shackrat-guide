@@ -1,0 +1,10 @@
+name: "PORT CITY AMATEUR RADIO CLUB"
+callsign: "W1WQM"
+website: "https://w1wqm.org/"
+city: "Stratham"
+region: "NH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w1wqm.org; the site names the club's name"

@@ -1,0 +1,10 @@
+name: "Virginia Defense Force Radio Group"
+callsign: "K4VDF"
+website: "https://k4vdf.org/"
+city: "Richmond"
+region: "VA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k4vdf.org; the site names the callsign"

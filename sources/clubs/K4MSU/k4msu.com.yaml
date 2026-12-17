@@ -1,0 +1,10 @@
+name: "MURRAY STATE UNIV AMA RADIO CLUB"
+callsign: "K4MSU"
+website: "https://k4msu.com/"
+city: "Murray"
+region: "KY"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k4msu.com; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "TULSA AMATEUR RADO CLUB INC"
+callsign: "W5IAS"
+website: "https://w5ias.com/"
+city: "Tulsa"
+region: "OK"
+country: "US"
+found:
+  via: "coordinator-link"
+  on: "2026-10-12"
+  detail: "linked beside W5IAS on https://oklahomarepeatersociety.org/ORSIFreqs.html; the site names the callsign"

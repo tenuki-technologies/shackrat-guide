@@ -1,0 +1,10 @@
+name: "LONGVIEW EAST TEXAS AMATEUR RADIO CLUB"
+callsign: "K5LET"
+website: "https://www.letarc.org/"
+city: "LONGVIEW"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried letarc.org; the site names the callsign"

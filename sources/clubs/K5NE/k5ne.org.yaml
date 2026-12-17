@@ -1,0 +1,10 @@
+name: "Benton Amateur Radio Society"
+callsign: "K5NE"
+website: "https://k5ne.org/"
+city: "Benton"
+region: "AR"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k5ne.org; the site names the callsign"

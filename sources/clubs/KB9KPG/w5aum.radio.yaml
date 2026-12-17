@@ -1,0 +1,10 @@
+name: "Washington County Amateur Radio Club"
+callsign: "KB9KPG"
+website: "https://w5aum.radio/"
+city: "Salem"
+region: "IN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wcarc.radio; the site names the club's name"

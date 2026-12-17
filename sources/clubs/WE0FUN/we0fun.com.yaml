@@ -1,0 +1,10 @@
+name: "Fun Machine Linked Repeater System"
+callsign: "WE0FUN"
+website: "https://www.we0fun.com/"
+city: "Canon City"
+region: "CO"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried we0fun.com; the site names the club's name"

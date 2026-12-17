@@ -1,0 +1,10 @@
+name: "Mingus Mountain Repeater Group Inc"
+callsign: "K7MRG"
+website: "https://k7mrg.org/"
+city: "Chino Valley"
+region: "AZ"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k7mrg.org; the site names the callsign"

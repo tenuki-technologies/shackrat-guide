@@ -1,0 +1,10 @@
+name: "Oakland Radio Communication Association"
+callsign: "WW6OR"
+website: "https://www.ww6or.org/"
+city: "Piedmont"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ww6or.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "Jennings County Amateur Radio Association Inc"
+callsign: "KC9TME"
+website: "https://www.jcara.club/"
+city: "Scipio"
+region: "IN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried jcara.club; the site names the club's name"

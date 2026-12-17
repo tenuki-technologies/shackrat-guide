@@ -1,0 +1,10 @@
+name: "GRAYS HARBOR AMATEUR RADIO CLUB INC"
+callsign: "W7ZA"
+website: "https://www.gharc.net/"
+city: "Aberdeen"
+region: "WA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w7za.org; the site names the callsign"

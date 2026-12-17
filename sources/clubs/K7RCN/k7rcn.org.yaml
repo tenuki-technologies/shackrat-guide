@@ -1,0 +1,10 @@
+name: "Radio Amateur Club Of Oneida Neighbors"
+callsign: "K7RCN"
+website: "https://www.k7rcn.org/"
+city: "Malad"
+region: "ID"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k7rcn.org; the site names the callsign"

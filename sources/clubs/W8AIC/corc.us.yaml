@@ -1,0 +1,10 @@
+name: "CENTRAL OHIO RADIO CLUB INC"
+callsign: "W8AIC"
+website: "https://corc.us/"
+city: "Sunbury"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried corc.us; the site names the club's name"

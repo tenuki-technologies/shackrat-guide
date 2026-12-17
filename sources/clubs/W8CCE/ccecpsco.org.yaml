@@ -1,0 +1,10 @@
+name: "Charlevoix Cheboygan Emmet Counties Public Service Communication Organization"
+callsign: "W8CCE"
+website: "https://ccecpsco.org/"
+city: "East Jordan"
+region: "MI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ccecpsco.org; the site names the callsign"

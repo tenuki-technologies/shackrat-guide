@@ -1,0 +1,10 @@
+name: "Claremont MakerSpace Amateur Radio Club"
+callsign: "W1CMS"
+website: "https://claremontmakerspace.org/w1cms/"
+city: "Grantham"
+region: "NH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w1cms.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "SARATOGA AMATEUR RADIO ASSN"
+callsign: "K6SA"
+website: "http://k6sa.net/wp/"
+city: "SARATOGA"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k6sa.org; the site names the callsign"

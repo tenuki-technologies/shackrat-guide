@@ -1,0 +1,10 @@
+name: "POCATELLO AMATEUR RADIO CLUB"
+callsign: "N7PI"
+website: "http://www.pocatelloarc.org/pages/static/pocatello_repeater_INTRO.htm"
+city: "POCATELLO"
+region: "ID"
+country: "US"
+found:
+  via: "coordinator-link"
+  on: "2026-10-12"
+  detail: "linked beside N7PI on https://www.idahoarrl.info/repeaters2.html; the site names the callsign"

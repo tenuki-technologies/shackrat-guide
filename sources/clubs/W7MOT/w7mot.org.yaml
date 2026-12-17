@@ -1,0 +1,10 @@
+name: "MOTOROLA AMATEUR RADIO CLUB OF ARIZONA"
+callsign: "W7MOT"
+website: "https://w7mot.org/"
+city: "Mesa"
+region: "AZ"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w7mot.org; the site names the callsign"

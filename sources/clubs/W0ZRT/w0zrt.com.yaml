@@ -1,0 +1,10 @@
+name: "CENTRAL DAKOTA AMATEUR RAD CLUB INC"
+callsign: "W0ZRT"
+website: "https://w0zrt.com/"
+city: "Bismarck"
+region: "ND"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w0zrt.com; the site names the callsign"

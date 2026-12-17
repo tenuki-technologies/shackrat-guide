@@ -1,0 +1,10 @@
+name: "General Motors Amateur Radio Club"
+callsign: "WW8GM"
+website: "https://gmarc.org/"
+city: "Southgate"
+region: "MI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried gmarc.org; the site names the callsign"

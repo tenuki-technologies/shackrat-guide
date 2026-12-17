@@ -1,0 +1,10 @@
+name: "XRX Amateur Radio Club"
+callsign: "W2XRX"
+website: "https://xarc.us/"
+city: "Ontario"
+region: "NY"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried xarc.us; the site names the callsign"

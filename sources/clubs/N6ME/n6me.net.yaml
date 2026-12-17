@@ -1,0 +1,10 @@
+name: "Western Amateur Radio Association"
+callsign: "N6ME"
+website: "https://n6me.net/"
+city: "Fullerton"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n6me.net; the site names the callsign"

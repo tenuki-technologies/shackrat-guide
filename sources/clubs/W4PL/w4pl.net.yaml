@@ -1,0 +1,10 @@
+name: "CHATTANOOGA OLD TIMERS AMAT RAD SOC"
+callsign: "W4PL"
+website: "https://www.w4pl.net/"
+city: "Ooltewah"
+region: "TN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4pl.net; the site names the callsign"

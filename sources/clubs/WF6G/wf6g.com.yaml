@@ -1,0 +1,10 @@
+name: "MADERA COUNTY AMATEUR RADIO CLUB"
+callsign: "WF6G"
+website: "https://wf6g.com/"
+city: "MADERA"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wf6g.com; the site names the callsign"

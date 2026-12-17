@@ -1,0 +1,10 @@
+name: "Foster City Amateur Radio Emergency Service Inc"
+callsign: "K6FOS"
+website: "https://fcares.org/"
+city: "San Mateo"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried fcares.org; the site names the club's name"

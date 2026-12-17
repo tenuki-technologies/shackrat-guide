@@ -1,0 +1,10 @@
+name: "PINELLAS COUNTY AUXILIARY COMMUNICATION SERV"
+callsign: "W4ACS"
+website: "https://www.pcacs.org/"
+city: "Clearwater"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried pcacs.org; the site names the callsign"

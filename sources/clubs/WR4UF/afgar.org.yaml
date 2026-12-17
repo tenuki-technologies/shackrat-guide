@@ -1,0 +1,10 @@
+name: "Alumni And Friends Of Gator Amateur Radio"
+callsign: "WR4UF"
+website: "https://afgar.org/"
+city: "Gainesville"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried afgar.org; the site names the club's name"

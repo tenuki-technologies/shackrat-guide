@@ -1,0 +1,10 @@
+name: "DICKSON COUNTY AMATEUR RADIO CLUB"
+callsign: "WC4DC"
+website: "https://wc4dc.org/"
+city: "Dickson"
+region: "TN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wc4dc.org; the site names the callsign"

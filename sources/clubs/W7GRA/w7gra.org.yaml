@@ -1,0 +1,10 @@
+name: "Grande Ronde Radio Amateur Association"
+callsign: "W7GRA"
+website: "https://w7gra.org/"
+city: "La Grande"
+region: "OR"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w7gra.org; the site names the callsign"

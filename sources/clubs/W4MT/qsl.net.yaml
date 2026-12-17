@@ -1,0 +1,10 @@
+name: "PENINSULA AMATEUR RADIO CLUB"
+callsign: "W4MT"
+website: "https://www.qsl.net/w4mt/"
+city: "NEWPORT NEWS"
+region: "VA"
+country: "US"
+found:
+  via: "club-link"
+  on: "2026-10-16"
+  detail: "linked from https://www.arrlva.com/clubs.php as \"Peninsula ARC\"; the site names the callsign"

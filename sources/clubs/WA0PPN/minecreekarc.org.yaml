@@ -1,0 +1,10 @@
+name: "MINE CREEK ARC"
+callsign: "WA0PPN"
+website: "https://minecreekarc.org/"
+city: "La Cygne"
+region: "KS"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried minecreekarc.org; the site names the club's name"

@@ -1,0 +1,10 @@
+name: "Waldo County ARES RACES Assn"
+callsign: "W1EMA"
+website: "https://www.wcara.org/"
+city: "KNOX"
+region: "ME"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wcara.org; the site names the callsign"

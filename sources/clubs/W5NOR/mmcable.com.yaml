@@ -1,0 +1,10 @@
+name: "SOUTH CANADIAN AMATEUR RADIO SOCIETY"
+callsign: "W5NOR"
+website: "http://www.mmcable.com/scars"
+city: "Norman"
+region: "OK"
+country: "US"
+found:
+  via: "coordinator-link"
+  on: "2026-10-12"
+  detail: "linked beside W5NOR on https://oklahomarepeatersociety.org/ORSIFreqs.html; the site does not name the callsign"

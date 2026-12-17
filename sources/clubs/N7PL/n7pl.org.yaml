@@ -1,0 +1,10 @@
+name: "PORT LUDLOW AMATEUR RADIO CLUB"
+callsign: "N7PL"
+website: "https://n7pl.org/"
+city: "PORT LUDLOW"
+region: "WA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n7pl.org; the site names the callsign"

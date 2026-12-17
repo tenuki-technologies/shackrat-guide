@@ -1,0 +1,10 @@
+name: "Henderson Amateur Radio Club"
+callsign: "W7HEN"
+website: "https://w7hen.org/"
+city: "Las Vegas"
+region: "NV"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w7hen.org; the site names the callsign"

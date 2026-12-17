@@ -1,0 +1,10 @@
+name: "METRO AREA REPEATER ASSN INC"
+callsign: "WD0HWT"
+website: "https://wd0hwt.net/"
+city: "White Bear Lake"
+region: "MN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wd0hwt.net; the site names the callsign"

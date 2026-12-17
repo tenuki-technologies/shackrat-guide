@@ -1,0 +1,10 @@
+name: "TENNESSEE TECH AMATEUR RADIO SOCIETY"
+callsign: "WA4UCE"
+website: "https://www.wa4uce.net/"
+city: "Cookeville"
+region: "TN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wa4uce.net; the site names the callsign"

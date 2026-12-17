@@ -1,0 +1,10 @@
+name: "Daytona Beach CERT ARC"
+callsign: "N4DAB"
+website: "https://n4dab.com/"
+city: "Daytona Beach"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n4dab.com; the site names the club's name"

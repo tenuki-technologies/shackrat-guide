@@ -1,0 +1,10 @@
+name: "CHARLESTON AMATEUR RADIO SOCIETY INC"
+callsign: "WA4USN"
+website: "https://www.wa4usn.org/"
+city: "North Charleston"
+region: "SC"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wa4usn.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "Nuevo Friends And Family Amateur Radio Club"
+callsign: "K6NFF"
+website: "https://www.nffarc.com/"
+city: "Nuevo"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried nffarc.com; the site names the club's name"

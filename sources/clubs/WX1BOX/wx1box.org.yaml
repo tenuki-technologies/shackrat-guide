@@ -1,0 +1,10 @@
+name: "Norton Skywarn Amateur Radio Club"
+callsign: "WX1BOX"
+website: "https://wx1box.org/"
+city: "New Bedford"
+region: "MA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wx1box.org; the site names the callsign"

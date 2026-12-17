@@ -1,0 +1,10 @@
+name: "NORTH FLORIDA AMATEUR RADIO SOC"
+callsign: "W4IZ"
+website: "https://nofarsjax.com/"
+city: "Jacksonville"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4iz.org; the site names the callsign"

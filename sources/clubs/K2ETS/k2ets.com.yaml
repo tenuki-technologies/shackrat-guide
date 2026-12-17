@@ -1,0 +1,10 @@
+name: "ELECTRONIC TECHNOLOGY SOCIETY OF NJ INC"
+callsign: "K2ETS"
+website: "https://k2ets.com/"
+city: "South Amboy"
+region: "NJ"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k2ets.com; the site names the callsign"

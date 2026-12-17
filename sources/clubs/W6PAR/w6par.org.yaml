@@ -1,0 +1,10 @@
+name: "Paradise Amateur Radio Society"
+callsign: "W6PAR"
+website: "https://w6par.org/"
+city: "Magalia"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w6par.org; the site names the callsign"

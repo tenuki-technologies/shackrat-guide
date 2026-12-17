@@ -1,0 +1,10 @@
+name: "FAYETTE COUNTY AMATEUR RADIO CLUB, INC."
+callsign: "KK4GQ"
+website: "https://kk4gq.org/"
+city: "SENOIA"
+region: "GA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried kk4gq.org; the site names the club's name"

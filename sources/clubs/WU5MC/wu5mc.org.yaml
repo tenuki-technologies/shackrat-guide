@@ -1,0 +1,10 @@
+name: "Marine Corps Amateur Radio Club"
+callsign: "WU5MC"
+website: "https://wu5mc.org/"
+city: "Fredericksburg"
+region: "VA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wu5mc.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "WICHITA AMATEUR RADIO SOCIETY"
+callsign: "N5WF"
+website: "https://n5wf.org/"
+city: "Wichita Falls"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n5wf.org; the site names the callsign"

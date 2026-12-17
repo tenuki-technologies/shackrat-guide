@@ -1,0 +1,10 @@
+name: "STATE LINE AMATEUR RADIO CLUB"
+callsign: "KB0DYA"
+website: "https://kb0dya.org/"
+city: "BOWMAN"
+region: "ND"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried kb0dya.org; the site names the callsign"

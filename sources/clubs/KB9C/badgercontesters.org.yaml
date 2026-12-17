@@ -1,0 +1,10 @@
+name: "BADGER CONTESTERS"
+callsign: "KB9C"
+website: "https://badgercontesters.org/"
+city: "Marshfield"
+region: "WI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried badgercontesters.org; the site names the callsign"

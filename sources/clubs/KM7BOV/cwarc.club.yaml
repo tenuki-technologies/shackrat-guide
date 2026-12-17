@@ -1,0 +1,10 @@
+name: "Central Wyoming Amateur Radio Club"
+callsign: "KM7BOV"
+website: "https://cwarc.club/"
+city: "Lander"
+region: "WY"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried cwarc.club; the site names the club's name"

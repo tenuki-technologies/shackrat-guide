@@ -1,0 +1,10 @@
+name: "SAINT CLOUD AMATEUR RADIO CLUB"
+callsign: "W0SV"
+website: "https://w0sv.club/"
+city: "Waite Park"
+region: "MN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w0sv.club; the site names the callsign"

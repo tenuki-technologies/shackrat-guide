@@ -1,0 +1,10 @@
+name: "Bedford County Amateur Radio Society"
+callsign: "KI4NJJ"
+website: "https://bcars.org/"
+city: "Bell Buckle"
+region: "TN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried bcars.org; the site names the club's name"

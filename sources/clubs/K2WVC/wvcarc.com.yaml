@@ -1,0 +1,10 @@
+name: "West Valley City Amature Radio Club"
+callsign: "K2WVC"
+website: "https://www.wvcarc.com/"
+city: "West Valley City"
+region: "UT"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wvcarc.com; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "PURDUE AMATEUR RADIO CLUB"
+callsign: "W9YB"
+website: "https://w9yb.org/"
+city: "West Lafayette"
+region: "IN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w9yb.org; the site names the callsign"

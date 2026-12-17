@@ -1,0 +1,10 @@
+name: "PINE STATE AMATEUR RADIO CLUB"
+callsign: "N1ME"
+website: "https://n1me.org/"
+city: "Carmel"
+region: "ME"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n1me.org; the site names the callsign"

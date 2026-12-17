@@ -1,0 +1,10 @@
+name: "Big Horn Basin Amateur Radio Club"
+callsign: "KI7W"
+website: "https://www.ki7w.org/"
+city: "Thermopolis"
+region: "WY"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ki7w.org; the site names the callsign"

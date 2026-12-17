@@ -1,0 +1,10 @@
+name: "LAKE MONROE AMATEUR RADIO SOCIETY"
+callsign: "N4EH"
+website: "https://lmars.org/"
+city: "Longwood"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried lmars.org; the site names the callsign"

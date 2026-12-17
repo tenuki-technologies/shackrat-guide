@@ -1,0 +1,10 @@
+name: "Delta Amateur Radio Club"
+callsign: "KD6ARC"
+website: "https://www.darc.club/"
+city: "Brentwood"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried darc.club; the site names the callsign"

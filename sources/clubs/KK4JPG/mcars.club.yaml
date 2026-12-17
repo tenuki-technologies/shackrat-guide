@@ -1,0 +1,10 @@
+name: "Monroe County Amateur Radio Society Inc"
+callsign: "KK4JPG"
+website: "https://mcars.club/"
+city: "Forsyth"
+region: "GA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried mcars.club; the site names the club's name"

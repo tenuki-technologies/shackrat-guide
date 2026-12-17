@@ -1,0 +1,10 @@
+name: "GALLATIN HAM RADIO CLUB"
+callsign: "W7ED"
+website: "https://w7ed.com/"
+city: "Bozeman"
+region: "MT"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w7ed.com; the site names the callsign"

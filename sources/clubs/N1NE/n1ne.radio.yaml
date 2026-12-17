@@ -1,0 +1,10 @@
+name: "RHODE ISLAND RADIO ARC"
+callsign: "N1NE"
+website: "https://n1ne.radio/"
+city: "CHARLESTOWN"
+region: "RI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n1ne.radio; the site names the callsign"

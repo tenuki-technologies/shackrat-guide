@@ -1,0 +1,10 @@
+name: "BRISTOL COUNTY REPEATER ASSOCIATION INC"
+callsign: "WA1DGW"
+website: "https://bcra.club/bcrawprel/"
+city: "TIVERTON"
+region: "RI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried bcra.club; the site names the callsign"

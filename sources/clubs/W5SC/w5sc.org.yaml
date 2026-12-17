@@ -1,0 +1,10 @@
+name: "SAN ANTONIO RADIO CLUB"
+callsign: "W5SC"
+website: "https://w5sc.org/"
+city: "SAN ANTONIO"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w5sc.org; the site names the callsign"

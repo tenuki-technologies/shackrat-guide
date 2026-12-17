@@ -1,0 +1,10 @@
+name: "CHEHALIS VALLEY AMATEUR RADIO SOCIETY"
+callsign: "K7PG"
+website: "https://cvars.org/"
+city: "Chehalis"
+region: "WA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried cvars.org; the site names the callsign"

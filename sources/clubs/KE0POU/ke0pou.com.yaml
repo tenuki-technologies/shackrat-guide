@@ -1,0 +1,10 @@
+name: "Northland Amateur Communications Group"
+callsign: "KE0POU"
+website: "https://ke0pou.com/"
+city: "Mason City"
+region: "IA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ke0pou.com; the site names the callsign"

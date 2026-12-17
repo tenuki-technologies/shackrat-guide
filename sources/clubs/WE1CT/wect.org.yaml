@@ -1,0 +1,10 @@
+name: "Worcester Emergency Communications Team"
+callsign: "WE1CT"
+website: "https://wect.org/"
+city: "Webster"
+region: "MA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wect.org; the site names the club's name"

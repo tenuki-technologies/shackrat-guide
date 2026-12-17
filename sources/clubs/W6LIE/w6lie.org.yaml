@@ -1,0 +1,10 @@
+name: "KERN COUNTY CENTRAL VALLEY AMATEUR RAD CLB INC"
+callsign: "W6LIE"
+website: "https://w6lie.org/"
+city: "Bakersfield"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w6lie.org; the site names the callsign"

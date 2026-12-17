@@ -1,0 +1,10 @@
+name: "RICHARDSON WIRELESS KLUB INC"
+callsign: "K5RWK"
+website: "https://www.k5rwk.org/"
+city: "Richardson"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k5rwk.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "Lincoln County MO Auxiliary Communications Association"
+callsign: "W0ACA"
+website: "https://w0aca.org/"
+city: "Moscow Mills"
+region: "MO"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w0aca.org; the site names the club's name"

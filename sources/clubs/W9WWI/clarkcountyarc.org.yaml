@@ -1,0 +1,10 @@
+name: "CLARK COUNTY AMATEUR RADIO CLUB"
+callsign: "W9WWI"
+website: "https://www.clarkcountyarc.org/"
+city: "Sellersburg"
+region: "IN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w9wwi.org; the site names the callsign"

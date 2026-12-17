@@ -1,0 +1,10 @@
+name: "NORTHERN OHIO AMATEUR RADIO SOCIETY"
+callsign: "K8KRG"
+website: "https://www.noars.net/"
+city: "Avon Lake"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried noars.net; the site names the club's name"

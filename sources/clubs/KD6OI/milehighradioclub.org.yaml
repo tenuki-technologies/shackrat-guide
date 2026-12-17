@@ -1,0 +1,10 @@
+name: "Mile High Radio Club"
+callsign: "KD6OI"
+website: "https://milehighradioclub.org/"
+city: "Idyllwild"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried milehighradioclub.org; the site names the callsign"

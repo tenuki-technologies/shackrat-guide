@@ -1,0 +1,10 @@
+name: "GOLD COAST AMATEUR RADIO ASSOCIATION INC"
+callsign: "W4BUG"
+website: "https://www.w4bug.org/"
+city: "Pompano Beach"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4bug.org; the site names the callsign"

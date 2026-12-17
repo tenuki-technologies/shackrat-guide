@@ -1,0 +1,10 @@
+name: "VIRGINIA BEACH AMATEUR RADIO CLUB INC"
+callsign: "W4UG"
+website: "https://w4ug.com/"
+city: "Virginia Beach"
+region: "VA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4ug.com; the site names the callsign"

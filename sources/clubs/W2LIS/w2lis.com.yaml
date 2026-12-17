@@ -1,0 +1,10 @@
+name: "575 Long Island Amateur Radio Simplex"
+callsign: "W2LIS"
+website: "https://www.w2lis.com/"
+city: "Hampton Bays"
+region: "NY"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w2lis.com; the site names the callsign"

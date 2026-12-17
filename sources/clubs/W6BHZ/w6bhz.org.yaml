@@ -1,0 +1,10 @@
+name: "CAL POLY AMATEUR RADIO CLUB"
+callsign: "W6BHZ"
+website: "https://www.w6bhz.org/"
+city: "SAN LUIS OBISPO"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w6bhz.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "Tupelo Amateur Radio Club"
+callsign: "K5TUP"
+website: "https://k5tup.org/"
+city: "Fulton"
+region: "MS"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k5tup.org; the site names the callsign"

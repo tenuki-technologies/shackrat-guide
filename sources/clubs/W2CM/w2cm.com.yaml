@@ -1,0 +1,10 @@
+name: "LIVERPOOL AMATEUR REPEATER CLUB INC"
+callsign: "W2CM"
+website: "https://www.w2cm.com/"
+city: "SYRACUSE"
+region: "NY"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w2cm.com; the site names the callsign"

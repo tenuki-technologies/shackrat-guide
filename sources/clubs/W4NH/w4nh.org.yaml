@@ -1,0 +1,10 @@
+name: "Fourlanders Contest Team, Inc."
+callsign: "W4NH"
+website: "https://w4nh.org/"
+city: "ALPHARETTA"
+region: "GA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4nh.org; the site names the callsign"

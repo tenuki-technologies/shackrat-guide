@@ -1,0 +1,10 @@
+name: "West Valley Amateur Radio Association"
+callsign: "W6PIY"
+website: "https://wvara.org/"
+city: "San Jose"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wvara.org; the site names the club's name"

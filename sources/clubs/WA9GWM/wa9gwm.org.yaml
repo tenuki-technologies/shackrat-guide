@@ -1,0 +1,10 @@
+name: "BIG THUNDER AMATEUR RADIO CLUB"
+callsign: "WA9GWM"
+website: "https://wa9gwm.org/"
+city: "BELVIDERE"
+region: "IL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wa9gwm.org; the site names the callsign"

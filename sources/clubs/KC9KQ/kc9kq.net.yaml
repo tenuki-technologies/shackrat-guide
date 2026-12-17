@@ -1,0 +1,10 @@
+name: "HIDDEN VALLEYS AMATEUR RADIO CLUB"
+callsign: "KC9KQ"
+website: "https://www.kc9kq.net/"
+city: "Platteville"
+region: "WI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried kc9kq.net; the site names the callsign"

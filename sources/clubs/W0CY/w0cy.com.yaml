@@ -1,0 +1,10 @@
+name: "CENTRAL KANSAS AMATEUR RADIO CLUB"
+callsign: "W0CY"
+website: "https://www.w0cy.com/"
+city: "Salina"
+region: "KS"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w0cy.com; the site names the callsign"

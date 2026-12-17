@@ -1,0 +1,10 @@
+name: "MAHONING VALLEY AMATEUR RADIO ASSOCIATION INC"
+callsign: "W8QLY"
+website: "https://mvara.org/"
+city: "Youngstown"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried mvara.org; the site names the club's name"

@@ -1,0 +1,10 @@
+name: "PITTSBURG CO AMATEUR RADIO CLUB"
+callsign: "W5CUQ"
+website: "https://www.w5cuq.org/"
+city: "McAlester"
+region: "OK"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w5cuq.org; the site names the callsign"

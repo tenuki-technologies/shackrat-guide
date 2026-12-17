@@ -1,0 +1,10 @@
+name: "CALHOUN COUNTY AMATEUR RADIO ASSOC"
+callsign: "WB4GNA"
+website: "https://annistonhamradio.com/"
+city: "Anniston"
+region: "AL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wb4gna.com; the site names the callsign"

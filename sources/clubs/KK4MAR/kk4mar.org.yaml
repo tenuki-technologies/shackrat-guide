@@ -1,0 +1,10 @@
+name: "MAYLAND AMATEUR RADIO CLUB"
+callsign: "KK4MAR"
+website: "https://kk4mar.org/"
+city: "Bakersville"
+region: "NC"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried kk4mar.org; the site names the callsign"

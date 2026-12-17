@@ -1,0 +1,10 @@
+name: "MICHIANA AMATEUR RADIO CLUB INC"
+callsign: "W9AB"
+website: "https://w9ab.org/"
+city: "South Bend"
+region: "IN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w9ab.org; the site names the callsign"

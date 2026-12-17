@@ -1,0 +1,10 @@
+name: "KILOCYCLE CLB OF FT WORTH TX INC"
+callsign: "W5SH"
+website: "https://w5sh.net/"
+city: "FORT WORTH"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w5sh.net; the site names the callsign"

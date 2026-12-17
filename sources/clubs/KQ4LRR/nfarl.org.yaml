@@ -1,0 +1,10 @@
+name: "North Fulton Amateur Radio League"
+callsign: "KQ4LRR"
+website: "https://nfarl.org/"
+city: "Roswell"
+region: "GA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried nfarl.org; the site names the club's name"

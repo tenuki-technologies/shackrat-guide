@@ -1,0 +1,10 @@
+name: "MARSHALL AMATEUR RADIO CLUB"
+callsign: "NN4SA"
+website: "https://www.nn4sa.org/"
+city: "Huntsville"
+region: "AL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried nn4sa.org; the site names the callsign"

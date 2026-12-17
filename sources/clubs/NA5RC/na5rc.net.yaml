@@ -1,0 +1,10 @@
+name: "North American Radio Communications"
+callsign: "NA5RC"
+website: "https://na5rc.net/"
+city: "Baytown"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried na5rc.net; the site names the callsign"

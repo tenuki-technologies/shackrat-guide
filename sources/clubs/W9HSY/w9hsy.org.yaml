@@ -1,0 +1,10 @@
+name: "MADISON AREA REPEATER ASSN INC"
+callsign: "W9HSY"
+website: "https://w9hsy.org/"
+city: "Stoughton"
+region: "WI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w9hsy.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "Northeast Wireless Radio Club"
+callsign: "NW2C"
+website: "https://nw2c.org/"
+city: "Bayside"
+region: "NY"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried nw2c.org; the site names the callsign"

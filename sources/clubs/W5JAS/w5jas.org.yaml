@@ -1,0 +1,10 @@
+name: "LAKES AREA AMATEUR RADIO CLUB"
+callsign: "W5JAS"
+website: "https://w5jas.org/"
+city: "Jasper"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w5jas.org; the site names the callsign"

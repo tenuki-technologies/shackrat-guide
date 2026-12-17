@@ -1,0 +1,10 @@
+name: "Berry Mountain Amateur Radio Club"
+callsign: "KB3VDL"
+website: "https://kb3vdl.net/"
+city: "Williamstown"
+region: "PA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried kb3vdl.net; the site names the callsign"

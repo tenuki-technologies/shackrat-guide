@@ -1,0 +1,10 @@
+name: "BEARS OF MANCHESTER"
+callsign: "W1BRS"
+website: "https://w1brs.com/"
+city: "Manchester"
+region: "CT"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w1brs.com; the site names the callsign"

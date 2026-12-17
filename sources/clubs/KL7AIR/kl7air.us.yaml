@@ -1,0 +1,10 @@
+name: "ELMENDORF AMATEUR RADIO SOCIETY"
+callsign: "KL7AIR"
+website: "https://kl7air.us/"
+city: "Anchorage"
+region: "AK"
+country: "US"
+found:
+  via: "owner"
+  on: "2026-10-12"
+  detail: "given by the owner; named from its FCC licence"

@@ -1,0 +1,10 @@
+name: "LAPEER COUNTY AMATEUR RADIO ASSOCIATION"
+callsign: "W8LAP"
+website: "https://www.w8lap.com/"
+city: "Lapeer"
+region: "MI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w8lap.com; the site names the callsign"

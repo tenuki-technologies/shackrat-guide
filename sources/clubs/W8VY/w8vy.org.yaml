@@ -1,0 +1,10 @@
+name: "KALAMAZOO AMATEUR RADIO CLUB"
+callsign: "W8VY"
+website: "https://w8vy.org/"
+city: "Kalamazoo"
+region: "MI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w8vy.org; the site names the callsign"

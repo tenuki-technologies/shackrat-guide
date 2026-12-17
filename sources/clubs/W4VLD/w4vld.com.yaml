@@ -1,0 +1,10 @@
+name: "Valdosta Amateur Radio Club"
+callsign: "W4VLD"
+website: "https://www.w4vld.com/"
+city: "Valdosta"
+region: "GA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4vld.com; the site names the callsign"

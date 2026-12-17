@@ -1,0 +1,10 @@
+name: "Woodmont Amateur Radio Association"
+callsign: "W1WDT"
+website: "https://www.wara.club/"
+city: "Milford"
+region: "CT"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wara.club; the site names the callsign"

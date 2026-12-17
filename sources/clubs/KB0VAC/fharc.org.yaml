@@ -1,0 +1,10 @@
+name: "FLINT HILLS AMATEUR RADIO CLUB"
+callsign: "KB0VAC"
+website: "https://fharc.org/"
+city: "AUGUSTA"
+region: "KS"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried fharc.org; the site names the callsign"

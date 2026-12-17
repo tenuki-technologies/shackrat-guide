@@ -1,0 +1,10 @@
+name: "WHITLEY COUNTY AMATEUR RADIO CLUB"
+callsign: "WC9AR"
+website: "https://wcarc.org/"
+city: "COLUMBIA CITY"
+region: "IN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wcarc.org; the site names the club's name"

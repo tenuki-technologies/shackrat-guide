@@ -1,0 +1,10 @@
+name: "FORT SMITH AREA AMATEUR RADIO CLUB"
+callsign: "W5ANR"
+website: "https://www.fsaarc.org/"
+city: "Fort Smith"
+region: "AR"
+country: "US"
+found:
+  via: "coordinator-link"
+  on: "2026-10-12"
+  detail: "linked beside W5ANR on https://oklahomarepeatersociety.org/ORSIFreqs.html; the site does not name the callsign"

@@ -1,0 +1,10 @@
+name: "Nassau County EMCOMM"
+callsign: "NC2EC"
+website: "https://www.nc2ec.org/"
+city: "Carle Place"
+region: "NY"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried nc2ec.org; the site names the callsign"

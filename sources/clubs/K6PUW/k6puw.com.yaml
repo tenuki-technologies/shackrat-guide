@@ -1,0 +1,10 @@
+name: "VALLEY DIGITAL AMATEUR RADIO CLUB"
+callsign: "K6PUW"
+website: "https://www.k6puw.com/"
+city: "NORTH HILLS"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k6puw.com; the site names the callsign"

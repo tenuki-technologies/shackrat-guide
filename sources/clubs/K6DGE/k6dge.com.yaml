@@ -1,0 +1,10 @@
+name: "Dorothy Grant Elementary School Amateur Radio Club"
+callsign: "K6DGE"
+website: "http://k6dge.com"
+city: "Fontana"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k6dge.org; the site names the callsign"

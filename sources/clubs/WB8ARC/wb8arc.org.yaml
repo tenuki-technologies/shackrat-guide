@@ -1,0 +1,10 @@
+name: "West Bloomfield Amateur Radio Club"
+callsign: "WB8ARC"
+website: "https://wb8arc.org/"
+city: "Troy"
+region: "MI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wb8arc.org; the site names the callsign"

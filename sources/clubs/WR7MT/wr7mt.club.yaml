@@ -1,0 +1,10 @@
+name: "Montana Repeater Link Association"
+callsign: "WR7MT"
+website: "https://www.wr7mt.club/"
+city: "Billings"
+region: "MT"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wr7mt.club; the site names the callsign"

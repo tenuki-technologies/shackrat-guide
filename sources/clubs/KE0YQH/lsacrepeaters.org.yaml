@@ -1,0 +1,10 @@
+name: "LSAC Repeaters"
+callsign: "KE0YQH"
+website: "https://www.lsacrepeaters.org/"
+city: "Aitkin"
+region: "MN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried lsacrepeaters.org; the site names the club's name"

@@ -1,0 +1,10 @@
+name: "PLANO AMATEUR RADIO CLUB"
+callsign: "K5PRK"
+website: "https://k5prk.net"
+city: "LUCAS"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k5prk.com; the site names the callsign"

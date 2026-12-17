@@ -1,0 +1,10 @@
+name: "BIG BEAR AMATEUR RADIO CLUB"
+callsign: "K6BB"
+website: "https://bbarc.org/"
+city: "BIG BEAR LAKE"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried bbarc.org; the site names the club's name"

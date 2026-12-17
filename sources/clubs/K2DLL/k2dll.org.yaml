@@ -1,0 +1,10 @@
+name: "SARATOGA COUNTY RACES ASSN INC"
+callsign: "K2DLL"
+website: "https://www.k2dll.org/"
+city: "Greenwich"
+region: "NY"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k2dll.org; the site names the callsign"

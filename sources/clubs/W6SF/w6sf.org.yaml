@@ -1,0 +1,10 @@
+name: "Stockton-Delta Amateur Radio Club"
+callsign: "W6SF"
+website: "https://w6sf.org/"
+city: "Stockton"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w6sf.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "TURLOCK AMATEUR RADIO CLUB INC"
+callsign: "W6BXN"
+website: "https://w6bxn.org/"
+city: "Turlock"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w6bxn.org; the site names the callsign"

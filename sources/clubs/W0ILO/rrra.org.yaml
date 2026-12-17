@@ -1,0 +1,10 @@
+name: "RED RIVER RADIO AMATEURS"
+callsign: "W0ILO"
+website: "https://rrra.org/"
+city: "FARGO"
+region: "ND"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried rrra.org; the site names the club's name"

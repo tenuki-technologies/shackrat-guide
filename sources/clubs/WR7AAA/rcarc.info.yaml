@@ -1,0 +1,10 @@
+name: "RAINBOW CANYONS AMATEUR RADIO CLUB"
+callsign: "WR7AAA"
+website: "https://rcarc.info/"
+city: "Cedar City"
+region: "UT"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried rcarc.info; the site names the callsign"

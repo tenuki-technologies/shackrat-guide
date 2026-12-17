@@ -1,0 +1,10 @@
+name: "Montague County Amateur Radio Club"
+callsign: "WX5ARC"
+website: "https://wx5arc.org/"
+city: "Bowie"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wx5arc.org; the site names the callsign"

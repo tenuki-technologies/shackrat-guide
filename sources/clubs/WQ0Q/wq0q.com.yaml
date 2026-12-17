@@ -1,0 +1,10 @@
+name: "Kansas Exiles Amateur Radio Club"
+callsign: "WQ0Q"
+website: "https://wq0q.com/"
+city: "Fort Worth"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wq0q.com; the site names the club's name"

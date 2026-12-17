@@ -1,0 +1,10 @@
+name: "NORTH HILLS RADIO CLUB INC"
+callsign: "K6IS"
+website: "https://k6is.org/"
+city: "Sacramento"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k6is.org; the site names the callsign"

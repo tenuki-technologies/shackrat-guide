@@ -1,0 +1,10 @@
+name: "WEST CENTRAL OHIO AMATEUR RADIO ASSOCIATION"
+callsign: "WC8OH"
+website: "https://wcoara.org/"
+city: "Kettering"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wcoara.org; the site names the callsign"

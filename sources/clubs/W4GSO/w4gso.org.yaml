@@ -1,0 +1,10 @@
+name: "GREENSBORO AMATEUR RADIO ASSOCIATION"
+callsign: "W4GSO"
+website: "https://www.w4gso.org/"
+city: "GREENSBORO"
+region: "NC"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4gso.org; the site names the callsign"

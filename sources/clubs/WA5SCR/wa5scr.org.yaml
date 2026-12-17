@@ -1,0 +1,10 @@
+name: "South Coast Reflector"
+callsign: "WA5SCR"
+website: "https://wa5scr.org/"
+city: "Spring"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wa5scr.org; the site names the club's name"

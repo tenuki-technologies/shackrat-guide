@@ -1,0 +1,10 @@
+name: "LAKE COUNTY ARES ASSOCIATION"
+callsign: "N4FLA"
+website: "https://k4fc.org/"
+city: "Leesburg"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n4fla.org; the site names the callsign"

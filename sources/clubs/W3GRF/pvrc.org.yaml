@@ -1,0 +1,10 @@
+name: "POTOMAC VALLEY RADIO CLUB"
+callsign: "W3GRF"
+website: "https://www.pvrc.org/"
+city: "Annapolis"
+region: "MD"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried pvrc.org; the site names the club's name"

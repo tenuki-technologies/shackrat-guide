@@ -1,0 +1,10 @@
+name: "Coal Country Amateur Radio Club"
+callsign: "WV8CCC"
+website: "https://www.wv8ccc.org/"
+city: "Madison"
+region: "WV"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wv8ccc.org; the site names the callsign"

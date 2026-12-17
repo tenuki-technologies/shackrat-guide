@@ -1,0 +1,10 @@
+name: "Lake Conroe Amateur Radio Club"
+callsign: "AC5LC"
+website: "https://ac5lc.org/"
+city: "Willis"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ac5lc.org; the site names the callsign"

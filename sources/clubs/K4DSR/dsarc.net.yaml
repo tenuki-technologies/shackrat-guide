@@ -1,0 +1,10 @@
+name: "Deep South Amateur Radio Club"
+callsign: "K4DSR"
+website: "https://dsarc.net/"
+city: "Theodore"
+region: "AL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried dsarc.net; the site names the callsign"

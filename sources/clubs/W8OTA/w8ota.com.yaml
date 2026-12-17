@@ -1,0 +1,10 @@
+name: "WASHTENAW ON THE AIR"
+callsign: "W8OTA"
+website: "https://www.w8ota.com/"
+city: "SALINE"
+region: "MI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w8ota.com; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "BLUE ORIGIN AMATEUR RADIO CLUB"
+callsign: "WB7UE"
+website: "https://wb7ue.org/"
+city: "KENT"
+region: "WA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wb7ue.org; the site names the callsign"

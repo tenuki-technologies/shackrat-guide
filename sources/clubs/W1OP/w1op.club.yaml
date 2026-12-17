@@ -1,0 +1,10 @@
+name: "PROVIDENCE RADIO ASSOCIATION INC"
+callsign: "W1OP"
+website: "https://w1op.club"
+city: "Johnston"
+region: "RI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w1op.org; the site names the callsign"

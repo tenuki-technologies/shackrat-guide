@@ -1,0 +1,10 @@
+name: "ARIZONA DESERT 10 10 CHAPTER"
+callsign: "K7AZX"
+website: "https://k7azx.com/"
+city: "Gilbert"
+region: "AZ"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k7azx.com; the site names the callsign"

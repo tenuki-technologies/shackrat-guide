@@ -1,0 +1,10 @@
+name: "HANCOCK AMATEUR RADIO CLUB"
+callsign: "W9ATG"
+website: "https://w9atg.org/"
+city: "Greenfield"
+region: "IN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w9atg.org; the site names the callsign"

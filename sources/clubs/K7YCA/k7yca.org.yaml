@@ -1,0 +1,10 @@
+name: "Yavapai County ARES/RACES"
+callsign: "K7YCA"
+website: "https://www.k7yca.org/"
+city: "Congress"
+region: "AZ"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k7yca.org; the site names the club's name"

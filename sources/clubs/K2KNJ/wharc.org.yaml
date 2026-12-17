@@ -1,0 +1,10 @@
+name: "West Hudson Amateur Radio Club"
+callsign: "K2KNJ"
+website: "https://www.wharc.org/"
+city: "Kearny"
+region: "NJ"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wharc.org; the site names the club's name"

@@ -1,0 +1,10 @@
+name: "Nelson County KY Post 42 American Legion Amateur Radio Club"
+callsign: "KB4KY"
+website: "https://kb4ky.org/"
+city: "Bardstown"
+region: "KY"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried kb4ky.org; the site names the callsign"

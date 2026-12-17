@@ -1,0 +1,10 @@
+name: "Starved Rock Radio Club Inc"
+callsign: "W9MKS"
+website: "https://www.w9mks.org/"
+city: "LENORE"
+region: "IL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w9mks.org; the site names the callsign"

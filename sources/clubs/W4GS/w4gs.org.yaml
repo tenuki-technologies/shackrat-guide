@@ -1,0 +1,10 @@
+name: "GRAND STRAND AMATEUR RADIO CLUB INC"
+callsign: "W4GS"
+website: "https://w4gs.org/"
+city: "Green Sea"
+region: "SC"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4gs.org; the site names the club's name"

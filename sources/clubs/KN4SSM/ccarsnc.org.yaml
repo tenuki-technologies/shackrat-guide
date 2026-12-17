@@ -1,0 +1,10 @@
+name: "Cleveland County Amateur Radio Service"
+callsign: "KN4SSM"
+website: "http://ccarsnc.org/"
+city: "Shelby"
+region: "NC"
+country: "US"
+found:
+  via: "club-link"
+  on: "2026-10-16"
+  detail: "linked from https://www.ncarrl.org/clubs/index.html as \"Cleveland County Amateur Radio Service\"; the site names the club's name"

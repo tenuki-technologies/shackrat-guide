@@ -1,0 +1,10 @@
+name: "State Line Radio Club"
+callsign: "N3SLC"
+website: "https://n3slc.net/"
+city: "Elkton"
+region: "MD"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n3slc.net; the site names the callsign"

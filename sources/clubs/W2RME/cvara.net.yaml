@@ -1,0 +1,10 @@
+name: "CHENANGO VALLEY AMATEUR RADIO ASSOCIATION, INC"
+callsign: "W2RME"
+website: "https://cvara.net/"
+city: "Norwich"
+region: "NY"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried cvara.net; the site names the callsign"

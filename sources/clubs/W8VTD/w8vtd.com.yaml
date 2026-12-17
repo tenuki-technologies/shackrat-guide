@@ -1,0 +1,10 @@
+name: "WARREN AMATEUR RADIO ASSOCIATION"
+callsign: "W8VTD"
+website: "https://w8vtd.com"
+city: "Warren"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w8vtd.org; the site names the callsign"

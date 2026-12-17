@@ -1,0 +1,10 @@
+name: "AMATEUR RADIO EMERGENCY SERVICE OF DOUGLAS AND ELBERT COUNTIES"
+callsign: "WA0DE"
+website: "https://aresdec.org/"
+city: "Parker"
+region: "CO"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried aresdec.org; the site names the club's name"

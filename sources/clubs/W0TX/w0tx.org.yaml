@@ -1,0 +1,10 @@
+name: "DENVER RADIO CLUB INC"
+callsign: "W0TX"
+website: "https://w0tx.org/"
+city: "Golden"
+region: "CO"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w0tx.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "Jonestown Mountain Repeater Association"
+callsign: "KB3TCF"
+website: "https://jmra.club/"
+city: "Plymouth"
+region: "PA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried jmra.club; the site names the club's name"

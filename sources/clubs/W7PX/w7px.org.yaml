@@ -1,0 +1,10 @@
+name: "HELLGATE AMATEUR RADIO CLUB"
+callsign: "W7PX"
+website: "https://www.w7px.org/"
+city: "Missoula"
+region: "MT"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w7px.org; the site names the callsign"

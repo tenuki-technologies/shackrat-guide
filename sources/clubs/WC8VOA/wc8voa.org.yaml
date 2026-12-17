@@ -1,0 +1,10 @@
+name: "West Chester Amateur Radio Association"
+callsign: "WC8VOA"
+website: "https://wc8voa.org/"
+city: "West Chester"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wc8voa.org; the site names the callsign"

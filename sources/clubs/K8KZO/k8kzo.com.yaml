@@ -1,0 +1,10 @@
+name: "SOUTHWESTERN MICHIGAN AMA RAD TEAM"
+callsign: "K8KZO"
+website: "https://k8kzo.com/"
+city: "Portage"
+region: "MI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k8kzo.com; the site names the callsign"

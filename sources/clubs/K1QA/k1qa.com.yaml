@@ -1,0 +1,10 @@
+name: "K1QA Amateur Radio Society"
+callsign: "K1QA"
+website: "https://k1qa.com/"
+city: "Calais"
+region: "ME"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k1qa.com; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "West Rockingham NHARES Club"
+callsign: "K1WRK"
+website: "https://k1wrk.org/"
+city: "Derry"
+region: "NH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k1wrk.org; the site names the callsign"

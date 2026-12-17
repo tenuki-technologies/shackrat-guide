@@ -1,0 +1,10 @@
+name: "SAN LUIS VALLEY AMATEUR RADIO ASSOCIATION"
+callsign: "K0SLV"
+website: "https://k0slv.com/"
+city: "MONTE VISTA"
+region: "CO"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k0slv.com; the site names the callsign"

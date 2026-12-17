@@ -1,0 +1,10 @@
+name: "TRI COUNTY AMATEUR RADIO CLUB INC"
+callsign: "WC5C"
+website: "https://www.wc5c.org/"
+city: "AZLE"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wc5c.org; the site names the callsign"

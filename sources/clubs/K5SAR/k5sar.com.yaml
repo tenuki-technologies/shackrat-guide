@@ -1,0 +1,10 @@
+name: "SHREVEPORT AMATEUR RADIO ASSN"
+callsign: "K5SAR"
+website: "https://www.k5sar.com/"
+city: "SHREVEPORT"
+region: "LA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k5sar.com; the site names the callsign"

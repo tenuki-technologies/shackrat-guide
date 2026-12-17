@@ -1,0 +1,10 @@
+name: "LINCOLN COUNTY AMATEUR RADIO GROUP"
+callsign: "K7LBY"
+website: "https://lcarg.com/"
+city: "LIBBY"
+region: "MT"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried lcarg.com; the site names the callsign"

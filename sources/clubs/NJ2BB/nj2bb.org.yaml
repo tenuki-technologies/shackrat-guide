@@ -1,0 +1,10 @@
+name: "Battleship New Jersey Amateur Radio Station"
+callsign: "NJ2BB"
+website: "https://nj2bb.org/"
+city: "Barnegat"
+region: "NJ"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried nj2bb.org; the site names the callsign"

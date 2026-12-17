@@ -1,0 +1,10 @@
+name: "Portland Internet Radio Group"
+callsign: "N7PIR"
+website: "https://n7pir.org/"
+city: "Sandy"
+region: "OR"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n7pir.org; the site names the callsign"

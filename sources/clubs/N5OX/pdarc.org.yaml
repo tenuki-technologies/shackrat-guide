@@ -1,0 +1,10 @@
+name: "Prairie Dog Amateur Radio Club"
+callsign: "N5OX"
+website: "https://pdarc.org/"
+city: "Childress"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried pdarc.org; the site names the club's name"

@@ -1,0 +1,10 @@
+name: "COWTOWN AMATEUR RADIO CLUB"
+callsign: "W5SJZ"
+website: "https://w5sjz.com/"
+city: "FORT WORTH"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w5sjz.com; the site names the callsign"

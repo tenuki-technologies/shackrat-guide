@@ -1,0 +1,10 @@
+name: "GLOUCESTER COUNTY AMATEUR RADIO CLUB INC"
+callsign: "W2MMD"
+website: "https://w2mmd.org/"
+city: "Pitman"
+region: "NJ"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w2mmd.org; the site names the club's name"

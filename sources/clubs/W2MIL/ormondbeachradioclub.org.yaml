@@ -1,0 +1,10 @@
+name: "Ormond Beach Radio Club"
+callsign: "W2MIL"
+website: "https://ormondbeachradioclub.org/"
+city: "Ormond Beach"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ormondbeachradioclub.org; the site names the callsign"

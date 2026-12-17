@@ -1,0 +1,10 @@
+name: "New Jersey Knights Of Columbus Amateur Radio Club"
+callsign: "NJ2KC"
+website: "https://nj2kc.org/"
+city: "North Arlington"
+region: "NJ"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried nj2kc.org; the site names the callsign"

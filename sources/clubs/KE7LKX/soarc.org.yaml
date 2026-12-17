@@ -1,0 +1,10 @@
+name: "Southern Oregon Amateur Radio Club"
+callsign: "KE7LKX"
+website: "https://www.soarc.org/"
+city: "Grants Pass"
+region: "OR"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried soarc.org; the site names the club's name"

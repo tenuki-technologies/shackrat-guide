@@ -1,0 +1,10 @@
+name: "EAST PALESTINE AMATEUR RADIO CLUB"
+callsign: "W8GMM"
+website: "https://w8gmm.club/"
+city: "East Palestine"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w8gmm.club; the site names the callsign"

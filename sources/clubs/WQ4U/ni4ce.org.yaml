@@ -1,0 +1,10 @@
+name: "West Central Florida Group, Inc."
+callsign: "WQ4U"
+website: "https://ni4ce.org"
+city: "Largo"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried westcentralfloridagroup.com; the site names the club's name"

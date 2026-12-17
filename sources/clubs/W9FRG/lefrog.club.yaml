@@ -1,0 +1,10 @@
+name: "Local Emergency Field Radio Operating Group"
+callsign: "W9FRG"
+website: "https://lefrog.club/"
+city: "Grafton"
+region: "WI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried lefrog.club; the site names the club's name"

@@ -1,0 +1,10 @@
+name: "Skenoh Island Amateur Radio Club"
+callsign: "K2BWK"
+website: "https://siarc.us/"
+city: "VICTOR"
+region: "NY"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried siarc.us; the site names the callsign"

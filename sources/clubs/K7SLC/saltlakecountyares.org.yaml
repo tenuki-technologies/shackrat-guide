@@ -1,0 +1,10 @@
+name: "SALT LAKE COUNTY A.R.E.S. INC"
+callsign: "K7SLC"
+website: "https://saltlakecountyares.org/"
+city: "SALT LAKE CITY"
+region: "UT"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried saltlakecountyares.org; the site names the club's name"

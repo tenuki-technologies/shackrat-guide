@@ -1,0 +1,10 @@
+name: "LANCASTER AMATEUR RADIO CLUB INC"
+callsign: "W2SO"
+website: "https://w2so.org/"
+city: "Lancaster"
+region: "NY"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w2so.org; the site names the callsign"

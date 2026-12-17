@@ -1,0 +1,10 @@
+name: "Broad Ripple Lodge ARC"
+callsign: "K9BRL"
+website: "https://k9brl.com/"
+city: "Indianapolis"
+region: "IN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k9brl.com; the site names the callsign"

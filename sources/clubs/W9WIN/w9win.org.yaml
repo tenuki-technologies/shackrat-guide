@@ -1,0 +1,10 @@
+name: "AEROHEAD REPEATER ORG"
+callsign: "W9WIN"
+website: "https://w9win.org/"
+city: "Freetown"
+region: "IN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w9win.org; the site names the callsign"

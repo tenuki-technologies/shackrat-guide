@@ -1,0 +1,10 @@
+name: "INTERCITY AMATEUR RADIO CLUB INC"
+callsign: "W8WE"
+website: "https://w8we.org/"
+city: "Mansfield"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w8we.org; the site names the callsign"

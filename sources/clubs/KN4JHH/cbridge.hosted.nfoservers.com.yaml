@@ -1,0 +1,10 @@
+name: "Florida Digital Amateur Radio Network"
+callsign: "KN4JHH"
+website: "http://cbridge.hosted.nfoservers.com/fdarn/fdarn/"
+city: "Saint Petersburg"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried fdarn.com; the site names the club's name"

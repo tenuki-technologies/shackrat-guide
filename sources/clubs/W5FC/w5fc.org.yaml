@@ -1,0 +1,10 @@
+name: "DALLAS AMATEUR RADIO CLUB INC"
+callsign: "W5FC"
+website: "https://w5fc.org/"
+city: "Farmers Branch"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w5fc.org; the site names the callsign"

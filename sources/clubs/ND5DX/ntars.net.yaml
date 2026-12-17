@@ -1,0 +1,10 @@
+name: "North Texas Amateur Radio Society"
+callsign: "ND5DX"
+website: "https://ntars.net/"
+city: "Fort Worth"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ntars.net; the site names the callsign"

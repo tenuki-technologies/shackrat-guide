@@ -1,0 +1,10 @@
+name: "HOUSTON ECHO SOCIETY"
+callsign: "W5ECO"
+website: "https://www.qsl.net/w5eco/"
+city: "Houston"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w5eco.org; the site names the callsign"

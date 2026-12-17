@@ -1,0 +1,10 @@
+name: "FORSYTH AMATEUR RADIO CLUB INC"
+callsign: "W4NC"
+website: "https://w4nc.com/"
+city: "Winston Salem"
+region: "NC"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4nc.com; the site names the callsign"

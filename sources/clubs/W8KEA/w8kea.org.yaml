@@ -1,0 +1,10 @@
+name: "MIDLAND AMATEUR RADIO CLUB INC"
+callsign: "W8KEA"
+website: "https://w8kea.org/"
+city: "Midland"
+region: "MI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w8kea.org; the site names the callsign"

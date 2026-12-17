@@ -1,0 +1,10 @@
+name: "York County Amateur Radio Society"
+callsign: "N4YTZ"
+website: "https://www.ycars.org/"
+city: "Rock Hill"
+region: "SC"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ycars.org; the site names the club's name"

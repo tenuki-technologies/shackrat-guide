@@ -1,0 +1,10 @@
+name: "Central Michigan Emergency Network"
+callsign: "KF8GLH"
+website: "https://w8cmn.net/"
+city: "Grand Blanc"
+region: "MI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried cmen.us; the site names the club's name"

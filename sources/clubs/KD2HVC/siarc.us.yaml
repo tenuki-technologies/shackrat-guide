@@ -1,0 +1,10 @@
+name: "Skenoh Island Amateur Radio Club"
+callsign: "KD2HVC"
+website: "https://siarc.us/"
+city: "Victor"
+region: "NY"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried siarc.us; the site names the club's name"

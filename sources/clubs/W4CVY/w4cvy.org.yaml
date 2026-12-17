@@ -1,0 +1,10 @@
+name: "COLUMBUS AMATEUR RADIO CLUB"
+callsign: "W4CVY"
+website: "https://w4cvy.org/"
+city: "Columbus"
+region: "GA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4cvy.org; the site names the callsign"

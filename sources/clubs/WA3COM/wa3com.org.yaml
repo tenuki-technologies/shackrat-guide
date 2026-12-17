@@ -1,0 +1,10 @@
+name: "WASHINGTON AMATEUR COMMUNICATIONS INC"
+callsign: "WA3COM"
+website: "https://www.wa3com.org/"
+city: "Washington"
+region: "PA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wa3com.org; the site names the callsign"

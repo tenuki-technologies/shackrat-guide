@@ -1,0 +1,10 @@
+name: "CENTRAL CALIF ELITE CONTESTERS"
+callsign: "W6USN"
+website: "https://w6usn.com/"
+city: "MODESTO"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w6usn.com; the site names the callsign"

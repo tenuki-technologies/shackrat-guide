@@ -1,0 +1,10 @@
+name: "WEST GEORGIA AMATEUR RADIO SOCIETY"
+callsign: "W4FWD"
+website: "https://wgars.com/"
+city: "CARROLLTON"
+region: "GA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wgars.com; the site names the callsign"

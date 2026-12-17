@@ -1,0 +1,10 @@
+name: "Cheyenne Mountain Repeater Group, Inc"
+callsign: "KD0RDI"
+website: "https://www.cmrg.org/"
+city: "Colorado Springs"
+region: "CO"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried cmrg.org; the site names the club's name"

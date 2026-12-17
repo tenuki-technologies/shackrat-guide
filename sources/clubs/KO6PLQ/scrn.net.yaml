@@ -1,0 +1,10 @@
+name: "SOUTHERN CALIFORNIA RADIO NETWORK"
+callsign: "KO6PLQ"
+website: "https://www.scrn.net/"
+city: "Montebello"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried scrn.net; the site names the club's name"

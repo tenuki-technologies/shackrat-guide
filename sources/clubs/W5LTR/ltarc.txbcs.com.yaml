@@ -1,0 +1,10 @@
+name: "LAKE TRAVIS AMATEUR RADIO CLUB"
+callsign: "W5LTR"
+website: "https://ltarc.txbcs.com"
+city: "LAGO VISTA"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ltarc.com; the site names the callsign"

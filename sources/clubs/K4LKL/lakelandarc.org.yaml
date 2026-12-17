@@ -1,0 +1,10 @@
+name: "LAKELAND AMATEUR RADIO CLUB"
+callsign: "K4LKL"
+website: "https://lakelandarc.org/"
+city: "Lakeland"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k4lkl.radio; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "CASE AMATEUR RADIO CLUB"
+callsign: "W8EDU"
+website: "https://w8edu.radio/"
+city: "Cleveland"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w8edu.radio; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "POLICE AMA RADIO TEAM OF WESTFORD"
+callsign: "WB1GOF"
+website: "https://wb1gof.org/"
+city: "Westford"
+region: "MA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wb1gof.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "LAWRENCE CO AMATEUR RADIO CLUB"
+callsign: "W5WRA"
+website: "https://w5wra.org/index.php/home/"
+city: "WALNUT RIDGE"
+region: "AR"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w5wra.org; the site names the callsign"

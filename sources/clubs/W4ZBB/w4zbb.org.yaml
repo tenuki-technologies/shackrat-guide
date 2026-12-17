@@ -1,0 +1,10 @@
+name: "PLAYGROUND AMATEUR RADIO CLUB"
+callsign: "W4ZBB"
+website: "https://w4zbb.org/"
+city: "Fort Walton Beach"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4zbb.org; the site names the callsign"

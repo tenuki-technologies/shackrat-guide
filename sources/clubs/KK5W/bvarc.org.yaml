@@ -1,0 +1,10 @@
+name: "BRAZOS VALLEY AMATEUR RADIO CLUB"
+callsign: "KK5W"
+website: "https://bvarc.org/"
+city: "Sugar Land"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried bvarc.org; the site names the club's name"

@@ -1,0 +1,10 @@
+name: "TREASURE VALLEY RADIO ASSN"
+callsign: "K7OJI"
+website: "https://k7oji.us/repeaters/"
+city: "Parma"
+region: "ID"
+country: "US"
+found:
+  via: "coordinator-link"
+  on: "2026-10-12"
+  detail: "linked beside K7OJI on https://www.idahoarrl.info/repeaters2.html; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "TWO RIVERS AMAT RAD CLUB INC"
+callsign: "W3OC"
+website: "https://trarc.org/"
+city: "Greenock"
+region: "PA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried trarc.org; the site names the callsign"

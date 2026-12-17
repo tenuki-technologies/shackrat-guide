@@ -1,0 +1,10 @@
+name: "Pacific Intertie Network"
+callsign: "K6PIN"
+website: "https://k6pin.com/"
+city: "WEST COVINA"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k6pin.com; the site names the callsign"

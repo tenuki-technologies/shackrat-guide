@@ -1,0 +1,10 @@
+name: "145.49 Repeater Group"
+callsign: "N0NWS"
+website: "https://n0nws.com/"
+city: "Springfield"
+region: "MO"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n0nws.org; the site names the callsign"

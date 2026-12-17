@@ -1,0 +1,10 @@
+name: "ATASCOSA COUNTY AMATEUR RADIO CLUB"
+callsign: "WA5AR"
+website: "https://wa5ar.org/"
+city: "Pleasanton"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wa5ar.org; the site names the callsign"

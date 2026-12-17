@@ -1,0 +1,10 @@
+name: "BLACK HILLS AMATEUR RADIO CLUB"
+callsign: "W0BLK"
+website: "https://w0blk.org/"
+city: "Rapid City"
+region: "SD"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w0blk.org; the site names the club's name"

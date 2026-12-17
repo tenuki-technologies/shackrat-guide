@@ -1,0 +1,10 @@
+name: "Lower Columbia Amateur Radio Association"
+callsign: "W7DG"
+website: "https://www.w7dg.com"
+city: "Longview"
+region: "WA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w7dg.com; the site names the callsign"

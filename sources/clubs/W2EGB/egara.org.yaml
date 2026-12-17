@@ -1,0 +1,10 @@
+name: "EAST GREENBUSH AMATEUR RADIO ASSOCIATION"
+callsign: "W2EGB"
+website: "https://www.egara.org/"
+city: "Rensselaer"
+region: "NY"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried egara.org; the site names the club's name"

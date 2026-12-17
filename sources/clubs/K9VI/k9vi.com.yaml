@@ -1,0 +1,10 @@
+name: "SIX FM CLUB OF CRYSTAL LAKE"
+callsign: "K9VI"
+website: "https://k9vi.com/"
+city: "CRYSTAL LAKE"
+region: "IL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k9vi.com; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "DEARS"
+callsign: "WD4WDW"
+website: "https://wd4wdw.org/"
+city: "Orlando"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wd4wdw.org; the site names the callsign"

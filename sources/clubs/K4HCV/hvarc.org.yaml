@@ -1,0 +1,10 @@
+name: "Hanover Virginia Amateur Radio Club"
+callsign: "K4HCV"
+website: "https://www.hvarc.org/"
+city: "Ashland"
+region: "VA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried hvarc.org; the site names the callsign"

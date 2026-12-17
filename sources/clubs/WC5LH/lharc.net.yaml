@@ -1,0 +1,10 @@
+name: "Liberty Hill Amateur Radio Club"
+callsign: "WC5LH"
+website: "https://lharc.net/"
+city: "Georgetown"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried lharc.net; the site names the callsign"

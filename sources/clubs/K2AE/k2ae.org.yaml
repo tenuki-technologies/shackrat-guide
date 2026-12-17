@@ -1,0 +1,10 @@
+name: "SCHENECTADY AMATEUR RAD ASSOC INC"
+callsign: "K2AE"
+website: "https://k2ae.org/"
+city: "Schenectady"
+region: "NY"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k2ae.org; the site names the callsign"

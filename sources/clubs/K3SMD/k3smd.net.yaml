@@ -1,0 +1,10 @@
+name: "CHARLES COUNTY AMATEUR RADIO CLUB"
+callsign: "K3SMD"
+website: "https://k3smd.net/"
+city: "Waldorf"
+region: "MD"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k3smd.net; the site names the callsign"

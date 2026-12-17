@@ -1,0 +1,10 @@
+name: "TONTO AMATEUR RADIO ASSOCIATION INC"
+callsign: "N7TAR"
+website: "https://n7tar.org/"
+city: "Payson"
+region: "AZ"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n7tar.org; the site names the callsign"

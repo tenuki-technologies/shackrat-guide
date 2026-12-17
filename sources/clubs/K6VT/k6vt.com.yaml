@@ -1,0 +1,10 @@
+name: "NW MODESTO DX ASSOCIATION"
+callsign: "K6VT"
+website: "https://k6vt.com/"
+city: "MODESTO"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k6vt.com; the site names the callsign"

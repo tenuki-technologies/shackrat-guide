@@ -1,0 +1,10 @@
+name: "CARBON AMATEUR RADIO CLUB"
+callsign: "W3HA"
+website: "https://www.carbonamateurradioclub.com/"
+city: "Nesquehoning"
+region: "PA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried carbonamateurradioclub.org; the site names the callsign"

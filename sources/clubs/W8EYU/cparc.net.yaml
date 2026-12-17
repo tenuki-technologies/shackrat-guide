@@ -1,0 +1,10 @@
+name: "CUMBERLAND PLATEAU AMATEUR RADIO CLUB"
+callsign: "W8EYU"
+website: "https://cparc.net/"
+city: "CROSSVILLE"
+region: "TN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried cparc.net; the site names the callsign"

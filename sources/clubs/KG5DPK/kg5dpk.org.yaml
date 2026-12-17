@@ -1,0 +1,10 @@
+name: "Backup Auxiliary Communications Network"
+callsign: "KG5DPK"
+website: "https://www.kg5dpk.org/"
+city: "LITTLE ROCK"
+region: "AR"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried www.kg5dpk.org; the site names the callsign"

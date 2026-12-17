@@ -1,0 +1,10 @@
+name: "FORT WAYNE RADIO CLUB"
+callsign: "W9TE"
+website: "https://fwrc.info/"
+city: "FORT WAYNE"
+region: "IN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried fwrc.info; the site names the club's name"

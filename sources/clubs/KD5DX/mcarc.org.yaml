@@ -1,0 +1,10 @@
+name: "Medina County Amateur Radio Corporation"
+callsign: "KD5DX"
+website: "https://mcarc.org/"
+city: "Castroville"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried mcarc.org; the site names the callsign"

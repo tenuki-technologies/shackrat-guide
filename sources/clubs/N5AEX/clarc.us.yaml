@@ -1,0 +1,10 @@
+name: "CENTRAL LOUISIANA AMATEUR RADIO CLUB"
+callsign: "N5AEX"
+website: "https://www.clarc.us/"
+city: "PINEVILLE"
+region: "LA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried clarc.us; the site names the callsign"

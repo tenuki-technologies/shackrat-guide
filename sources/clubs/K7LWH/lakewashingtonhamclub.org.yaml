@@ -1,0 +1,10 @@
+name: "LAKE WASHINGTON HAM CLUB"
+callsign: "K7LWH"
+website: "https://lakewashingtonhamclub.org/"
+city: "Kirkland"
+region: "WA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried lakewashingtonhamclub.org; the site names the callsign"

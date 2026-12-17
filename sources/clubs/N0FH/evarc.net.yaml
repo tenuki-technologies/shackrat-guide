@@ -1,0 +1,10 @@
+name: "Estes Valley Amateur Radio Club"
+callsign: "N0FH"
+website: "https://evarc.net/"
+city: "Estes Park"
+region: "CO"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried evarc.org; the site names the club's name"

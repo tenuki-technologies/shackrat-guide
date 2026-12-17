@@ -1,0 +1,10 @@
+name: "Brooklyn Tech HS Amateur Radio And Wireless Tech Club"
+callsign: "W2CXN"
+website: "https://w2cxn.net/"
+city: "Brooklyn"
+region: "NY"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w2cxn.net; the site names the callsign"

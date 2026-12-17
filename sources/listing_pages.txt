@@ -1,0 +1,11 @@
+# Pages that list repeaters, read as they are by `guide_crawler scan-pages
+# --urls sources/listing_pages.txt --pattern .`: each is one listing, and
+# its facts are kept under the site's name. Coordinators' and councils'
+# own lists. One address a line; # starts a comment.
+https://www.scrrba.org/BandPlans/OpenRepeaters.html
+https://iacc.online/?mm=repeaters
+https://www.miarc.com/repeater_directory.html
+https://www.qsl.net/nmfcc/NMFCCrepeaterAllBands.shtml
+https://www.oklahomarepeatersociety.org/ORSIFreqs.html
+https://utahvhfs.org/rptr.html
+https://www.alaskarepeaters.kl7.net/printinfo.php

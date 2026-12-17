@@ -1,0 +1,10 @@
+name: "LEWISVILLE AMATEUR RADIO ASSOCIATION"
+callsign: "W5LVC"
+website: "https://w5lvc.org/"
+city: "LEWISVILLE"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w5lvc.org; the site names the callsign"

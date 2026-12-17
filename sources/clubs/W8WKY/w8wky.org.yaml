@@ -1,0 +1,10 @@
+name: "SILVERCREEK AMATEUR RADIO ASSN"
+callsign: "W8WKY"
+website: "https://w8wky.org/"
+city: "Barberton"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w8wky.org; the site names the callsign"

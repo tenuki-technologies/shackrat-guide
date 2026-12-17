@@ -1,0 +1,10 @@
+name: "RED RIVER VALLEY AMATEUR RADIO CLUB"
+callsign: "WB5RDD"
+website: "https://www.rrvarc.org/"
+city: "Paris"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wb5rdd.org; the site names the callsign"

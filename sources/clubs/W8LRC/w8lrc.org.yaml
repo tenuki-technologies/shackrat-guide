@@ -1,0 +1,10 @@
+name: "LOWELL AMATEUR RADIO CLUB"
+callsign: "W8LRC"
+website: "https://w8lrc.org/"
+city: "Lowell"
+region: "MI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w8lrc.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "Cuyahoga County Skywarn"
+callsign: "WX8CLE"
+website: "https://wx8cle.org/"
+city: "Cleveland"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wx8cle.org; the site names the callsign"

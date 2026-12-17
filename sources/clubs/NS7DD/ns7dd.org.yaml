@@ -1,0 +1,10 @@
+name: "USS Turner Joy ARC"
+callsign: "NS7DD"
+website: "https://ns7dd.org/"
+city: "Fife"
+region: "WA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ns7dd.org; the site names the callsign"

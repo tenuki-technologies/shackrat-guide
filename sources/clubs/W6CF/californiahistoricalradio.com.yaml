@@ -1,0 +1,10 @@
+name: "California Historical Radio Society"
+callsign: "W6CF"
+website: "https://californiahistoricalradio.com/"
+city: "San Francisco"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried chrs.us; the site names the callsign"

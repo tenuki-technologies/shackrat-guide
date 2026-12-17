@@ -1,0 +1,10 @@
+name: "ALAMANCE AMATEUR RADIO CLUB INC"
+callsign: "K4EG"
+website: "https://k4eg.com/"
+city: "Mebane"
+region: "NC"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k4eg.com; the site names the callsign"

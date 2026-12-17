@@ -1,0 +1,10 @@
+name: "Dutch Fork Amateur Radio Club"
+callsign: "W4DFG"
+website: "https://w4dfg.org/"
+city: "Little Mountain"
+region: "SC"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4dfg.org; the site names the club's name"

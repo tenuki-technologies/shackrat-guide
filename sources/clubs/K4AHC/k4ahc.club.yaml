@@ -1,0 +1,10 @@
+name: "Arab Amateur Radio Club"
+callsign: "K4AHC"
+website: "https://k4ahc.club/"
+city: "Arab"
+region: "AL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k4ahc.club; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "Hilliard Contest Group"
+callsign: "W8HCG"
+website: "https://w8hcg.org/"
+city: "Hilliard"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w8hcg.org; the site names the callsign"

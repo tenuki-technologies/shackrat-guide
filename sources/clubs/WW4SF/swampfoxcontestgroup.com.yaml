@@ -1,0 +1,10 @@
+name: "Swamp Fox Contest Group"
+callsign: "WW4SF"
+website: "https://swampfoxcontestgroup.com/"
+city: "Hollywood"
+region: "SC"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried swampfoxcontestgroup.com; the site names the club's name"

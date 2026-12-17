@@ -1,0 +1,10 @@
+name: "Utah Valley Amateur Radio Club"
+callsign: "K7UVA"
+website: "https://uvarc.club/"
+city: "Orem"
+region: "UT"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried uvarc.club; the site names the callsign"

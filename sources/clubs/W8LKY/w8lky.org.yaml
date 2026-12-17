@@ -1,0 +1,10 @@
+name: "ALLIANCE AMATEUR RADIO CLUB"
+callsign: "W8LKY"
+website: "https://www.w8lky.org/"
+city: "Maximo"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w8lky.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "The American Legion Amateur Radio Club"
+callsign: "K9TAL"
+website: "https://alarc.us/"
+city: "Indianapolis"
+region: "IN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried alarc.us; the site names the club's name"

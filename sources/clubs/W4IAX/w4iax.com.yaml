@@ -1,0 +1,10 @@
+name: "MOBILE AMATEUR RADIO CLUB INC"
+callsign: "W4IAX"
+website: "https://w4iax.com/"
+city: "Mobile"
+region: "AL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4iax.com; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "Pickens County Communications Group"
+callsign: "WX4PG"
+website: "https://wx4pg.org/"
+city: "Pickens"
+region: "SC"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wx4pg.org; the site names the callsign"

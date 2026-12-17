@@ -1,0 +1,10 @@
+name: "Simpson County Amateur Radio Society"
+callsign: "KN4UTV"
+website: "https://kn4utv.club/"
+city: "Franklin"
+region: "KY"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried kn4utv.club; the site names the callsign"

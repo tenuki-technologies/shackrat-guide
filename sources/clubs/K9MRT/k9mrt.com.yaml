@@ -1,0 +1,10 @@
+name: "Martin County Amateur Radio Club"
+callsign: "K9MRT"
+website: "https://k9mrt.com/"
+city: "Shoals"
+region: "IN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k9mrt.com; the site names the callsign"

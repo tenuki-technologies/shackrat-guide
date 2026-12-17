@@ -1,0 +1,10 @@
+name: "K9IU Amateur Radio Club At Indiana University"
+callsign: "K9IU"
+website: "https://k9iu.org/"
+city: "Bloomington"
+region: "IN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k9iu.org; the site names the callsign"

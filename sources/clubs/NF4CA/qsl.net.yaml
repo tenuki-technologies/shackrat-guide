@@ -1,0 +1,10 @@
+name: "Columbia County ARES"
+callsign: "NF4CA"
+website: "https://qsl.net/nf4ca/"
+city: "Lake City"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried nf4ca.org; the site names the callsign"

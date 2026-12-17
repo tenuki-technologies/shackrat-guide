@@ -1,0 +1,10 @@
+name: "Cabarrus Amateur Radio Society"
+callsign: "K4WC"
+website: "https://cars-nc.org/ares.html"
+city: "Concord"
+region: "NC"
+country: "US"
+found:
+  via: "club-link"
+  on: "2026-10-16"
+  detail: "linked from https://www.ncarrl.org/clubs/index.html as \"Cabarrus Amateur Radio Society\"; the site names the callsign"

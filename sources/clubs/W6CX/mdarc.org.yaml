@@ -1,0 +1,10 @@
+name: "MT DIABLO AMATEUR RADIO CLUB INC"
+callsign: "W6CX"
+website: "https://www.mdarc.org"
+city: "Pleasant Hill"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried mdarc.org; the site names the callsign"

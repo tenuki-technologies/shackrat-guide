@@ -1,0 +1,10 @@
+name: "EASTERN CONNECTICUT AMATEUR RADIO ASSN"
+callsign: "K1MUJ"
+website: "https://ecara.net/"
+city: "Dayville"
+region: "CT"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ecara.net; the site names the callsign"

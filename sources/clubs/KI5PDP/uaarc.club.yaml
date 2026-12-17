@@ -1,0 +1,10 @@
+name: "Upshur Area Amateur Radio Club"
+callsign: "KI5PDP"
+website: "https://uaarc.club/"
+city: "Gilmer"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried uaarc.club; the site names the club's name"

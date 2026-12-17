@@ -1,0 +1,10 @@
+name: "Floyd Amateur Radio Society"
+callsign: "W4FCV"
+website: "https://www.w4fcv.org/"
+city: "Floyd"
+region: "VA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4fcv.org; the site names the callsign"

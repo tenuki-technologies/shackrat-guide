@@ -1,0 +1,10 @@
+name: "The Brothers Net"
+callsign: "W9BRO"
+website: "https://www.w9bro.net/"
+city: "Chesapeake"
+region: "VA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w9bro.net; the site names the club's name"

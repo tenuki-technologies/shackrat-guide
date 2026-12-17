@@ -1,0 +1,10 @@
+name: "SANDUSKY VALLEY AMATEUR RADIO CLUB"
+callsign: "W8NCK"
+website: "https://w8nck.org/"
+city: "Fremont"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w8nck.org; the site names the callsign"

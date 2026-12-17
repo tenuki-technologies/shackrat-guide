@@ -1,0 +1,10 @@
+name: "Narragansett Bay Amateur Radio Club"
+callsign: "NB1RI"
+website: "https://nb1ri.net/"
+city: "Coventry"
+region: "RI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried nb1ri.net; the site names the callsign"

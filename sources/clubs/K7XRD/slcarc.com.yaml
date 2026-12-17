@@ -1,0 +1,10 @@
+name: "SALT LAKE CROSSROADS AMATEUR RADIO CLUB"
+callsign: "K7XRD"
+website: "https://slcarc.com/"
+city: "Salt Lake City"
+region: "UT"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried slcarc.com; the site names the callsign"

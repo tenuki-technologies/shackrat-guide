@@ -1,0 +1,10 @@
+name: "North Okaloosa Amateur Radio Club"
+callsign: "W4AAZ"
+website: "https://w4aaz.org/noarc/"
+city: "Crestview"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4aaz.org; the site names the club's name"

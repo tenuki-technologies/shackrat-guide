@@ -1,0 +1,10 @@
+name: "Franklin County ARES"
+callsign: "W1FCA"
+website: "https://w1fca.org/"
+city: "Farmington"
+region: "ME"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w1fca.org; the site names the callsign"

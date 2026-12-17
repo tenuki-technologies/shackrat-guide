@@ -1,0 +1,10 @@
+name: "HEART OF TEXAS AMATEUR RADIO CLUB"
+callsign: "W5ZDN"
+website: "https://w5zdn.org/"
+city: "WACO"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w5zdn.org; the site names the club's name"

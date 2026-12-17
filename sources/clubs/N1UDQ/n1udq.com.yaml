@@ -1,0 +1,10 @@
+name: "UDQ Radio Club"
+callsign: "N1UDQ"
+website: "https://www.n1udq.com/"
+city: "Chatham"
+region: "NJ"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n1udq.com; the site names the callsign"

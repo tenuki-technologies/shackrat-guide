@@ -1,0 +1,10 @@
+name: "DENTON COUNTY AMATEUR RADIO CLUB INC"
+callsign: "W5NGU"
+website: "https://www.dcarc.net/"
+city: "DENTON"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried dcarc.net; the site names the club's name"

@@ -1,0 +1,8 @@
+name: "ERTL, TIMOTHY P"
+callsign: "KB3BUX"
+website: "https://kb3bux.org/"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried kb3bux.org; the site names the callsign"

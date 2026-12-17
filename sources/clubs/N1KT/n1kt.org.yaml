@@ -1,0 +1,10 @@
+name: "HOUSATONIC AMATEUR RADIO CLUB"
+callsign: "N1KT"
+website: "https://n1kt.org/"
+city: "Stratford"
+region: "CT"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n1kt.org; the site names the callsign"

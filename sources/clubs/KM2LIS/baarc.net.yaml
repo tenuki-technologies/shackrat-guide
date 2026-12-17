@@ -1,0 +1,10 @@
+name: "Bay Area Amateur Radio Club"
+callsign: "KM2LIS"
+website: "https://baarc.net/"
+city: "San Jose"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried baarc.net; the site names the club's name"

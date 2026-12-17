@@ -1,0 +1,10 @@
+name: "METROCREST AMATEUR RADIO SOCIETY"
+callsign: "KB5A"
+website: "https://www.kb5a.org/"
+city: "CARROLLTON"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried kb5a.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "AREX"
+callsign: "K2TX"
+website: "https://www.k2tx.com/"
+city: "Houston"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k2tx.com; the site names the callsign"

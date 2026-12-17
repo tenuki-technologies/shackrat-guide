@@ -1,0 +1,10 @@
+name: "SIOUX EMPIRE AMATEUR RADIO CLUB"
+callsign: "W0ZWY"
+website: "https://w0zwy.org/"
+city: "Sioux Falls"
+region: "SD"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w0zwy.org; the site names the club's name"

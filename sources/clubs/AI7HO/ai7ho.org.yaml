@@ -1,0 +1,10 @@
+name: "HERMISTON AMATEUR RADIO CLUB INC"
+callsign: "AI7HO"
+website: "https://ai7ho.org/"
+city: "Hermiston"
+region: "OR"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ai7ho.org; the site names the callsign"

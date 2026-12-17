@@ -1,0 +1,10 @@
+name: "ORANGE COUNTY ARC"
+callsign: "KB9OHY"
+website: "https://www.kb9ohy.org/"
+city: "Orleans"
+region: "IN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried kb9ohy.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "WOOD COUNTY AMATEUR RADIO ASSOCIATION"
+callsign: "WC5TX"
+website: "https://wc5tx.org/"
+city: "Winnsboro"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wc5tx.org; the site names the callsign"

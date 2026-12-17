@@ -1,0 +1,10 @@
+name: "Cooke County Amateur Radio Repeater Association"
+callsign: "WB5FHI"
+website: "https://wb5fhi.net/"
+city: "Gainesville"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wb5fhi.net; the site names the callsign"

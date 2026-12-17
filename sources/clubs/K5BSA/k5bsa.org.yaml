@@ -1,0 +1,10 @@
+name: "K5BSA AMATEUR RADIO SOCIETY"
+callsign: "K5BSA"
+website: "https://k5bsa.org/"
+city: "FATE"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k5bsa.org; the site names the callsign"

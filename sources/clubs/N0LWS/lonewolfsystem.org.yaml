@@ -1,0 +1,10 @@
+name: "Lone Wolf System Inc"
+callsign: "N0LWS"
+website: "https://lonewolfsystem.org/"
+city: "Sorrento"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried lonewolfsystem.org; the site names the callsign"

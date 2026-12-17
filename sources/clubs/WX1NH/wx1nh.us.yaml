@@ -1,0 +1,10 @@
+name: "GREEN MOUNTAIN AMATEUR RADIO SOCIETY"
+callsign: "WX1NH"
+website: "https://wx1nh.us/"
+city: "CLAREMONT"
+region: "NH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wx1nh.us; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "PORTSMOUTH RADIO CLUB"
+callsign: "N8QA"
+website: "https://prc.altervista.org/"
+city: "PORTSMOUTH"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried portsmouthradioclub.com; the site names the callsign"

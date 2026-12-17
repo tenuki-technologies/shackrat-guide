@@ -1,0 +1,10 @@
+name: "KAW VALLEY AMATEUR RADIO CLUB INC"
+callsign: "W0CET"
+website: "https://kvarc.org/"
+city: "Topeka"
+region: "KS"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried kvarc.org; the site names the callsign"

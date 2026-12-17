@@ -1,0 +1,10 @@
+name: "LANCASTER & FAIRFIELD COUNTY ARC"
+callsign: "K8QIK"
+website: "https://k8qik.org/"
+city: "Lancaster"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k8qik.org; the site names the callsign"

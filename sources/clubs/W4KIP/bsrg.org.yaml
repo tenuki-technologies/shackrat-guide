@@ -1,0 +1,10 @@
+name: "Big Shanty Repeater Group"
+callsign: "W4KIP"
+website: "https://bsrg.org/"
+city: "KENNESAW"
+region: "GA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried bsrg.org; the site names the callsign"

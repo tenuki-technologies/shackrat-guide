@@ -1,0 +1,10 @@
+name: "AMATEUR RADIO RELAY GROUP INC"
+callsign: "K7RPT"
+website: "https://arrg.org/"
+city: "Aloha"
+region: "OR"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried arrg.org; the site names the callsign"

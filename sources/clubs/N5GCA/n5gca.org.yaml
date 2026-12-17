@@ -1,0 +1,10 @@
+name: "Grimes County Amateur Radio Emergency Service"
+callsign: "N5GCA"
+website: "https://www.n5gca.org/"
+city: "Navasota"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried www.n5gca.org; the site names the callsign"

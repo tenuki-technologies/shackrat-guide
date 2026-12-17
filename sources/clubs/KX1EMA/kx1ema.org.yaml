@@ -1,0 +1,10 @@
+name: "Knox ARES RACES CERT"
+callsign: "KX1EMA"
+website: "https://kx1ema.org/"
+city: "Rockland"
+region: "ME"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried kx1ema.org; the site names the club's name"

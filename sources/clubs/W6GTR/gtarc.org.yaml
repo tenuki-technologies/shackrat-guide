@@ -1,0 +1,10 @@
+name: "GOLDEN TRIANGLE AMATEUR RADIO CLUB"
+callsign: "W6GTR"
+website: "https://gtarc.org/"
+city: "Temecula"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried gtarc.org; the site names the callsign"

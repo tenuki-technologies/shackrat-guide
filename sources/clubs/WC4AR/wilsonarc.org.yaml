@@ -1,0 +1,10 @@
+name: "Wilson Amateur Radio Club"
+callsign: "WC4AR"
+website: "https://wilsonarc.org/"
+city: "Lebanon"
+region: "TN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wc4ar.org; the site names the callsign"

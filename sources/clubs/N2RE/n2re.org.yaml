@@ -1,0 +1,10 @@
+name: "DAVID SARNOFF RADIO CLUB"
+callsign: "N2RE"
+website: "https://n2re.org/"
+city: "Princeton"
+region: "NJ"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n2re.org; the site names the callsign"

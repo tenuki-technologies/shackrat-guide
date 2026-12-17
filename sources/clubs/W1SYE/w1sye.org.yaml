@@ -1,0 +1,10 @@
+name: "NEWPORT COUNTY RADIO CLUB"
+callsign: "W1SYE"
+website: "https://w1sye.org/"
+city: "Newport"
+region: "RI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w1sye.org; the site names the callsign"

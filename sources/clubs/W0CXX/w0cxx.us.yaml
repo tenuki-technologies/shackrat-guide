@@ -1,0 +1,10 @@
+name: "COLLINS AMATEUR RADIO CLUB"
+callsign: "W0CXX"
+website: "https://www.w0cxx.us/"
+city: "Hiawatha"
+region: "IA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w0cxx.org; the site names the callsign"

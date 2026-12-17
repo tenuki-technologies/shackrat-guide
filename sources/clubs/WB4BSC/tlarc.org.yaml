@@ -1,0 +1,10 @@
+name: "Tellico Lake Amateur Radio Club"
+callsign: "WB4BSC"
+website: "https://tlarc.org/"
+city: "Loudon"
+region: "TN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried tlarc.org; the site names the club's name"

@@ -1,0 +1,10 @@
+name: "Carolina Amateur Radio Club"
+callsign: "KT4NC"
+website: "https://carolinaamateurradioclub.org/"
+city: "Lincolnton"
+region: "NC"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried carolinaamateurradioclub.org; the site names the callsign"

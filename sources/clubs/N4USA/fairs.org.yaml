@@ -1,0 +1,10 @@
+name: "FOUNDATION FOR AMATEUR INTERNATIONAL RAD SERV"
+callsign: "N4USA"
+website: "https://fairs.org/"
+city: "FLOYD"
+region: "VA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n4usa.org; the site names the callsign"

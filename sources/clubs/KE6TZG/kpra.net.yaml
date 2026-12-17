@@ -1,0 +1,10 @@
+name: "KELLER PEAK REPEATER ASSN"
+callsign: "KE6TZG"
+website: "https://kpra.net/"
+city: "CORONA"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried kpra.net; the site names the callsign"

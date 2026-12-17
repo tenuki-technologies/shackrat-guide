@@ -1,0 +1,10 @@
+name: "SOUTH EAST METRO AMATEUR RADIO CLUB"
+callsign: "W0CGM"
+website: "https://semarc.org/"
+city: "Inver Grove Heights"
+region: "MN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried semarc.org; the site names the club's name"

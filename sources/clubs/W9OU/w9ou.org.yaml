@@ -1,0 +1,10 @@
+name: "NORTHEASTERN INDIANA AMATEUR RADIO ASSOCIATION"
+callsign: "W9OU"
+website: "https://www.w9ou.org/"
+city: "AUBURN"
+region: "IN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w9ou.org; the site names the callsign"

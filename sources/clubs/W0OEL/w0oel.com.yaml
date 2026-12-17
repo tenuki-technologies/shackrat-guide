@@ -1,0 +1,10 @@
+name: "RURAL IOWA AMATEUR RADIO CLUB"
+callsign: "W0OEL"
+website: "https://w0oel.com/"
+city: "OELWEIN"
+region: "IA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w0oel.com; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "ORANGE COUNTY AMATEUR RADIO EMERGENCY SERVICE"
+callsign: "W4EZ"
+website: "https://www.ocares.org/"
+city: "CHAPEL HILL"
+region: "NC"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ocares.org; the site names the club's name"

@@ -1,0 +1,10 @@
+name: "The Independent Repeater Association Inc"
+callsign: "W8IRA"
+website: "https://w8ira.org/"
+city: "Byron Center"
+region: "MI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w8ira.org; the site names the callsign"

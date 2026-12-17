@@ -1,0 +1,10 @@
+name: "DELMARVA VHF AND MICROWAVE SOCIETY"
+callsign: "K8GP"
+website: "https://k8gp.net/"
+city: "Amissville"
+region: "VA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k8gp.net; the site names the callsign"

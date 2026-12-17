@@ -1,0 +1,10 @@
+name: "ZEPHYRHILLS AREA AMATEUR RADIO CLUB"
+callsign: "W1PB"
+website: "https://zaarc.org/"
+city: "Zephyrhills"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried zaarc.org; the site names the callsign"

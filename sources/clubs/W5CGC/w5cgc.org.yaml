@@ -1,0 +1,10 @@
+name: "USCG Amateur Radio Club"
+callsign: "W5CGC"
+website: "https://w5cgc.org/"
+city: "Southlake"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w5cgc.org; the site names the callsign"

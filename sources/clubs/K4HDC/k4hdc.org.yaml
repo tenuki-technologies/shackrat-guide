@@ -1,0 +1,10 @@
+name: "Heart Of Dixie Communictions Partners"
+callsign: "K4HDC"
+website: "https://k4hdc.org/"
+city: "TUSCALOOSA"
+region: "AL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k4hdc.org; the site names the callsign"

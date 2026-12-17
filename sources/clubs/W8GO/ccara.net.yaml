@@ -1,0 +1,10 @@
+name: "CLINTON COUNTY AMATEUR RADIO ASSN"
+callsign: "W8GO"
+website: "https://ccara.net/"
+city: "MARTINSVILLE"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ccara.net; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "BLOUNT COUNT AMATEUR RADIO CLUB INC"
+callsign: "W4BLT"
+website: "https://w4blt.org/"
+city: "Cleveland"
+region: "AL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4blt.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "MONTACHUSETT AMATEUR RADIO ASSN INC"
+callsign: "W1GZ"
+website: "https://www.w1gz.org/"
+city: "Fitchburg"
+region: "MA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w1gz.org; the site names the callsign"

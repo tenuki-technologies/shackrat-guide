@@ -1,0 +1,10 @@
+name: "REPUBLIC OF TEXAS REPEATER SYSTEM"
+callsign: "W5DFW"
+website: "https://www.w5dfw.org"
+city: "KELLER"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w5dfw.org; the site names the callsign"

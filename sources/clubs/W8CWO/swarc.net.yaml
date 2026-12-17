@@ -1,0 +1,10 @@
+name: "Steubenville-Weirton Amateur Radio Club"
+callsign: "W8CWO"
+website: "https://swarc.net/"
+city: "Steubenville"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried swarc.net; the site names the callsign"

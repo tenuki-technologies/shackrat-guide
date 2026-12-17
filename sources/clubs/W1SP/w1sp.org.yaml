@@ -1,0 +1,10 @@
+name: "CSP AMATEUR RADIO CLUB"
+callsign: "W1SP"
+website: "https://w1sp.org/"
+city: "Middletown"
+region: "CT"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w1sp.org; the site names the callsign"

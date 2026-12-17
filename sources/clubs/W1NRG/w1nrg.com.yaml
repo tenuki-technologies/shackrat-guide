@@ -1,0 +1,10 @@
+name: "MERIDEN AMATEUR RADIO CLUB"
+callsign: "W1NRG"
+website: "https://w1nrg.com/"
+city: "Meriden"
+region: "CT"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w1nrg.com; the site names the callsign"

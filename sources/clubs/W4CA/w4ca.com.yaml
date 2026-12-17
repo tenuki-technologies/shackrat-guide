@@ -1,0 +1,10 @@
+name: "ROANOKE VALLEY AMATEUR RADIO CLUB INC"
+callsign: "W4CA"
+website: "https://w4ca.com/"
+city: "ROANOKE"
+region: "VA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4ca.com; the site names the callsign"

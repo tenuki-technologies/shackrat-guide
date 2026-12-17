@@ -1,0 +1,10 @@
+name: "JSC AMATEUR RADIO CLUB"
+callsign: "W5RRR"
+website: "https://www.w5rrr.org/"
+city: "Houston"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w5rrr.org; the site names the callsign"

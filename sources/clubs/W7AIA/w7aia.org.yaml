@@ -1,0 +1,10 @@
+name: "CLARK COUNTY AMATEUR RADIO CLUB"
+callsign: "W7AIA"
+website: "https://w7aia.org/"
+city: "Vancouver"
+region: "WA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w7aia.org; the site names the callsign"

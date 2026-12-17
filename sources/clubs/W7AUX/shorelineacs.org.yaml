@@ -1,0 +1,10 @@
+name: "SHORELINE AUXILIARY COMMUNICATIONS SERVICE"
+callsign: "W7AUX"
+website: "http://shorelineacs.org"
+city: "Shoreline"
+region: "WA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w7aux.org; the site names the callsign"

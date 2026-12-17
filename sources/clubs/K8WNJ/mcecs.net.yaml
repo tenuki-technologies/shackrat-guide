@@ -1,0 +1,10 @@
+name: "Muskegon County Emergency Communication Services Inc"
+callsign: "K8WNJ"
+website: "https://mcecs.net/"
+city: "Muskegon"
+region: "MI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried mcecs.net; the site names the club's name"

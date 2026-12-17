@@ -1,0 +1,10 @@
+name: "PLATTSMOUTH AMATEUR RADIO CLUB"
+callsign: "KB0SMX"
+website: "https://kb0smx.org/"
+city: "Plattsmouth"
+region: "NE"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried kb0smx.org; the site names the callsign"

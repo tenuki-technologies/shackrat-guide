@@ -1,0 +1,10 @@
+name: "Mid Del Amateur Radio Club"
+callsign: "W5MWC"
+website: "https://w5mwc.org/"
+city: "Midwest City"
+region: "OK"
+country: "US"
+found:
+  via: "coordinator-link"
+  on: "2026-10-12"
+  detail: "linked beside W5MWC on https://oklahomarepeatersociety.org/ORSIFreqs.html; the site does not name the callsign"

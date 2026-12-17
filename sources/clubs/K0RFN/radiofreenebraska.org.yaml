@@ -1,0 +1,10 @@
+name: "Radio Free Nebraska"
+callsign: "K0RFN"
+website: "https://radiofreenebraska.org/"
+city: "Hampton"
+region: "NE"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried radiofreenebraska.org; the site names the callsign"

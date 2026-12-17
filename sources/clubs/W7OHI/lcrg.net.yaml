@@ -1,0 +1,10 @@
+name: "LINCOLN COUNTY REPEATER GROUP"
+callsign: "W7OHI"
+website: "https://lcrg.net/"
+city: "FRUITLAND"
+region: "WA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried lcrg.net; the site names the club's name"

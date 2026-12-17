@@ -1,0 +1,10 @@
+name: "PAUL REVERE AMATEUR RADIO CLUB"
+callsign: "WB0EJJ"
+website: "https://wb0ejj.net/"
+city: "Independence"
+region: "MO"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wb0ejj.net; the site names the callsign"

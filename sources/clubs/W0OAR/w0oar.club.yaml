@@ -1,0 +1,10 @@
+name: "OZARKS AMATEUR RADIO SOCIETY"
+callsign: "W0OAR"
+website: "https://www.w0oar.club/"
+city: "Monett"
+region: "MO"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w0oar.com; the site names the callsign"

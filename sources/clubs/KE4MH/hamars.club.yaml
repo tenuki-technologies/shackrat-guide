@@ -1,0 +1,10 @@
+name: "High Appalachian Mountain Amateur Radio Society"
+callsign: "KE4MH"
+website: "https://hamars.club/"
+city: "Marshall"
+region: "NC"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried hamars.club; the site names the club's name"

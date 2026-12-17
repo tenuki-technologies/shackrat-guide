@@ -1,0 +1,10 @@
+name: "SALEM AMATEUR RADIO CLUB"
+callsign: "W7SAA"
+website: "https://w7saa.net/"
+city: "Salem"
+region: "OR"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w7saa.org; the site names the callsign"

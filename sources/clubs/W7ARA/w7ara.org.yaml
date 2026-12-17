@@ -1,0 +1,10 @@
+name: "Arizona Repeater Association"
+callsign: "W7ARA"
+website: "https://w7ara.org/"
+city: "Phoenix"
+region: "AZ"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w7ara.org; the site names the callsign"

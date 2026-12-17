@@ -1,0 +1,10 @@
+name: "Two Rivers Amateur Radio Group"
+callsign: "W5OLA"
+website: "https://w5ola.org/"
+city: "Ola"
+region: "AR"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w5ola.org; the site names the callsign"

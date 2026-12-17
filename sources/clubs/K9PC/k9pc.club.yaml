@@ -1,0 +1,10 @@
+name: "PORTER COUNTY AMAT RAD CLUB"
+callsign: "K9PC"
+website: "https://k9pc.club/"
+city: "Valparaiso"
+region: "IN"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k9pc.club; the site names the callsign"

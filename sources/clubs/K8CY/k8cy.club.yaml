@@ -1,0 +1,10 @@
+name: "ASHTABULA COUNTY AMATEUR RADIO CLUB"
+callsign: "K8CY"
+website: "https://www.k8cy.club/"
+city: "DORSET"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k8cy.club; the site names the callsign"

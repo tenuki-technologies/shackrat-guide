@@ -1,0 +1,10 @@
+name: "New Providence Amateur Radio Club Inc"
+callsign: "W2FMI"
+website: "https://nparc.org/"
+city: "New Providence"
+region: "NJ"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried nparc.org; the site names the callsign"

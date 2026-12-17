@@ -1,0 +1,10 @@
+name: "Southwest Mississippi ARC"
+callsign: "W5WQ"
+website: "https://w5wq.net/"
+city: "Brookhaven"
+region: "MS"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w5wq.net; the site names the callsign"

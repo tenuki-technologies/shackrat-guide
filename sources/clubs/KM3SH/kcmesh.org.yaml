@@ -1,0 +1,10 @@
+name: "KANSAS CITY MESH AMATEUR RADIO CLUB"
+callsign: "KM3SH"
+website: "https://www.kcmesh.org/"
+city: "Kansas City"
+region: "MO"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried km3sh.org; the site names the club's name"

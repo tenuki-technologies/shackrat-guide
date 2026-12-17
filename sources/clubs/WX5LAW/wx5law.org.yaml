@@ -1,0 +1,10 @@
+name: "LAWTON INDEPENDENT REPEATER ALLIANCE"
+callsign: "WX5LAW"
+website: "http://wx5law.org"
+city: "LAWTON"
+region: "OK"
+country: "US"
+found:
+  via: "coordinator-link"
+  on: "2026-10-12"
+  detail: "linked beside WX5LAW on https://oklahomarepeatersociety.org/ORSIFreqs.html; the site does not name the callsign"

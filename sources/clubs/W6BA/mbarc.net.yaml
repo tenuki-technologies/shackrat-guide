@@ -1,0 +1,10 @@
+name: "MORONGO BASIN AMATEUR RADIO CLUB"
+callsign: "W6BA"
+website: "https://mbarc.net/"
+city: "Yucca Valley"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w6ba.org; the site names the club's name"

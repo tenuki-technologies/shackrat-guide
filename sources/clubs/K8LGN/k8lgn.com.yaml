@@ -1,0 +1,10 @@
+name: "HOCKING VALLEY AMATEUR RADIO CLUB"
+callsign: "K8LGN"
+website: "https://www.k8lgn.com/"
+city: "Laurelville"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k8lgn.com; the site names the callsign"

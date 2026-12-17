@@ -1,0 +1,10 @@
+name: "BACKWOODS DMR"
+callsign: "K4BLA"
+website: "https://backwoodsdmr.org/"
+city: "WHITEVILLE"
+region: "NC"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried backwoodsdmr.org; the site names the callsign"

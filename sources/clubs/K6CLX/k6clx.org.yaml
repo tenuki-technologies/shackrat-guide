@@ -1,0 +1,10 @@
+name: "CALEXICO AMATEUR RADIO SOCIETY"
+callsign: "K6CLX"
+website: "https://k6clx.org/"
+city: "Calexico"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k6clx.org; the site names the callsign"

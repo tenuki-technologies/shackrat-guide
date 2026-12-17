@@ -1,0 +1,10 @@
+name: "Tehachapi Amateur Radio Association"
+callsign: "AC6EE"
+website: "https://ac6ee.org/"
+city: "Keene"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ac6ee.org; the site names the callsign"

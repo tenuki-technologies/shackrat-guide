@@ -1,0 +1,10 @@
+name: "SOMERSET COUNTY AMATEUR RADIO CLUB"
+callsign: "K3SMT"
+website: "https://k3smt.org/"
+city: "Somerset"
+region: "PA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k3smt.org; the site names the callsign"

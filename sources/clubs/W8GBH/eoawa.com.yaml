@@ -1,0 +1,10 @@
+name: "EASTERN OHIO AMATEUR WIRELESS ASSN"
+callsign: "W8GBH"
+website: "https://eoawa.com/"
+city: "Saint Clairsville"
+region: "OH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried eoawa.com; the site names the callsign"

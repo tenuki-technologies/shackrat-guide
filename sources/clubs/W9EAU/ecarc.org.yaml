@@ -1,0 +1,10 @@
+name: "EAU CLAIRE AMATEUR RADIO CLUB"
+callsign: "W9EAU"
+website: "https://www.ecarc.org/"
+city: "Eau Claire"
+region: "WI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ecarc.org; the site names the callsign"

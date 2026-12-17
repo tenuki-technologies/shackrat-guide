@@ -1,0 +1,10 @@
+name: "SABINE VALLEY AMATEUR RADIO ASSN"
+callsign: "K5GVL"
+website: "https://k5gvl.com"
+city: "Greenville"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k5gvl.org; the site names the callsign"

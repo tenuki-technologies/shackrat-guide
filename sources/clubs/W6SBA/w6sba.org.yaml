@@ -1,0 +1,10 @@
+name: "SOUTH BAY AMATEUR RADIO CLUB"
+callsign: "W6SBA"
+website: "https://w6sba.org/"
+city: "TORRANCE"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w6sba.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "WEST ALABAMA AMATEUR RAD SOC"
+callsign: "W4WYN"
+website: "https://w4wyn.org/"
+city: "Tuscaloosa"
+region: "AL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4wyn.org; the site names the callsign"

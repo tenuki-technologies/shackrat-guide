@@ -1,0 +1,10 @@
+name: "MANHATTAN AREA AMATEUR RADIO SOCIETY"
+callsign: "KS0MAN"
+website: "https://ks0man.org/"
+city: "Manhattan"
+region: "KS"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ks0man.org; the site names the club's name"

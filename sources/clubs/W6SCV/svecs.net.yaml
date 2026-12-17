@@ -1,0 +1,10 @@
+name: "Silicon Valley Emergency Communications System"
+callsign: "W6SCV"
+website: "https://www.svecs.net/"
+city: "Saratoga"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried svecs.net; the site names the club's name"

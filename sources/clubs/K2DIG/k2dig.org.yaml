@@ -1,0 +1,10 @@
+name: "DIGITAL INTERCONNECT GROUP"
+callsign: "K2DIG"
+website: "https://k2dig.org/"
+city: "WARREN"
+region: "NJ"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k2dig.org; the site names the callsign"

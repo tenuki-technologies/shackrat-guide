@@ -1,0 +1,10 @@
+name: "PARKERSBURG REPEATER AMATEUR RADIO KLUB"
+callsign: "W8PAR"
+website: "https://w8par.org/"
+city: "PARKERSBURG"
+region: "WV"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w8par.org; the site names the callsign"

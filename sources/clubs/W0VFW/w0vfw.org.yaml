@@ -1,0 +1,10 @@
+name: "VFW POST 3115"
+callsign: "W0VFW"
+website: "https://w0vfw.org/"
+city: "Wichita"
+region: "KS"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w0vfw.org; the site names the club's name"

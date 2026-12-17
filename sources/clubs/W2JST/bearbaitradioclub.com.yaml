@@ -1,0 +1,10 @@
+name: "BEAR BAIT RADIO CLUB"
+callsign: "W2JST"
+website: "https://bearbaitradioclub.com/"
+city: "CLAY"
+region: "NY"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried bearbaitradioclub.com; the site names the club's name"

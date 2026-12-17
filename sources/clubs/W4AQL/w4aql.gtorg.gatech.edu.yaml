@@ -1,0 +1,10 @@
+name: "GEORGIA TECH AMATEUR RADIO CLUB"
+callsign: "W4AQL"
+website: "https://w4aql.gtorg.gatech.edu/"
+city: "Atlanta"
+region: "GA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4aql.org; the site names the callsign"

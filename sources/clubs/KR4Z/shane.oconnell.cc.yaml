@@ -1,0 +1,10 @@
+name: "Redneck Riviera Radio Sport Models"
+callsign: "KR4Z"
+website: "https://shane.oconnell.cc/"
+city: "Walnut Hill"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried kr4z.org; the site names the callsign"

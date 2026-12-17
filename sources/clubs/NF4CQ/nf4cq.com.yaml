@@ -1,0 +1,10 @@
+name: "COLUMBIA AMATEUR RADIO SOCIETY"
+callsign: "NF4CQ"
+website: "https://nf4cq.com/"
+city: "LAKE CITY"
+region: "FL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried nf4cq.com; the site names the callsign"

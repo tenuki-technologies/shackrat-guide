@@ -1,0 +1,10 @@
+name: "Menifee Valley Amateur Radio Club"
+callsign: "N6MVA"
+website: "https://mvarc.radio/"
+city: "Menifee"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried mvarc.radio; the site names the club's name"

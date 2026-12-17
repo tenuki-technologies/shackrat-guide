@@ -1,0 +1,10 @@
+name: "San Antonio Digital Radio Club"
+callsign: "WS5DRC"
+website: "https://www.sadrc.net/"
+city: "San Antonio"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried sadrc.net; the site names the callsign"

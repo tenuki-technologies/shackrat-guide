@@ -1,0 +1,10 @@
+name: "WAYNE COUNTY AMATEUR RAD ASSOCIATION INC"
+callsign: "K4CYP"
+website: "https://k4cyp.com/"
+city: "GOLDSBORO"
+region: "NC"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k4cyp.com; the site names the callsign"

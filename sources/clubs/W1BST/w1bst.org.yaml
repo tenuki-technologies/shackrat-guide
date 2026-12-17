@@ -1,0 +1,10 @@
+name: "LAKES REGION REPEATER ASSOCIATION"
+callsign: "W1BST"
+website: "https://www.w1bst.org/"
+city: "Wolfeboro Falls"
+region: "NH"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w1bst.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "Jonestown Mountain Repeater Assn"
+callsign: "N3CSE"
+website: "https://jmra.club/"
+city: "Plymouth"
+region: "PA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried jmra.club; the site names the callsign"

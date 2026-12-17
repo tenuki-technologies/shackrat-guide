@@ -1,0 +1,10 @@
+name: "Anderson Island Amateur Radio Club"
+callsign: "WA7AI"
+website: "https://wa7ai.org/wp/"
+city: "Anderson Island"
+region: "WA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wa7ai.org; the site names the callsign"

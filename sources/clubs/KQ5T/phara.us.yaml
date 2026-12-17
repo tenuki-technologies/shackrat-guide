@@ -1,0 +1,10 @@
+name: "PINEY HILLS AMATEUR RADIO ASSOCIATION"
+callsign: "KQ5T"
+website: "https://phara.us/"
+city: "BERNICE"
+region: "LA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried phara.us; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "HIGH DESERT AMATEUR RADIO CLUB OF NEW MEXICO"
+callsign: "NM5HD"
+website: "https://www.nm5hd.org/"
+city: "Rio Rancho"
+region: "NM"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried nm5hd.org; the site names the callsign"

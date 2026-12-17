@@ -1,0 +1,10 @@
+name: "CAROLINA DX ASSOCIATION"
+callsign: "W4DXA"
+website: "http://www.cdxa.org"
+city: "FORT MILL"
+region: "SC"
+country: "US"
+found:
+  via: "club-link"
+  on: "2026-10-16"
+  detail: "linked from https://www.ncarrl.org/clubs/index.html as \"Carolina DX Association\"; it redirects to https://www.cdxa.org/; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "CARTERET COUNTY AMATEUR RADIO SOCIETY INC"
+callsign: "W4YMI"
+website: "https://w4ymi.org/"
+city: "Newport"
+region: "NC"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4ymi.org; the site names the callsign"

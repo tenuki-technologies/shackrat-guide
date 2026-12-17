@@ -1,0 +1,10 @@
+name: "NE GA Council Radio Club"
+callsign: "KK4BSA"
+website: "https://kk4bsa.info/"
+city: "Cumming"
+region: "GA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried kk4bsa.info; the site names the callsign"

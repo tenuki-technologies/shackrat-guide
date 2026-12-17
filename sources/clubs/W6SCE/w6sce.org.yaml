@@ -1,0 +1,10 @@
+name: "EDISON AMATEUR RADIO NETWORK"
+callsign: "W6SCE"
+website: "https://w6sce.org/"
+city: "Newport Beach"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w6sce.org; the site names the callsign"

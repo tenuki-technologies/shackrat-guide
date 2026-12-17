@@ -1,0 +1,10 @@
+name: "EAST BAY AMATEUR RADIO CLUB"
+callsign: "W6CUS"
+website: "https://www.qsl.net/w6cus/"
+city: "El Cerrito"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ebarc.org; the site names the callsign"

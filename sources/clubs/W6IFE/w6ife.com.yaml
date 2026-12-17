@@ -1,0 +1,10 @@
+name: "SAN BERNARDINO MICROWAVE SOCIETY INC"
+callsign: "W6IFE"
+website: "https://w6ife.com/"
+city: "Norco"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w6ife.com; the site names the callsign"

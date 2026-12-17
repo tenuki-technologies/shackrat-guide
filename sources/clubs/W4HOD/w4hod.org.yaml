@@ -1,0 +1,10 @@
+name: "HEART OF DIXIE AMATEUR RADIO SOCIETY"
+callsign: "W4HOD"
+website: "https://w4hod.org/"
+city: "Loachapoka"
+region: "AL"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w4hod.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "BITTERROOT AMATEUR RADIO CLUB"
+callsign: "W7FTX"
+website: "https://www.w7ftx.org/"
+city: "Hamilton"
+region: "MT"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w7ftx.org; the site names the callsign"

@@ -1,0 +1,10 @@
+name: "MILWAUKEE RADIO AMATEURS CLUB INC"
+callsign: "W9RH"
+website: "https://www.w9rh.org/"
+city: "Milwaukee"
+region: "WI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w9rh.org; the site names the callsign"

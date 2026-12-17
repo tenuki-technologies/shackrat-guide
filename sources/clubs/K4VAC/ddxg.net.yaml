@@ -1,0 +1,10 @@
+name: "DOMINION DX GROUP"
+callsign: "K4VAC"
+website: "https://www.ddxg.net/"
+city: "Henrico"
+region: "VA"
+country: "US"
+found:
+  via: "club-link"
+  on: "2026-10-16"
+  detail: "linked from https://www.arrlva.com/clubs.php as \"Dominion DX Group\"; it redirects to https://ddxg.net/; the site names the callsign"

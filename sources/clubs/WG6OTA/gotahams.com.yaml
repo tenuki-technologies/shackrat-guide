@@ -1,0 +1,10 @@
+name: "GOTAHAMS"
+callsign: "WG6OTA"
+website: "https://gotahams.com"
+city: "Chino"
+region: "CA"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried wg6ota.com; the site names the callsign"

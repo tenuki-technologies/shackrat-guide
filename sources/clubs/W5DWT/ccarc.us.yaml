@@ -1,0 +1,10 @@
+name: "Coleto Creek Amateur Radio Club"
+callsign: "W5DWT"
+website: "https://ccarc.us/"
+city: "Yorktown"
+region: "TX"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried ccarc.us; the site names the club's name"

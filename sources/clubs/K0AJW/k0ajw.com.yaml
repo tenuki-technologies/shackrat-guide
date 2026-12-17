@@ -1,0 +1,10 @@
+name: "SOURIS VALLEY A R C"
+callsign: "K0AJW"
+website: "https://k0ajw.com/"
+city: "MINOT"
+region: "ND"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k0ajw.com; the site names the callsign"

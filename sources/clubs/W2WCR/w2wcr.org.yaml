@@ -1,0 +1,10 @@
+name: "WARREN COUNTY RADIO CLUB"
+callsign: "W2WCR"
+website: "https://www.w2wcr.org"
+city: "Glens Falls"
+region: "NY"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried w2wcr.org; the site names the callsign"

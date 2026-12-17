@@ -1,0 +1,10 @@
+name: "SUFFOLK COUNTY RADIO CLUB"
+callsign: "W2TFJ"
+website: "https://www.suffolkcountyradioclub.org/"
+city: "CENTER MORICHES"
+region: "NY"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried scrc.io; the site names the club's name"

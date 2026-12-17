@@ -1,0 +1,10 @@
+name: "MESILLA VALLEY RADIO CLUB"
+callsign: "N5BL"
+website: "https://n5bl.org/"
+city: "Las Cruces"
+region: "NM"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried n5bl.org; the site names the callsign"

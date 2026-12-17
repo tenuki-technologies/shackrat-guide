@@ -1,0 +1,10 @@
+name: "BETHEL AMATEUR RADIO CLUB"
+callsign: "AL7YK"
+website: "https://al7yk.org/blog/"
+city: "BETHEL"
+region: "AK"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried al7yk.org; the site names the callsign"

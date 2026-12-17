@@ -1,0 +1,10 @@
+name: "OGEMAW ARENAC AMATEUR RADIO SOCIETY"
+callsign: "K8OAR"
+website: "https://www.k8oar.club/"
+city: "PRESCOTT"
+region: "MI"
+country: "US"
+found:
+  via: "address-guess"
+  on: "2026-10-12"
+  detail: "tried k8oar.com; the site names the callsign"
