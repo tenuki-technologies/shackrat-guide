@@ -515,6 +515,92 @@ void main() {
       );
     });
 
+    group('the state from the page\'s address', () {
+      SourceFacts written(RepeaterRow row, List<Evidence> pages) {
+        writeRows(
+          tree,
+          'list.example',
+          [(row, pages)],
+          placer: Placer(gazetteer: gazetteer),
+          ledger: Ledger(),
+        );
+        return tree.readAll().single;
+      }
+
+      RepeaterRow named({Location? at}) =>
+          RepeaterRow(callsign: 'W4TST', outputHz: 146940000)
+            ..location = at ?? const Location(city: 'Exampleburg');
+
+      test('is written into a row that says none', () {
+        final facts = written(named(), [page]);
+        expect(facts.location?.region, 'VA');
+        expect(facts.location?.country, 'US');
+        expect(facts.location?.city, 'Exampleburg');
+      });
+
+      test('is written into one with no callsign, placed by it', () {
+        final facts = written(unnamed(), [page]);
+        expect(facts.grid, 'FM18');
+        expect(facts.location?.region, 'VA');
+      });
+
+      test('but not over the state the row gives', () {
+        final facts = written(
+          named(
+            at: const Location(city: 'Exampleburg', region: 'MD'),
+          ),
+          [page],
+        );
+        expect(facts.location?.region, 'MD');
+      });
+
+      test('nor when its pages name two states', () {
+        expect(
+          written(named(), [
+            page,
+            _at('https://list.example/search?state=Maryland'),
+          ]).location?.region,
+          isNull,
+        );
+      });
+
+      test('nor when the address names none', () {
+        expect(
+          written(named(), [_at('https://list.example/all')]).location?.region,
+          isNull,
+        );
+      });
+
+      test('nor when the row is in another country', () {
+        final facts = written(
+          named(
+            at: const Location(city: 'Hermosillo', country: 'MX'),
+          ),
+          [page],
+        );
+        expect(facts.location?.region, isNull);
+        expect(facts.location?.country, 'MX');
+      });
+
+      test('from any query value that is one state', () {
+        expect(
+          usStateFromAddresses([Uri.parse('https://a.example/?st=Ohio&p=2')]),
+          'OH',
+        );
+        expect(
+          usStateFromAddresses([
+            Uri.parse('https://a.example/?state=Ohio'),
+            Uri.parse('https://a.example/?state=OH'),
+          ]),
+          'OH',
+        );
+        expect(
+          usStateFromAddresses([Uri.parse('https://a.example/?state=Sonora')]),
+          isNull,
+        );
+      });
+    });
+
     test('notes a row it cannot place, and writes nothing for it', () {
       final ledger = Ledger();
       final tally = writeRows(

@@ -83,6 +83,18 @@ String? usStateCode(String text) {
   return _usStates[words];
 }
 
+/// The US state the addresses of [pages] name in their query
+/// (`?state=Montana`), if they all name one: a page that lists one
+/// state's repeaters says so in its address. Null if none names a state,
+/// or they name more than one.
+String? usStateFromAddresses(Iterable<Uri> pages) {
+  final states = {
+    for (final page in pages)
+      for (final value in page.queryParameters.values) ?usStateCode(value),
+  };
+  return states.length == 1 ? states.single : null;
+}
+
 /// Words the Census writes after a place's name for what sort of place it
 /// is ("Fredericksburg city", "Abanda CDP"), which a listing doesn't.
 final _kinds = RegExp(

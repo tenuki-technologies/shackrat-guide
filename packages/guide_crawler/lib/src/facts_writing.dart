@@ -40,11 +40,30 @@ String rowKey(RepeaterRow row) {
       '${tone == null ? '' : jsonEncode(tone.toJson())}';
 }
 
+/// Gives [row] the state its pages' addresses name, if it says none and
+/// they agree on one (`?state=Montana`): the page is that state's list,
+/// so the row is in it. Not if the row puts itself in another country.
+void _stateFromAddress(RepeaterRow row, List<Evidence> pages) {
+  final at = row.location;
+  if (at?.region != null) return;
+  if (at?.country case final country? when country != 'US') return;
+  final state = usStateFromAddresses([for (final page in pages) page.url]);
+  if (state == null) return;
+  row.location = Location(
+    city: at?.city,
+    region: state,
+    country: 'US',
+    latitude: at?.latitude,
+    longitude: at?.longitude,
+  );
+}
+
 /// Writes [rows], each with the pages it was read on, to [tree] as the
 /// facts of [source]: the rows with a callsign as they are (and told to
 /// [placer], so a row elsewhere with none can be matched to them), then
 /// those without one where [placer] puts them -- under the callsign of
-/// the one repeater they match, or under their square. What can't be put
+/// the one repeater they match, or under their square. A row that says no
+/// state takes the one its pages' addresses agree on. What can't be put
 /// anywhere, or could be more than one repeater, is noted in [ledger].
 /// Without a [placer], rows with no callsign aren't written.
 WriteTally writeRows(
@@ -59,6 +78,7 @@ WriteTally writeRows(
   final named = <String>{};
   final pending = <(RepeaterRow, List<Evidence>)>[];
   for (final (row, pages) in rows) {
+    _stateFromAddress(row, pages);
     if (row.callsign == null) {
       pending.add((row, pages));
       continue;

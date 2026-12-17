@@ -269,7 +269,10 @@ there's something to put in them.
     `prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_National_Text.zip`,
     known by its header). The state is the row's, the page
     address's (`?state=`), the coordinator's one region, or `ingest-table
-    --region TX`. Each scan, `scan-pages` and `ingest-table` matches the
+    --region TX`. The page address's state is also written into a row
+    that gives none (`usStateFromAddresses`, in `writeRows`; 16 Dec 2026):
+    `location.region` as a postal code, and `country: US`, when all its
+    pages agree. Each scan, `scan-pages` and `ingest-table` matches the
     filed ones again at its end, and `place-unidentified` does it alone.
     The pieces: `maidenhead` and the optional callsign, `grid` and
     `callsignFrom` of `SourceFacts` (guide_data), and `Gazetteer`, `Placer`

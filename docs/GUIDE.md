@@ -369,6 +369,14 @@ All in Dart, like the rest of ShackRat.
       the fact's own, or the page's (`?state=Virginia`), or the one state
       a coordinator serves (`coordinators.yaml`), or `ingest-table
       --region`.
+    - **The page's state is written into the fact** (the owner, 16 Dec
+      2026), not only used to place it: a page whose address names a
+      state lists that state's repeaters, so a row that gives none is in
+      it. Its `location` gets the state's postal code and `US`. Only when
+      every page the row was read on names the same state, and never over
+      a state or another country the row gives itself. The coordinator's
+      one state and `--region` still only place a row, not write to it:
+      they're our reading of a source, not something its page says.
     - **Matching again.** A repeater filed by square is matched again at
       the end of each scan and ingest, and by `place-unidentified`: when
       a source read later names it, it moves under the callsign, and its
