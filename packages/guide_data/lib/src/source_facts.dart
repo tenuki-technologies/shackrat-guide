@@ -56,6 +56,7 @@ class SourceFacts {
     String? callsign,
     required this.outputHz,
     required this.pages,
+    DateTime? firstSeen,
     String? grid,
     this.callsignFrom,
     this.inputHz,
@@ -68,7 +69,8 @@ class SourceFacts {
     this.coordination,
   }) : source = normalizeSourceName(source),
        callsign = callsign?.trim().toUpperCase(),
-       grid = grid == null ? null : _square(grid) {
+       grid = grid == null ? null : _square(grid),
+       firstSeen = (firstSeen ?? _earliest(pages))?.toUtc() {
     final call = this.callsign;
     if (call != null && !_callsign.hasMatch(call)) {
       throw FormatException('"$callsign" is not a callsign');
@@ -94,7 +96,17 @@ class SourceFacts {
         'nothing of where it was read',
       );
     }
+    if (this.firstSeen!.isAfter(lastRead)) {
+      throw FormatException(
+        '$name ${_megahertz(outputHz)} from ${this.source} was first seen '
+        'after it was last read',
+      );
+    }
   }
+
+  static DateTime? _earliest(List<Evidence> pages) => pages.isEmpty
+      ? null
+      : pages.map((p) => p.retrievedAt).reduce((a, b) => a.isBefore(b) ? a : b);
 
   /// [text] as a square is written in the tree: `FM18`. A six-character
   /// locator isn't taken -- a listing's city is often only the nearest town
@@ -141,6 +153,21 @@ class SourceFacts {
   /// the date, never the words.
   final List<Evidence> pages;
 
+  /// When this source was first seen listing this repeater: kept when the
+  /// file is written again (`FactsTree.write`), where [pages] say only the
+  /// latest reading. Given none, the earliest of [pages]. Never null once
+  /// made; nullable only so that the constructor can default it.
+  final DateTime? firstSeen;
+
+  /// When any of [pages] was last read.
+  DateTime get lastRead =>
+      pages.map((p) => p.retrievedAt).reduce((a, b) => a.isAfter(b) ? a : b);
+
+  /// These facts, first seen at [when] if that's earlier: what a file
+  /// written again keeps of the one before.
+  SourceFacts seenSince(DateTime when) =>
+      when.isBefore(firstSeen!) ? _copy(firstSeen: when) : this;
+
   // What the source asserts. Null is "doesn't say", which isn't the same
   // as saying it's none: `NoTone` is an open repeater.
   final int? inputHz;
@@ -180,11 +207,25 @@ class SourceFacts {
     String? callsign,
     List<String>? callsignFrom,
     String? grid,
-  }) => SourceFacts(
-    source: source,
+  }) => _copy(
     callsign: callsign,
     callsignFrom: callsignFrom,
     grid: grid,
+    filing: true,
+  );
+
+  SourceFacts _copy({
+    String? callsign,
+    List<String>? callsignFrom,
+    String? grid,
+    bool filing = false,
+    DateTime? firstSeen,
+  }) => SourceFacts(
+    source: source,
+    callsign: filing ? callsign : this.callsign,
+    callsignFrom: filing ? callsignFrom : this.callsignFrom,
+    grid: filing ? grid : this.grid,
+    firstSeen: firstSeen ?? this.firstSeen,
     outputHz: outputHz,
     pages: pages,
     inputHz: inputHz,
@@ -204,6 +245,7 @@ class SourceFacts {
     'grid': ?grid,
     'outputHz': outputHz,
     'pages': [for (final page in pages) page.toJson()],
+    'firstSeen': firstSeen!.toIso8601String(),
     'inputHz': ?inputHz,
     'inputAssumed': ?(inputAssumed ? true : null),
     'modes': ?modes == null
@@ -270,6 +312,12 @@ class SourceFacts {
         for (final page in requiredObjects(json, 'pages'))
           Evidence.fromJson(page),
       ],
+      firstSeen: switch (json['firstSeen']) {
+        null => null,
+        final String text when DateTime.tryParse(text) != null =>
+          DateTime.parse(text),
+        _ => throw FormatException('"firstSeen" is not a date and time', json),
+      },
       inputHz: json['inputHz'] == null ? null : requiredInt(json, 'inputHz'),
       inputAssumed: json['inputAssumed'] == true,
       modes: modes == null

@@ -22,7 +22,9 @@ class Location {
 
   final String? city;
 
-  /// A state, province or the like, as the source wrote it.
+  /// A state, province or the like, as the source wrote it; or a US
+  /// state's postal code where it came from the address of the page,
+  /// which lists that state's repeaters (`?state=Montana`).
   final String? region;
 
   /// An ISO 3166-1 alpha-2 code: `US`, `CA`.

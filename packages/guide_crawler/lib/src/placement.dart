@@ -236,12 +236,8 @@ class Placer {
     if (location?.country case final country? when country != 'US') {
       return null;
     }
-    for (final page in pages) {
-      for (final value in page.url.queryParameters.values) {
-        if (usStateCode(value) case final code?) return code;
-      }
-    }
-    return _sourceRegions[source];
+    return usStateFromAddresses([for (final page in pages) page.url]) ??
+        _sourceRegions[source];
   }
 
   /// Every repeater in [tree] with no callsign placed again, against all

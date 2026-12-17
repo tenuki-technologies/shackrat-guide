@@ -259,10 +259,20 @@ there's something to put in them.
     `callsignFrom` naming whose it was. None or several: filed under its
     square, `_unidentified/fm18/146.940/<source>.yaml`. The square is from
     the fact's coordinates or its city in the Census Gazetteer (global
-    `--gazetteer`, default `../../../tmp/gazetteer`: the national place and
-    county subdivision files, unpacked). The state is the row's, the page
+    `--gazetteer`, default `../../tmp/gazetteer`, the repository's `tmp/`:
+    the national place and county subdivision files, unpacked, from
+    `www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/`,
+    `2025_Gaz_place_national.zip` and `2025_Gaz_cousubs_national.zip`;
+    the 2025 files separate columns with `|`, earlier ones with tabs, and
+    both are read; and, in the same folder, the USGS's names of features,
+    `DomesticNames_National.txt`, unpacked from
+    `prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_National_Text.zip`,
+    known by its header). The state is the row's, the page
     address's (`?state=`), the coordinator's one region, or `ingest-table
-    --region TX`. Each scan, `scan-pages` and `ingest-table` matches the
+    --region TX`. The page address's state is also written into a row
+    that gives none (`usStateFromAddresses`, in `writeRows`; 16 Dec 2026):
+    `location.region` as a postal code, and `country: US`, when all its
+    pages agree. Each scan, `scan-pages` and `ingest-table` matches the
     filed ones again at its end, and `place-unidentified` does it alone.
     The pieces: `maidenhead` and the optional callsign, `grid` and
     `callsignFrom` of `SourceFacts` (guide_data), and `Gazetteer`, `Placer`
@@ -278,6 +288,36 @@ there's something to put in them.
     subdivisions read alongside the places, so a Lincoln township made
     Lincoln NE ambiguous; places now come first, and the run before that
     one's 659 unplaced came down to 449.
+  - **Places written differently** (16 Dec 2026; docs/GUIDE.md has why).
+    `Gazetteer.square` finds a city a listing wrote another way: short
+    forms written out by `comparablePlace` (Mtn, Sprgs, Hts, Int, a
+    leading N., -borough as -boro), then without spaces, then a shorter
+    form of the Census name (Lexington for Lexington-Fayette, Boise for
+    Boise City), then one edit away in names of seven letters or more;
+    "A/B" by its parts when they agree. Anything giving two squares gives
+    none. Against invented places (`placement_test.dart`), the failures
+    included (two edits, a short name, a near miss of two places, parts
+    that disagree, another state), and the ledger's 449 unplaced names
+    against the real 2025 Gazetteer in every state: 199 are now found in
+    some state. Then the USGS's features, after the Census
+    (`Gazetteer.load` knows the file by its `feature_name` header; only
+    point-like classes are read), with a landform's plural read as its
+    singular ("Caballo Mtn" is a summit and a range, squares apart, so
+    nowhere): 372 of the 449. Run: artscipub read again, 17 Dec 2026 (91
+    pages, 93 requests, none refused): 8,973 repeaters; with no callsign,
+    84 matched, 2,916 filed by square, 145 nowhere to put. Each square
+    then checked against the final gazetteer, offline: the 7 the plural
+    rule unplaces (Caballo Mtn, Black Hill UT, Mule Mountain AZ) were
+    deleted by hand, making 152 unplaced, down from 449. Against invented
+    features too, the failures included (a stream, a name in two squares,
+    a province, a point at 0,0, and a Census town of the same name, which
+    wins).
+  - **`firstSeen`** (16 Dec 2026) on each source's file: when that source
+    first listed the repeater. `FactsTree.write` keeps the earlier date of
+    the file it replaces; `writeRows` carries it from a repeater's square
+    file when it's matched to a callsign, and `SourceFacts.filed` when
+    `place-unidentified` moves one. A file without one takes its earliest
+    page. Tested in `facts_tree_test.dart` and `placement_test.dart`.
   - **What bounds the crawl is the seed list, not the block list**: it
     starts from the pages it's given and is kept to a few pages a site.
     Not built yet: PDFs, and the compile step.
@@ -359,9 +399,19 @@ there's something to put in them.
 
 The published data -- JSON, CSV, YAML -- lives in a repository of its own,
 open to everyone, and not here. The crawler and exporters write to `data/`
-(ignored by git) for it to be copied from. It's under **CC BY 4.0**
-(Licences, above); its name isn't settled. It carries the address and date
-of each page a fact was read from, and none of what the page said.
+(ignored by git), which is a clone of that repository,
+[tenuki-technologies/shackrat-guide-data](https://github.com/tenuki-technologies/shackrat-guide-data)
+(private for now). Its own `.gitignore` keeps the crawler's scratch out:
+`guess_tried.txt` and `pasted/`. It's under **CC BY 4.0** (Licences,
+above), credited as "Repeater data from ShackRat Guide, CC BY 4.0". It
+carries the address and date of each page a fact was read from, and none
+of what the page said.
+
+To set up a working folder on another machine:
+
+```sh
+git clone https://github.com/tenuki-technologies/shackrat-guide-data data
+```
 
 ## Running it
 

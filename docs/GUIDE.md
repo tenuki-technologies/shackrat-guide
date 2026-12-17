@@ -35,7 +35,14 @@ All in Dart, like the rest of ShackRat.
   own rather than under `packages/`, so the GPL line shows in the layout.
   Its layout, and what exists so far, are in [guide/README.md](../guide/README.md).
 - **The data is open source, published from a separate repository**:
-  the JSON, CSV and YAML files, with their history.
+  the JSON, CSV and YAML files, with their history. It's
+  `tenuki-technologies/shackrat-guide-data` (made 16 Dec 2026, private
+  until the owner has looked it over), and its clone is the crawler's
+  working folder, `data/`, which this repository ignores. It holds what
+  the crawler writes and what it reads back (`facts/`, `clubs.yaml`,
+  `owner_links.yaml`, `coordinators.yaml`, `uncaptured.yaml`), and not
+  its scratch: the guessing run's resume marker, and `pasted/`, a page's
+  words as they came, which are never published.
 - **The data is under CC BY 4.0** (the owner's decision, 11 Oct 2026,
   as "CC BY"; the version, 4.0, applied 16 Dec 2026, its text in
   `DATA-LICENSE`). Anyone may use it for anything, commercially included, in a
@@ -51,9 +58,9 @@ All in Dart, like the rest of ShackRat.
     CC BY 4.0 includes database rights, so it covers those too.
   - **A copy of the licence and the attribution to ask for** go in the
     data repository, and in each published file's header, so they travel
-    with copies. The credit asked for (proposed 16 Dec 2026, for the owner
-    to confirm): "Repeater data from ShackRat Guide, CC BY 4.0", with a
-    link to the Guide where the medium allows.
+    with copies. The credit asked for (the owner, 16 Dec 2026):
+    "Repeater data from ShackRat Guide, CC BY 4.0", with a link to the
+    Guide where the medium allows.
   - **Owners who correct an entry on the site** are contributing to data
     published under CC BY, so the site says so where they do it, and
     what they supply is theirs to give.
@@ -362,11 +369,56 @@ All in Dart, like the rest of ShackRat.
       the fact's own, or the page's (`?state=Virginia`), or the one state
       a coordinator serves (`coordinators.yaml`), or `ingest-table
       --region`.
+    - **The page's state is written into the fact** (the owner, 16 Dec
+      2026), not only used to place it: a page whose address names a
+      state lists that state's repeaters, so a row that gives none is in
+      it. Its `location` gets the state's postal code and `US`. Only when
+      every page the row was read on names the same state, and never over
+      a state or another country the row gives itself. The coordinator's
+      one state and `--region` still only place a row, not write to it:
+      they're our reading of a source, not something its page says.
     - **Matching again.** A repeater filed by square is matched again at
       the end of each scan and ingest, and by `place-unidentified`: when
       a source read later names it, it moves under the callsign, and its
       square's file goes. A match isn't undone if a later source makes it
       ambiguous; that's for the compile step, which sees `callsignFrom`.
+    - **A city written differently is still found** (the owner, 16 Dec
+      2026: fix them rather than lose them). Of the 449 rows the first
+      artscipub run couldn't place, most were names the Gazetteer has,
+      written another way: "INT FALLS", "EXCELSOR SPRGS", "N COVENTRY",
+      "De Motte" (DeMotte), "BISMARK", "Lexington" (Lexington-Fayette),
+      "Boise" (Boise City). So a name is tried, in turn: with listings'
+      short forms written out (Mtn, Sprgs, Hts, a leading N.); without its
+      spaces; as the shorter form of a Census name (before its hyphen,
+      without a last "City" or "Town"); then one edit away (a letter
+      added, dropped, changed, or two swapped), only for names of seven
+      letters or more, since at six "Colora" became Corona. "A/B" is each
+      part, if they agree. Any way that leads to two squares leads
+      nowhere, as before. A guess here only chooses a square, which is
+      100 miles across; the city the source wrote stays as it wrote it.
+      Tried against the real Gazetteer, 199 of the 449 rows' names are
+      now found in some state (the ledger doesn't keep each row's state,
+      so that's the most it can be).
+    - **Then the USGS's names of features** (the owner, 16 Dec 2026):
+      what was left was mostly not a town but a repeater's site, a peak, a
+      butte, an island ("CABALLO MTN", "SANDIA CREST", "Mt. Greylock"), or
+      a village too small to be a Census place ("BELDENVILLE"). The
+      Geographic Names Information System's national file (public domain)
+      has them. Only features a point can stand for are read (summits,
+      ridges, islands, capes, populated places, lakes and the like), not
+      streams or valleys, which run for miles. They're tried only when the
+      Census knows the name no way at all, so a town stays the Census's;
+      and a name two features in a state share, squares apart, gives
+      nothing, as with towns (a state has many a "Buck Mountain"). A
+      landform's plural is its singular: "CABALLO MTN" was first put at
+      Caballo Mountain, a summit near Los Alamos, while another source
+      puts the same repeater at Caballo, by the Caballo Mountains, 200
+      miles south. As one name they're two squares, and so nowhere: better
+      unplaced than wrong. With them, 372 of the 449 names are found in
+      some state; read again (17 Dec 2026), artscipub's unplaced rows came
+      down from 449 to 152. Left: Canadian
+      rows, Saipan and American Samoa, and names too garbled to guess
+      ("Mt Rbt Barron", "AMELIA COURTH").
     - Neither a city in the Gazetteer nor coordinates: nowhere to put it,
       and it's noted (`unidentified-unplaced`) and not written.
 - **Facts aren't copyrighted, compilations can be.** A repeater's
@@ -399,6 +451,14 @@ All in Dart, like the rest of ShackRat.
   plays the part of a tone. Not modelled; `Tone` has none, CTCSS and DCS.
   Adding a `ColorCode` (and the others) is a small change to the model and the
   published file; the ledger holds the examples until it's decided.
+- **When a source first listed a repeater** (the owner, 16 Dec 2026):
+  each source's file says `firstSeen`, kept when the file is written again,
+  beside each page's `retrievedAt`, which says when it was last read. A
+  file from before it was kept takes the earliest of its pages, so for
+  those it's "no later than". A repeater filed by square and later matched
+  to a callsign keeps its date. One date a file, not a list of every
+  reading, which would grow every file on every scan. Per fact, below, is
+  still open.
 - **Last confirmed, per fact** (the owner asked for this to be looked at).
   What there is: a source's file holds its latest view, and the address and
   date of each page it was read from, rewritten on every scan, so the date on
