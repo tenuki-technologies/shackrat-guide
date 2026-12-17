@@ -36,9 +36,9 @@ All in Dart, like the rest of ShackRat.
   Its layout, and what exists so far, are in [guide/README.md](../guide/README.md).
 - **The data is open source, published from a separate repository**:
   the JSON, CSV and YAML files, with their history.
-- **The data is under CC BY** (the owner's decision, 11 Oct 2026; the
-  current version is 4.0, which is assumed here -- the owner said "CC
-  BY"). Anyone may use it for anything, commercially included, in a
+- **The data is under CC BY 4.0** (the owner's decision, 11 Oct 2026,
+  as "CC BY"; the version, 4.0, applied 16 Dec 2026, its text in
+  `DATA-LICENSE`). Anyone may use it for anything, commercially included, in a
   proprietary product included, **provided they credit the Guide**. It's
   not share-alike (as ODbL would be) and not a dedication to the public
   domain (as CC0 would be). Why it suits: ShackRat's own app, and anyone
@@ -51,7 +51,9 @@ All in Dart, like the rest of ShackRat.
     CC BY 4.0 includes database rights, so it covers those too.
   - **A copy of the licence and the attribution to ask for** go in the
     data repository, and in each published file's header, so they travel
-    with copies. The wording of the credit is to be settled.
+    with copies. The credit asked for (proposed 16 Dec 2026, for the owner
+    to confirm): "Repeater data from ShackRat Guide, CC BY 4.0", with a
+    link to the Guide where the medium allows.
   - **Owners who correct an entry on the site** are contributing to data
     published under CC BY, so the site says so where they do it, and
     what they supply is theirs to give.
@@ -59,7 +61,10 @@ All in Dart, like the rest of ShackRat.
     published. A fact's evidence in a published file is the page's
     address and the date it was read, and nothing the page said (decided
     11 Oct 2026; see "What 'no encumbered data' means").
-- **The Guide's code will eventually be GPL.** ShackRat itself is
+- **The Guide's code is GPL-3.0-or-later** (the owner, 16 Dec 2026, over
+  GPL-3.0-only and AGPL-3.0; its text in `LICENSE`). Not AGPL, though the
+  website is a server: someone who runs a changed copy as a public site
+  needn't publish their changes. ShackRat itself is
   proprietary, so the line between them has to be kept clean from the
   start: the app must never import the Guide's code, or it becomes a
   derivative work of it. A test checks it both ways
@@ -68,7 +73,7 @@ All in Dart, like the rest of ShackRat.
   repeater's data model, say) either belongs to the Guide and the app
   reads its files, or is written twice. Keeping the Guide in its own
   packages, with nothing of ShackRat's depending on them, keeps that
-  possible. Until the GPL is applied, this rule is the safeguard.
+  possible. The GPL being applied doesn't loosen this rule.
 - The existing rule about GPL sources (docs/README.md) still applies to
   ShackRat's code; the Guide being GPL doesn't loosen it.
 
