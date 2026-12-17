@@ -20,6 +20,7 @@ jobs:
         run: |
           (cd packages/guide_data && dart pub get)
           (cd packages/guide_crawler && dart pub get)
+          (cd packages/guide_site && dart pub get)
       - name: Format
         run: tool/format.sh --check
       - name: guide_data
@@ -27,4 +28,7 @@ jobs:
         run: dart analyze --fatal-infos && dart test
       - name: guide_crawler
         working-directory: packages/guide_crawler
+        run: dart analyze --fatal-infos && dart test
+      - name: guide_site
+        working-directory: packages/guide_site
         run: dart analyze --fatal-infos && dart test

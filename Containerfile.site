@@ -1,0 +1,32 @@
+# ShackRat Guide's website, as a container. Build with the repository as
+# the context, so the packages it depends on are in it:
+#
+#   podman build -t shackrat-guide-site -f Containerfile.site .
+#
+# and run it with the data repository's facts tree and the block list
+# mounted from outside, so a `git pull` there and a SIGHUP to the
+# container (`podman kill --signal HUP`) shows merged corrections without
+# a rebuild. Secrets come from the environment; README.md, "The website".
+ARG DART_VERSION=3.13.5
+FROM docker.io/library/dart:${DART_VERSION} AS build
+WORKDIR /guide/packages
+COPY packages/guide_data/pubspec.yaml guide_data/
+COPY packages/guide_crawler/pubspec.yaml guide_crawler/
+COPY packages/guide_site/pubspec.yaml guide_site/
+# The dependencies first, so a change to the code doesn't fetch them again.
+RUN cd guide_site && dart pub get
+COPY packages/guide_data guide_data
+COPY packages/guide_crawler guide_crawler
+COPY packages/guide_site guide_site
+RUN cd guide_site && dart pub get --offline \
+    && dart compile exe bin/guide_site.dart -o /guide_site
+
+FROM scratch
+COPY --from=build /runtime/ /
+COPY --from=build /guide_site /guide/guide_site
+WORKDIR /guide
+EXPOSE 8080
+ENTRYPOINT ["/guide/guide_site", \
+  "--facts", "/guide/data/facts", \
+  "--blocked", "/guide/sources/blocked.yaml", \
+  "--host", "0.0.0.0", "--port", "8080"]

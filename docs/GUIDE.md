@@ -77,6 +77,49 @@ All in Dart, like the rest of ShackRat.
 - The existing rule about GPL sources (docs/README.md) still applies to
   ShackRat's code; the Guide being GPL doesn't loosen it.
 
+## Corrections, and the website (16 Dec 2026)
+
+- **Changes to the data come as pull requests on the data repository**
+  (the owner, 16 Dec 2026), from the community and from owners alike, and
+  a maintainer merges them. The history then says who changed what, when
+  and why, a bad change is one revert, and the rules have a place to be
+  checked before anything goes in.
+- **A correction is a source of its own, `community`**, beside the ones
+  the crawler read: `facts/<callsign>/<MHz>/community.yaml`. Not an edit
+  to a crawled file, which the next scan would overwrite, and not a host
+  name, so no site can be called it and the crawler never writes it.
+  Its evidence is the pull request it came in and when (`how:
+  submitted`), so "every fact is traced" holds for what people tell us
+  too. A later correction to the same repeater replaces what it restates
+  and keeps the rest, with both pull requests as its pages. The site
+  shows `community` first; whether it beats every crawled source when
+  the data is compiled is for the exporter, not yet built, but that's
+  the expectation.
+- **No GitHub account needed** (the owner, 16 Dec 2026, over a mailbox
+  first and the form later): the website has a form on each repeater's
+  page, and the site opens the pull request itself, as a bot account.
+  Someone who uses GitHub can open one by hand as well.
+- **Nothing about the person**: the form asks no name, callsign or
+  email, and the pull request says only that the form sent it. Their
+  note to the reviewer goes in its description, which is public, and
+  never into the data -- facts, never words. What they rest it on is
+  asked (they run it, they've used it, or a page says so), and a page on
+  the block list is refused there and then: "nobody copies for the
+  crawler what it may not fetch" applies to a person telling us what a
+  page says, too. The reviewer checks the rest (a checklist in each pull
+  request), robots.txt and the page's terms included.
+- **Spam** is kept out by Cloudflare Turnstile, a hidden field, and a
+  limit of five an hour from one address, held in memory only. Review is
+  the last guard: nothing goes in unmerged.
+- **The website is a server** (the owner, 16 Dec 2026, over a static
+  site), in Dart (`packages/guide_site`, `shelf`). It reads the data
+  repository's facts tree into memory (about 11,000 files, a second or
+  two) and again on SIGHUP after a pull. No database yet: the data
+  repository is the database, and the site's only writes are pull
+  requests. A database comes if the site needs state of its own, such as
+  owners' accounts.
+- **Not AGPL, though it's a server**: see the licences, above.
+
 ## What "no encumbered data" means in practice
 
 - **Every fact is traced to where it was read**: the page's address
@@ -470,7 +513,16 @@ All in Dart, like the rest of ShackRat.
 - **How an owner proves ownership**: the callsign on the repeater's
   licence or coordination, checked against the FCC's ULS (and other
   countries' equivalents)? An email to the licensee's address? A club
-  officer for a club's repeater?
+  officer for a club's repeater? Until it's decided, "I run this
+  repeater" on the correction form is a claim the reviewer weighs, not
+  proof, and there's no claiming an entry.
+- **The bot's credentials**: for now a fine-grained token for a bot
+  account, allowed only the data repository. A GitHub App would be
+  better (short-lived tokens, no account to keep), and is more to set up.
+- **The data repository** isn't made yet, nor its name, its README and
+  `CONTRIBUTING.md` (how to open a correction by hand), a copy of
+  `DATA-LICENSE`, or its own CI checking each pull request: that a file
+  reads, is where it says it belongs, and names no blocked page.
 - **Which countries first.** The US has the FCC's public licence data;
   coordination records vary by region and aren't all public.
 - **What the crawler reads, and how**: extracting a repeater from a
@@ -492,8 +544,8 @@ All in Dart, like the rest of ShackRat.
   container (decided 11 Oct 2026; guide/README.md, "Running it"). Not on
   nb8k, which is a small box running the radios. A scheduled run on a
   server comes later, if at all.
-- **Hosting** for the website and its database, and how it relates to
-  shackrat.com.
+- **Hosting** for the website (`Containerfile.site`, a 12 MB image), and
+  how it relates to shackrat.com.
 - **The ShackRat app as a reader**: its Memo and the repeater librarian
   (#54, programming repeater lists into HTs) are the obvious consumer.
 - **Name and domain**: "ShackRat Guide" is the working name.

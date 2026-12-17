@@ -60,14 +60,14 @@ the docs from before then (#715, say) are ShackRat's.
   packages/
     guide_data/      the repeater data model, and the published JSON file
     guide_crawler/   the crawler; so far its block list and its seed clubs
+    guide_site/      the website: looking repeaters up, and corrections
   sources/
     blocked.yaml     hosts it never reads, each with why
     clubs/           the clubs it starts from, a file for each website each
                      has been found at (clubs/<CALLSIGN>/<host>.yaml)
 ```
 
-To come, none started: `site/` (the website, with owners claiming their
-entries), `app/` (the mobile apps), CSV and YAML export, and the crawler's
+To come, none started: `app/` (the mobile apps), CSV and YAML export, and the crawler's
 fetching, politeness and extraction. Their directories are made when
 there's something to put in them.
 
@@ -393,6 +393,73 @@ mounted. Nothing but `check` exists to run.
 second container beside this one, out of process, with no per-use charge
 (docs/GUIDE.md). Not set up; which model and runner isn't decided.
 
+## The website
+
+`packages/guide_site` is a Dart server (`shelf`): it reads a facts tree
+into memory and serves it. Run it from its directory:
+
+```
+dart run guide_site --facts ../../data/facts      # http://127.0.0.1:8080/
+```
+
+- **Looking up**: search by callsign or its start (`W0`, `KD0ABC`), by
+  output frequency (`146.94`, `444`), or by words of the city, state or
+  owner. A repeater's page (`/r/<callsign>/<MHz>`) shows a summary and,
+  under it, every source and the pages it was read from, with dates. The
+  summary takes each fact from the `community` source first (below), then
+  from the source read most recently, an input it states before one it
+  assumed; "sources differ" marks a fact another source gives otherwise.
+  That's for reading only: compiling the published repeater is the
+  exporter's, not built.
+- **Corrections, without a GitHub account**: each repeater's page has a
+  form, and `/add` one for a repeater we don't have. A person fills in
+  only what's wrong, says how they know (they run it, they've used it, or
+  a page says so -- a page on the block list is refused), and agrees to
+  give it under CC BY 4.0. The site turns it into a **pull request on the
+  data repository** changing one file, `facts/<callsign>/<MHz>/community.yaml`,
+  whose evidence is the pull request itself (`how: submitted`). A maintainer
+  reviews and merges it. Nothing about the person is asked or kept: the
+  pull request is opened by the site's own GitHub account, their note goes
+  in its description only (never in the data), and `@` mentions in it are
+  broken so it notifies no one. Someone who uses GitHub can open the same
+  pull request themselves.
+- **Guards**: Cloudflare Turnstile, when its keys are set; a hidden field
+  a program fills in and a person doesn't; five corrections an hour from
+  one address, counted in memory only; forms up to 16 KB; a strict content
+  security policy, and every value escaped.
+
+Configuration: secrets from the environment only, the rest as options
+(`--help`).
+
+- `GUIDE_GITHUB_TOKEN` and `--repository owner/name`: where corrections
+  go. Without both, a correction is shown, not sent. The token should be a
+  fine-grained one, for a bot account, allowed contents and pull requests
+  (read and write) on the data repository and nothing else.
+- `GUIDE_TURNSTILE_SITE_KEY` and `GUIDE_TURNSTILE_SECRET`: Turnstile. The
+  site warns when it sends corrections without it.
+- `--contact`: an address shown for those who'd rather write.
+- `--site-url`: the site's address, for links from a pull request.
+- `--trust-proxy`: behind Cloudflare or another proxy, the address a
+  request came from is the one it says.
+
+It reads the data once, and again on SIGHUP: after a `git pull` in the
+data repository, say. As a container (`Containerfile.site`, 12 MB):
+
+```
+podman build -t shackrat-guide-site -f Containerfile.site .
+podman run -d --name guide-site -p 127.0.0.1:8080:8080 \
+  -v "$PWD/data:/guide/data:ro" -v "$PWD/sources:/guide/sources:ro" \
+  -e GUIDE_GITHUB_TOKEN -e GUIDE_TURNSTILE_SITE_KEY -e GUIDE_TURNSTILE_SECRET \
+  shackrat-guide-site --repository owner/data --trust-proxy
+podman kill --signal HUP guide-site     # read the data again
+```
+
+Tried 16 Dec 2026 on Linux under podman: built, served the 10,776
+repeaters in `data/facts`, read them again on SIGHUP, and stopped at once
+on SIGTERM. With podman's default networking, `localhost` on the host may
+not reach it where `127.0.0.1` does. Where it's hosted isn't decided
+(docs/GUIDE.md).
+
 ## Working on it
 
 Each package is on its own; from its directory:
@@ -406,7 +473,7 @@ dart run guide_crawler check https://example.org/   # from guide_crawler/
 
 `tool/format.sh` formats them (`--check` to verify, as CI does). CI
 (`.github/workflows/test.yml`) runs the format check, the analysis and the
-tests of both packages on every push and pull request.
+tests of every package on every push and pull request.
 
 Tests use invented repeaters, clubs and `example` addresses only. Nothing
 in the repository is copied from a directory's listings.

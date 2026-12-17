@@ -11,6 +11,13 @@ enum EvidenceHow {
   /// matter, legally and otherwise: it was read by a person, in the way
   /// the site offers to people.
   copied,
+
+  /// **A person told us**, in a correction to the Guide: the [Evidence.url]
+  /// is the pull request it came in (opened by them on GitHub, or for them
+  /// by the website's form), and [Evidence.retrievedAt] when it was made.
+  /// What's published is that it was said, where and when; never who said
+  /// it (docs/GUIDE.md, "Corrections").
+  submitted,
 }
 
 /// Where a fact was read: the page, and when it was read. The crawler

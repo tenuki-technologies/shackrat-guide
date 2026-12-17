@@ -28,6 +28,21 @@ void main() {
     expect(back.sha256, 'ab12');
   });
 
+  test('a correction a person made says so, and names its pull request', () {
+    final pr = Uri.parse('https://github.com/example/data/pull/7');
+    final json = Evidence(
+      url: pr,
+      retrievedAt: when,
+      how: EvidenceHow.submitted,
+    ).toJson();
+    expect(json, {
+      'url': '$pr',
+      'retrievedAt': '2026-10-12T18:00:00.000Z',
+      'how': 'submitted',
+    });
+    expect(Evidence.fromJson(json).how, EvidenceHow.submitted);
+  });
+
   test('refuses a how it does not know', () {
     expect(
       () => Evidence.fromJson({
