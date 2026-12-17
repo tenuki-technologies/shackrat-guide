@@ -19,17 +19,14 @@ Technologies, LLC, who make [ShackRat](https://shackrat.com).
   page said isn't published; each fact carries only the address of the
   page it was read from and when.
 - **A source that objects is removed at once**, everything taken from it,
-  and the data built again. Ask by opening an issue here, or write to
-  hello@shackrat.com.
+  and the data built again. Post an issue for the maintainers of this repository.
 
 How the rules came about, and the decisions behind them, are in
 [docs/GUIDE.md](docs/GUIDE.md). This file is how the code is laid out.
-**A beginning: the data model, the crawler and its rules about where it
-may read exist; nothing is published yet, and there's no site or app.**
 
 ## The licence line
 
-The Guide's code is to become GPL, and ShackRat is proprietary, so the
+The Guide's code is GPL (below), and ShackRat is proprietary, so the
 two never depend on each other. ShackRat may read the Guide's published
 *data*, as anyone may, but never its code; and nothing here depends on
 ShackRat's packages, which `packages/guide_data/test/boundary_test.dart`
@@ -37,9 +34,25 @@ checks. Until 16 Dec 2026 the Guide lived in ShackRat's own repository,
 in `guide/`; it began here afresh, without that history. Issue numbers in
 the docs from before then (#715, say) are ShackRat's.
 
-**No licence has been applied to the code yet** (the owner's call:
-"eventually"), so for now it is published to be read, not reused. The
-data is to be under CC BY (docs/GUIDE.md).
+## Licences
+
+- **The code** is free software under the **GNU General Public License,
+  version 3 or (at your option) any later version** (GPL-3.0-or-later),
+  in [LICENSE](LICENSE). Copyright 2026 Tenuki Technologies, LLC.
+- **The data** -- what the crawler and the website publish, and what
+  people contribute -- is under the **Creative Commons Attribution 4.0
+  International licence** (CC BY 4.0), in [DATA-LICENSE](DATA-LICENSE).
+  Use it for anything, commercially included, provided you credit it:
+
+  > Repeater data from ShackRat Guide, CC BY 4.0.
+
+  with a link to the Guide where the medium allows. The facts themselves
+  aren't anyone's to license; the licence covers the compilation, and the
+  database right where there is one (docs/GUIDE.md).
+- **A contribution** -- code in a pull request, or a correction to the
+  data, through GitHub or the website's form -- is given under the same
+  licence as what it changes: GPL-3.0-or-later for code, CC BY 4.0 for
+  data.
 
 ## Layout
 
@@ -346,8 +359,8 @@ there's something to put in them.
 
 The published data -- JSON, CSV, YAML -- lives in a repository of its own,
 open to everyone, and not here. The crawler and exporters write to `out/`
-(ignored by git) for it to be copied from. It's under **CC BY**
-(docs/GUIDE.md); its name isn't settled. It carries the address and date
+(ignored by git) for it to be copied from. It's under **CC BY 4.0**
+(Licences, above); its name isn't settled. It carries the address and date
 of each page a fact was read from, and none of what the page said.
 
 ## Running it
