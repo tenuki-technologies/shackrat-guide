@@ -90,6 +90,94 @@ void main() {
       expect(g.square('CANON CITY', 'CO'), 'DM78');
     });
 
+    test('reads a file with its columns separated by |, as in 2025', () {
+      final g = Gazetteer.fromLines([
+        'USPS|GEOID|GEOIDFQ|ANSICODE|NAME|LSAD|FUNCSTAT|ALAND|AWATER|'
+            'ALAND_SQMI|AWATER_SQMI|INTPTLAT|INTPTLONG',
+        'VA|1|1|1|Exampleburg city|25|A|1|1|1|1|38.30|-77.47',
+      ]);
+      expect(g.square('Exampleburg', 'VA'), 'FM18');
+    });
+
+    group('a name written differently', () {
+      final g = Gazetteer.fromLines(
+        [
+          _gazetteer.first,
+          'VA\t1\t1\tGreenwell Springs CDP\t57\tS\t1\t1\t1\t1\t38.30\t-77.47',
+          'VA\t2\t2\tNorth Testford town\t43\tA\t1\t1\t1\t1\t38.10\t-78.90',
+          'VA\t3\t3\tInternational Mills city\t25\tA\t1\t1\t1\t1\t37.20\t-80.40',
+          'VA\t4\t4\tDeMoville town\t43\tA\t1\t1\t1\t1\t38.30\t-77.47',
+          'VA\t5\t5\tCastle Rook CDP\t57\tS\t1\t1\t1\t1\t37.20\t-80.40',
+          'VA\t6\t6\tFayburg-Wexton urban county\t1\tA\t1\t1\t1\t1\t38.10\t-78.90',
+          'VA\t7\t7\tBoxton City city\t25\tA\t1\t1\t1\t1\t37.20\t-80.40',
+          'VA\t8\t8\tSpellingham city\t25\tA\t1\t1\t1\t1\t38.70\t-77.10',
+          'VA\t9\t9\tKelmarsh CDP\t57\tS\t1\t1\t1\t1\t37.20\t-80.40',
+          'VA\t10\t10\tKelmarch CDP\t57\tS\t1\t1\t1\t1\t38.10\t-78.90',
+          'VA\t11\t11\tBriar town\t43\tA\t1\t1\t1\t1\t38.30\t-77.47',
+          'VA\t12\t12\tWest Hollin CDP\t57\tS\t1\t1\t1\t1\t36.70\t-82.10',
+          'VA\t13\t13\tLower Hollin CDP\t57\tS\t1\t1\t1\t1\t38.30\t-77.47',
+        ],
+        subdivisions: [
+          'USPS\tGEOID\tANSICODE\tNAME\tFUNCSTAT\tALAND\tAWATER\t'
+              'ALAND_SQMI\tAWATER_SQMI\tINTPTLAT\tINTPTLONG',
+          'VA\t1\t1\tQuillborough town\tA\t1\t1\t1\t1\t38.10\t-78.90',
+        ],
+      );
+
+      test('with its short forms written out', () {
+        expect(g.square('GREENWELL SPRGS', 'VA'), 'FM18');
+        expect(g.square('N. Testford', 'VA'), 'FM08');
+        expect(g.square('INT MILLS', 'VA'), 'EM97');
+        expect(comparablePlace('Caballo Mtn'), 'caballo mountain');
+        expect(comparablePlace('Hayden Pk'), 'hayden peak');
+      });
+
+      test('with its words run together or apart', () {
+        expect(g.square('De Moville', 'VA'), 'FM18');
+        expect(g.square('CASTLEROOK', 'VA'), 'EM97');
+      });
+
+      test('as the shorter name the Census writes in full', () {
+        expect(g.square('FAYBURG', 'VA'), 'FM08');
+        expect(g.square('Boxton', 'VA'), 'EM97');
+        expect(g.square('Quillboro', 'VA'), 'FM08');
+      });
+
+      test('with one letter wrong, or two swapped', () {
+        expect(g.square('Spelingham', 'VA'), 'FM18');
+        expect(g.square('SPELLINGHAN', 'VA'), 'FM18');
+        expect(g.square('Sepllingham', 'VA'), 'FM18');
+      });
+
+      test('but not two letters wrong, or a short name one wrong', () {
+        expect(g.square('Spelinghan', 'VA'), isNull);
+        expect(g.square('Briaa', 'VA'), isNull);
+      });
+
+      test('but not one letter from two places, squares apart', () {
+        expect(g.square('Kelmarsh', 'VA'), 'EM97', reason: 'exact first');
+        expect(g.square('Kelmarth', 'VA'), isNull);
+      });
+
+      test('as each part of "A/B", when the parts agree', () {
+        expect(g.square('BOXTON/Castle Rook', 'VA'), 'EM97');
+        expect(g.square('Hilltop Mtn/Boxton', 'VA'), 'EM97');
+        expect(g.square('Boxton/Briar', 'VA'), isNull);
+        expect(g.square('/', 'VA'), isNull);
+      });
+
+      test('but only in its own state', () {
+        expect(g.square('GREENWELL SPRGS', 'MD'), isNull);
+        expect(g.square('Spelingham', 'MD'), isNull);
+      });
+
+      test('with a compass point only as its first word', () {
+        expect(comparablePlace('N Coventry'), 'north coventry');
+        expect(comparablePlace('Route N'), 'route n');
+        expect(comparablePlace('N'), 'n');
+      });
+    });
+
     test('knows a state by its name or its code', () {
       expect(usStateCode('Virginia'), 'VA');
       expect(usStateCode('va'), 'VA');

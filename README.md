@@ -259,8 +259,12 @@ there's something to put in them.
     `callsignFrom` naming whose it was. None or several: filed under its
     square, `_unidentified/fm18/146.940/<source>.yaml`. The square is from
     the fact's coordinates or its city in the Census Gazetteer (global
-    `--gazetteer`, default `../../../tmp/gazetteer`: the national place and
-    county subdivision files, unpacked). The state is the row's, the page
+    `--gazetteer`, default `../../tmp/gazetteer`, the repository's `tmp/`:
+    the national place and county subdivision files, unpacked, from
+    `www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/`,
+    `2025_Gaz_place_national.zip` and `2025_Gaz_cousubs_national.zip`;
+    the 2025 files separate columns with `|`, earlier ones with tabs, and
+    both are read). The state is the row's, the page
     address's (`?state=`), the coordinator's one region, or `ingest-table
     --region TX`. Each scan, `scan-pages` and `ingest-table` matches the
     filed ones again at its end, and `place-unidentified` does it alone.
@@ -278,6 +282,18 @@ there's something to put in them.
     subdivisions read alongside the places, so a Lincoln township made
     Lincoln NE ambiguous; places now come first, and the run before that
     one's 659 unplaced came down to 449.
+  - **Places written differently** (16 Dec 2026; docs/GUIDE.md has why).
+    `Gazetteer.square` finds a city a listing wrote another way: short
+    forms written out by `comparablePlace` (Mtn, Sprgs, Hts, Int, a
+    leading N., -borough as -boro), then without spaces, then a shorter
+    form of the Census name (Lexington for Lexington-Fayette, Boise for
+    Boise City), then one edit away in names of seven letters or more;
+    "A/B" by its parts when they agree. Anything giving two squares gives
+    none. Against invented places (`placement_test.dart`), the failures
+    included (two edits, a short name, a near miss of two places, parts
+    that disagree, another state), and the ledger's 449 unplaced names
+    against the real 2025 Gazetteer in every state: 199 are now found in
+    some state. Not yet run again against artscipub itself.
   - **What bounds the crawl is the seed list, not the block list**: it
     starts from the pages it's given and is kept to a few pages a site.
     Not built yet: PDFs, and the compile step.
@@ -359,9 +375,19 @@ there's something to put in them.
 
 The published data -- JSON, CSV, YAML -- lives in a repository of its own,
 open to everyone, and not here. The crawler and exporters write to `data/`
-(ignored by git) for it to be copied from. It's under **CC BY 4.0**
-(Licences, above); its name isn't settled. It carries the address and date
-of each page a fact was read from, and none of what the page said.
+(ignored by git), which is a clone of that repository,
+[tenuki-technologies/shackrat-guide-data](https://github.com/tenuki-technologies/shackrat-guide-data)
+(private for now). Its own `.gitignore` keeps the crawler's scratch out:
+`guess_tried.txt` and `pasted/`. It's under **CC BY 4.0** (Licences,
+above), credited as "Repeater data from ShackRat Guide, CC BY 4.0". It
+carries the address and date of each page a fact was read from, and none
+of what the page said.
+
+To set up a working folder on another machine:
+
+```sh
+git clone https://github.com/tenuki-technologies/shackrat-guide-data data
+```
 
 ## Running it
 
