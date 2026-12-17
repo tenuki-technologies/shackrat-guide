@@ -142,8 +142,16 @@ const _abbreviations = {
   'ft': 'fort',
   'pt': 'point',
   'mtn': 'mountain',
-  'mtns': 'mountains',
+  'mtns': 'mountain',
   'pk': 'peak',
+  // A landform's name, one or many, is one name: "Mtn" may be Caballo
+  // Mountain or the Caballo Mountains, 200 miles apart (16 Dec 2026), and
+  // one name for both makes them two squares, which says nothing.
+  'mountains': 'mountain',
+  'hills': 'hill',
+  'peaks': 'peak',
+  'knobs': 'knob',
+  'buttes': 'butte',
   'spgs': 'springs',
   'sprgs': 'springs',
   'spg': 'springs',
@@ -175,7 +183,8 @@ const _leadingDirections = {
 /// [name] as places are compared: lower case, without accents, only
 /// letters and digits with a space between words, the short forms
 /// listings use written out ("St.", "Mt.", "Mtn", "Sprgs", a leading
-/// "N."), and "-borough" as "-boro". "St. Louis" and "Saint Louis", "Mt Airy" and "Mount Airy",
+/// "N."), "-borough" as "-boro", and a landform's plural as its singular
+/// ("Mountains", "Hills"). "St. Louis" and "Saint Louis", "Mt Airy" and "Mount Airy",
 /// "Cañon City" and "Canon City" are one place.
 String comparablePlace(String name) {
   var s = name.toLowerCase().replaceAll('&', ' and ');

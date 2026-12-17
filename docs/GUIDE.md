@@ -409,8 +409,14 @@ All in Dart, like the rest of ShackRat.
       streams or valleys, which run for miles. They're tried only when the
       Census knows the name no way at all, so a town stays the Census's;
       and a name two features in a state share, squares apart, gives
-      nothing, as with towns (a state has many a "Buck Mountain"). With
-      them, 376 of the 449 names are found in some state. Left: Canadian
+      nothing, as with towns (a state has many a "Buck Mountain"). A
+      landform's plural is its singular: "CABALLO MTN" was first put at
+      Caballo Mountain, a summit near Los Alamos, while another source
+      puts the same repeater at Caballo, by the Caballo Mountains, 200
+      miles south. As one name they're two squares, and so nowhere: better
+      unplaced than wrong. With them, 372 of the 449 names are found in
+      some state; read again (17 Dec 2026), artscipub's unplaced rows came
+      down from 449 to 152. Left: Canadian
       rows, Saipan and American Samoa, and names too garbled to guess
       ("Mt Rbt Barron", "AMELIA COURTH").
     - Neither a city in the Gazetteer nor coordinates: nowhere to put it,

@@ -301,7 +301,14 @@ there's something to put in them.
     against the real 2025 Gazetteer in every state: 199 are now found in
     some state. Then the USGS's features, after the Census
     (`Gazetteer.load` knows the file by its `feature_name` header; only
-    point-like classes are read): 376 of the 449. Against invented
+    point-like classes are read), with a landform's plural read as its
+    singular ("Caballo Mtn" is a summit and a range, squares apart, so
+    nowhere): 372 of the 449. Run: artscipub read again, 17 Dec 2026 (91
+    pages, 93 requests, none refused): 8,973 repeaters; with no callsign,
+    84 matched, 2,916 filed by square, 145 nowhere to put. Each square
+    then checked against the final gazetteer, offline: the 7 the plural
+    rule unplaces (Caballo Mtn, Black Hill UT, Mule Mountain AZ) were
+    deleted by hand, making 152 unplaced, down from 449. Against invented
     features too, the failures included (a stream, a name in two squares,
     a province, a point at 0,0, and a Census town of the same name, which
     wins).

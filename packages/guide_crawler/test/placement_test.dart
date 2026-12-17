@@ -196,6 +196,9 @@ void main() {
           feature('Exampleburg', 'Summit', 'Virginia', '36.70|-82.10'),
           feature('Long Run', 'Stream', 'Virginia', '38.10|-78.90'),
           feature('Twin Knob', 'Summit', 'Virginia', '38.10|-78.90'),
+          feature('Caballo Mountain', 'Summit', 'Virginia', '38.10|-78.90'),
+          feature('Caballo Mountains', 'Range', 'Virginia', '36.70|-82.10'),
+          feature('Brindle Mountains', 'Range', 'Virginia', '36.70|-82.10'),
           feature('Twin Knob', 'Summit', 'Virginia', '36.70|-82.10'),
           feature('North Rock', 'Summit', 'Ontario', '44.50|-79.10'),
           feature('Nowhere Peak', 'Summit', 'Virginia', '0|0'),
@@ -230,6 +233,14 @@ void main() {
         expect(g.square('Twin Knob', 'VA'), isNull);
         expect(g.square('North Rock', 'VA'), isNull);
         expect(g.square('Nowhere Peak', 'VA'), isNull);
+      });
+
+      test('take a mountain and mountains of one name as one, and so as '
+          'nothing when they are squares apart', () {
+        expect(g.square('CABALLO MTN', 'VA'), isNull);
+        expect(g.square('Caballo Mountain', 'VA'), isNull);
+        expect(g.square('Brindle Mtn', 'VA'), 'EM86');
+        expect(g.square('Brindle Mountain', 'VA'), 'EM86');
       });
 
       test('are known by their header, in a directory', () {
