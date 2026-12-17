@@ -23,7 +23,7 @@ Directory fccDirectory(Command<int> command, String? path) {
 /// name, its name run together, under the common top-level domains), asks
 /// the DNS which exist, reads those, and keeps a guess only if the page shows
 /// it's the club's. Adds to the clubs file (`--clubs`) as it goes, and
-/// remembers which clubs it has tried (`--out/guess_tried.txt`) so a run
+/// remembers which clubs it has tried (`--data/guess_tried.txt`) so a run
 /// stopped halfway goes on from there.
 class GuessClubsCommand extends Command<int> {
   GuessClubsCommand(this.readFile) {
@@ -70,10 +70,10 @@ class GuessClubsCommand extends Command<int> {
       usageException('--limit is a number.');
     }
 
-    final out = Directory(globalResults!['out'] as String)
+    final data = Directory(globalResults!['data'] as String)
       ..createSync(recursive: true);
     final store = ClubTree(Directory(globalResults!['clubs'] as String));
-    final tried = CallsignLog(File('${out.path}/guess_tried.txt'));
+    final tried = CallsignLog(File('${data.path}/guess_tried.txt'));
     final fccClubs = readFccClubs(directory);
     stdout.writeln(
       '${fccClubs.length} active organisations in the FCC file, '

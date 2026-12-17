@@ -27,10 +27,10 @@ Future<void> main(List<String> arguments) async {
           defaultsTo: '../../sources/clubs',
         )
         ..argParser.addOption(
-          'out',
+          'data',
           help:
               'Where a scan writes: facts/, coordinators.yaml, uncaptured.yaml.',
-          defaultsTo: '../../out',
+          defaultsTo: '../../data',
         )
         ..argParser.addOption(
           'gazetteer',
@@ -177,7 +177,7 @@ class _ScanCommand extends Command<int> {
       ..addOption(
         'skip-fresh',
         help:
-            'Hours: skip a site whose facts in --out were read within this '
+            'Hours: skip a site whose facts in --data were read within this '
             'long. To resume an interrupted scan, run it again with this.',
       );
   }
@@ -225,13 +225,13 @@ class _ScanCommand extends Command<int> {
       }
       renderer = Renderer(fetcher: fetcher, executablePath: path);
     }
-    final out = Directory(globalResults!['out'] as String);
-    stdout.writeln('Scanning from $seed, writing to ${out.path}');
-    final tree = FactsTree(Directory('${out.path}/facts'));
-    final placer = placerFor(this, out, tree);
+    final data = Directory(globalResults!['data'] as String);
+    stdout.writeln('Scanning from $seed, writing to ${data.path}');
+    final tree = FactsTree(Directory('${data.path}/facts'));
+    final placer = placerFor(this, data, tree);
     try {
       final report = await scanTo(
-        out,
+        data,
         fetcher: fetcher,
         renderer: renderer,
         placer: placer,
@@ -299,7 +299,7 @@ class _ScanCommand extends Command<int> {
 /// `find-clubs --fcc DIR`: joins the websites that coordinators' pages link
 /// beside repeaters (`owner_links.yaml`, from `scan`) to the FCC's club
 /// licences by callsign, reads each website, and writes the clubs it found
-/// to `--out/clubs.yaml`. Runs again from where it left off.
+/// to `--data/clubs.yaml`. Runs again from where it left off.
 class _FindClubsCommand extends Command<int> {
   _FindClubsCommand() {
     argParser
@@ -335,8 +335,8 @@ class _FindClubsCommand extends Command<int> {
         usageException('No $file in $fcc.');
       }
     }
-    final out = Directory(globalResults!['out'] as String);
-    final linksFile = File('${out.path}/owner_links.yaml');
+    final data = Directory(globalResults!['data'] as String);
+    final linksFile = File('${data.path}/owner_links.yaml');
     if (!linksFile.existsSync()) {
       usageException('No ${linksFile.path}: run a scan first.');
     }

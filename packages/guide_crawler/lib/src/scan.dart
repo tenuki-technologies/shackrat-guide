@@ -466,7 +466,7 @@ class Scanner {
   }
 }
 
-/// The coordinators as a file (`out/coordinators.yaml`): who they are,
+/// The coordinators as a file (`data/coordinators.yaml`): who they are,
 /// where they were linked and under what sections, and how they were
 /// found. Values are JSON, which is also YAML.
 String coordinatorsYaml(

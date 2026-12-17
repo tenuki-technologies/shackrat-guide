@@ -5,14 +5,14 @@ import 'package:guide_crawler/guide_crawler.dart';
 import 'package:guide_data/facts_tree.dart';
 import 'package:yaml/yaml.dart';
 
-/// The placer for a run that writes to [tree] under [out]: with the
+/// The placer for a run that writes to [tree] under [data]: with the
 /// gazetteer the global `--gazetteer` names (if it's there), the state of
-/// each coordinator that serves only one (from `out/coordinators.yaml`,
+/// each coordinator that serves only one (from `data/coordinators.yaml`,
 /// and [regions] besides), and every repeater in [tree] that has a
 /// callsign known to it.
 Placer placerFor(
   Command<int> command,
-  Directory out,
+  Directory data,
   FactsTree tree, {
   Map<String, String> regions = const {},
 }) {
@@ -31,17 +31,17 @@ Placer placerFor(
   }
   final placer = Placer(
     gazetteer: gazetteer,
-    sourceRegions: {...coordinatorRegions(out), ...regions},
+    sourceRegions: {...coordinatorRegions(data), ...regions},
   );
   tree.readAll().forEach(placer.know);
   return placer;
 }
 
-/// From `out/coordinators.yaml`, the state each coordinator serves, where
+/// From `data/coordinators.yaml`, the state each coordinator serves, where
 /// it serves one: a council linked under "Virginia" is a council for
 /// Virginia.
-Map<String, String> coordinatorRegions(Directory out) {
-  final file = File('${out.path}/coordinators.yaml');
+Map<String, String> coordinatorRegions(Directory data) {
+  final file = File('${data.path}/coordinators.yaml');
   if (!file.existsSync()) return const {};
   final Object? document = loadYaml(file.readAsStringSync());
   if (document is! YamlMap || document['coordinators'] is! YamlList) {
@@ -76,9 +76,9 @@ class PlaceUnidentifiedCommand extends Command<int> {
 
   @override
   int run() {
-    final out = Directory(globalResults!['out'] as String);
-    final tree = FactsTree(Directory('${out.path}/facts'));
-    revisitAndSay(placerFor(this, out, tree), tree);
+    final data = Directory(globalResults!['data'] as String);
+    final tree = FactsTree(Directory('${data.path}/facts'));
+    revisitAndSay(placerFor(this, data, tree), tree);
     return 0;
   }
 }

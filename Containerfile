@@ -34,4 +34,4 @@ WORKDIR /guide
 ENTRYPOINT ["/guide/guide_crawler", \
   "--blocked", "/guide/sources/blocked.yaml", \
   "--clubs", "/guide/sources/clubs", \
-  "--out", "/guide/out"]
+  "--data", "/guide/data"]

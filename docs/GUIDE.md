@@ -150,7 +150,7 @@ All in Dart, like the rest of ShackRat.
     outright.
   - **How we become aware**: the scan notes any page that carries a
     copying notice, or links to terms, so that they can be read; they're
-    in its record of what it couldn't capture (`out/uncaptured.yaml`),
+    in its record of what it couldn't capture (`data/uncaptured.yaml`),
     for the owner to look through.
   - **No code specific to any one site** (the owner, 11 Oct 2026): how
     pages are read -- tables, lists, the free-form ones through a local

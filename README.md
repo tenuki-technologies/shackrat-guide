@@ -116,7 +116,7 @@ there's something to put in them.
     under), visits some of them -- `--max-coordinators`, `--max-pages`, at
     `--delay` seconds between requests, or a site's own `Crawl-delay` if
     longer -- and reads the home page and the few same-site pages that look
-    like repeater listings. It writes, under `--out` (`out/`, ignored
+    like repeater listings. It writes, under `--data` (`data/`, ignored
     by git): `facts/` (each site's repeaters, in the facts tree),
     `coordinators.yaml`, and **`uncaptured.yaml`, the ledger**: everything
     structured it met and couldn't capture -- a column no field fits, a PDF
@@ -153,10 +153,10 @@ there's something to put in them.
     (open) alone says nothing of one.
   - **Finding clubs' websites** (12 Oct 2026): `scan` now keeps the website
     a coordinator's page links in a repeater's owner (or "coordinated to", or
-    website) column, by callsign, in `out/owner_links.yaml`; and `find-clubs
+    website) column, by callsign, in `data/owner_links.yaml`; and `find-clubs
     --fcc DIR` joins those to the FCC's active organisations (from the
     unpacked `l_amat.zip`: name, callsign, city and state only) by callsign,
-    reads each site through the fetcher, and writes `out/clubs.yaml` (to be
+    reads each site through the fetcher, and writes `data/clubs.yaml` (to be
     copied to `sources/` when it's liked), each with how it was found
     (`coordinator-link`) and whether the site names the callsign. Social
     and hosting services aren't a club's own site and are skipped. First
@@ -183,7 +183,7 @@ there's something to put in them.
     the FCC lists, by callsign or whole name, and whose own page shows it's
     the club's. Both write to `sources/clubs/` as they find (a site
     already there is left as it is) and `guess-clubs` keeps
-    `out/guess_tried.txt` so a stopped run goes on from there. First trials
+    `data/guess_tried.txt` so a stopped run goes on from there. First trials
     (Windows, x64): guessing, 300 clubs, 34 found (11%; .org 19, .net 6, .com 5,
     .radio 2, .club 1), 12,901 lookups in 11 minutes at 8 workers; links,
     three pages (a club's resources page and two ARRL sections' club lists):
@@ -209,7 +209,7 @@ there's something to put in them.
     `--delimiter comma`) as repeaters, and writes their facts credited to
     the page, as a scan does, **and says so in each fact's evidence**:
     `"how":"copied"` (no `how` is a page our crawler fetched) and the SHA-256
-    of the text we were given, which is kept as it came in `out/pasted/`, not
+    of the text we were given, which is kept as it came in `data/pasted/`, not
     published, so a fact ties to the copy and to nothing else. That a person
     copied it, and our program didn't ask the site, can matter, legally and
     otherwise. **Only for a page the crawler could have fetched itself**
@@ -312,7 +312,7 @@ there's something to put in them.
     that site is done, and the coordinators and the ledger are saved at the
     same point, so an interrupted scan has lost at most the site it was on.
     To pick it up, run it again with `--skip-fresh HOURS`: a site whose
-    facts in `--out` were read within that long is skipped (the date is the
+    facts in `--data` were read within that long is skipped (the date is the
     one on the pages each fact came from). `--only SITE,SITE` visits just
     those sites, to read again the ones a fix to the reader helps. The ledger
     is for the run, not the tree, so a resumed run's ledger covers only what
@@ -345,7 +345,7 @@ there's something to put in them.
 ## The data is somewhere else
 
 The published data -- JSON, CSV, YAML -- lives in a repository of its own,
-open to everyone, and not here. The crawler and exporters write to `out/`
+open to everyone, and not here. The crawler and exporters write to `data/`
 (ignored by git) for it to be copied from. It's under **CC BY**
 (docs/GUIDE.md); its name isn't settled. It carries the address and date
 of each page a fact was read from, and none of what the page said.
@@ -363,7 +363,7 @@ container. From the repository root, in PowerShell:
 podman build -t shackrat-guide-crawler -f Containerfile .
 podman run --rm --cgroups=disabled `
   -v "${PWD}\sources:/guide/sources:ro" `
-  -v "${PWD}\out:/guide/out" `
+  -v "${PWD}\data:/guide/data" `
   shackrat-guide-crawler check https://example.org/
 ```
 

@@ -12,7 +12,7 @@ import 'placing.dart';
 /// source that lists its repeaters a state or a country to a page. Reads
 /// INDEX, takes the links on it whose
 /// address matches REGEX (and INDEX itself, if it does too), and reads each
-/// as a listing of repeaters, writing their facts to `--out/facts`, the
+/// as a listing of repeaters, writing their facts to `--data/facts`, the
 /// source being the site's host. At the fetcher's pace, with robots.txt and
 /// the block list as for any page.
 class ScanPagesCommand extends Command<int> {
@@ -113,12 +113,12 @@ class ScanPagesCommand extends Command<int> {
         '${unique.length} listing pages from ${urlsFile ?? index}',
       );
 
-      final out = Directory(globalResults!['out'] as String)
+      final data = Directory(globalResults!['data'] as String)
         ..createSync(recursive: true);
       final ledger = Ledger();
       final report = ScanReport();
-      final tree = FactsTree(Directory('${out.path}/facts'));
-      final placer = placerFor(this, out, tree);
+      final tree = FactsTree(Directory('${data.path}/facts'));
+      final placer = placerFor(this, data, tree);
       final scanner = Scanner(
         fetcher: fetcher,
         tree: tree,
@@ -126,7 +126,7 @@ class ScanPagesCommand extends Command<int> {
         placer: placer,
         log: stdout.writeln,
         onCheckpoint: () => File(
-          '${out.path}/uncaptured.yaml',
+          '${data.path}/uncaptured.yaml',
         ).writeAsStringSync(ledger.toYaml()),
       );
       await scanner.readPages(unique, into: report);
@@ -150,7 +150,7 @@ class ScanPagesCommand extends Command<int> {
 
 /// `ingest-table FILE`: reads a table somebody gave us -- copied from a
 /// web page and pasted into a file, or a CSV -- as repeaters, and writes
-/// their facts to `--out/facts`, credited to a page. Only for a page the
+/// their facts to `--data/facts`, credited to a page. Only for a page the
 /// crawler may fetch but can't read (a table a script builds from the site's
 /// own data): the page is fetched first, as a scan would, and refused if the
 /// crawler couldn't have had it ([ingestRefusal], #715). Never a way round
@@ -222,7 +222,7 @@ class IngestTableCommand extends Command<int> {
     final text = rest.single == '-'
         ? await stdin.transform(const SystemEncoding().decoder).join()
         : File(rest.single).readAsStringSync();
-    // What was given to us, kept as it came (in `--out/pasted/`, not
+    // What was given to us, kept as it came (in `--data/pasted/`, not
     // published) and hashed, so the facts made from it can be tied to it.
     final digest = sha256.convert(utf8.encode(text)).toString();
     var lines = parseDelimited(text, delimiter: delimiter);
@@ -258,21 +258,21 @@ class IngestTableCommand extends Command<int> {
       return 1;
     }
 
-    final out = Directory(globalResults!['out'] as String)
+    final data = Directory(globalResults!['data'] as String)
       ..createSync(recursive: true);
     final on = DateTime.now().toUtc();
     final keep = File(
-      '${out.path}/pasted/${normalizeSourceName(source)}/'
+      '${data.path}/pasted/${normalizeSourceName(source)}/'
       '${on.toIso8601String().replaceAll(':', '')}-${digest.substring(0, 12)}.txt',
     )..parent.createSync(recursive: true);
     keep.writeAsStringSync(text);
     final ledger = Ledger();
-    final tree = FactsTree(Directory('${out.path}/facts'));
+    final tree = FactsTree(Directory('${data.path}/facts'));
     final region = argResults!['region'] as String?;
     if (region != null && usStateCode(region) == null) {
       usageException('--region: "$region" is not a US state.');
     }
-    final placer = placerFor(this, out, tree, regions: {source: ?region});
+    final placer = placerFor(this, data, tree, regions: {source: ?region});
     final report = ingestTable(
       lines,
       headers: headers,
@@ -284,7 +284,7 @@ class IngestTableCommand extends Command<int> {
       sha256: digest,
       placer: placer,
     );
-    File('${out.path}/uncaptured.yaml').writeAsStringSync(ledger.toYaml());
+    File('${data.path}/uncaptured.yaml').writeAsStringSync(ledger.toYaml());
     stdout.writeln(
       '${report.rowLines} rows (${report.otherLines} other lines left out); '
       '${report.rowsSkipped} not repeaters; ${report.repeaters} repeaters '

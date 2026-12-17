@@ -4,7 +4,7 @@ build/
 
 # What the crawler and exporters write while working. The published data
 # lives in its own repository, not here (see README.md).
-out/
+data/
 
 # Downloads kept out of the repository: the Census Gazetteer, the FCC file,
 # and what tool/check_terms.sh saves.
