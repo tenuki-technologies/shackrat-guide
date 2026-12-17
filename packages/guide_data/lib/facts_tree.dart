@@ -21,11 +21,22 @@ class FactsTree {
   final Directory root;
 
   /// Writes [facts] to its place, replacing what that source said before
-  /// about that repeater: a source's file is its latest view.
+  /// about that repeater: a source's file is its latest view. Except when
+  /// it was first seen: the file it replaces may say earlier, and that's
+  /// kept. A file there that can't be read is replaced, keeping nothing.
   void write(SourceFacts facts) {
     final file = File('${_rootPath()}/${facts.relativePath}');
+    var written = facts;
+    if (file.existsSync()) {
+      try {
+        final before = SourceFacts.fromYaml(file.readAsStringSync());
+        written = facts.seenSince(before.firstSeen!);
+      } on FormatException {
+        // Nothing to keep.
+      }
+    }
     file.parent.createSync(recursive: true);
-    file.writeAsStringSync(facts.toYaml());
+    file.writeAsStringSync(written.toYaml());
   }
 
   /// Every file in the tree. [FormatException], naming the file, if one
@@ -89,6 +100,19 @@ class FactsTree {
     file.deleteSync();
     _pruneEmpty(file.parent);
     return true;
+  }
+
+  /// When the file at [relativePath] says its repeater was first seen, or
+  /// null if there's none or it can't be read: for a repeater filed again
+  /// under another name, which keeps it.
+  DateTime? firstSeen(String relativePath) {
+    final file = File('${_rootPath()}/$relativePath');
+    if (!file.existsSync()) return null;
+    try {
+      return SourceFacts.fromYaml(file.readAsStringSync()).firstSeen;
+    } on FormatException {
+      return null;
+    }
   }
 
   /// Whether there's a file at [relativePath].

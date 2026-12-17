@@ -59,9 +59,11 @@ const _usStates = {
   'puerto rico': 'PR',
   'guam': 'GU',
   'us virgin islands': 'VI',
+  'united states virgin islands': 'VI',
   'virgin islands': 'VI',
   'american samoa': 'AS',
   'northern mariana islands': 'MP',
+  'commonwealth of the northern mariana islands': 'MP',
 };
 
 final _codes = _usStates.values.toSet();
@@ -240,19 +242,37 @@ int _distance(String a, String b, int max) {
 /// City", "Chruchill"), in a name of seven letters or more. A listing's "Mule Mtn/Bisbee" is each of
 /// its parts, and found if they agree. Whichever finds it, a name that
 /// leads to two squares leads nowhere.
+///
+/// **Then the USGS's names of features** (16 Dec 2026), for what isn't a
+/// town: the national file of the Geographic Names Information System,
+/// `DomesticNames_National.txt` (public domain), known by its header
+/// (`feature_name`, `feature_class`, `state_name`, `prim_lat_dec`,
+/// `prim_long_dec`). A repeater's listed site is often a peak ("Caballo
+/// Mtn", "Mt. Greylock"), an island or a village too small to be a Census
+/// place. Of its features, only those a point stands for ([_featureClasses]):
+/// not a stream or a valley. They're tried, every way above, only when the
+/// Census files know the name no way at all, so a town is the Census's.
 class Gazetteer {
-  Gazetteer._(this._places, this._subdivisions);
+  Gazetteer._(this._places, this._subdivisions, [_Names? features])
+    : _features = features ?? _Names();
 
   final _Names _places;
   final _Names _subdivisions;
+  final _Names _features;
 
-  int get length => {..._places.exact.keys, ..._subdivisions.exact.keys}.length;
+  int get length => {
+    ..._places.exact.keys,
+    ..._subdivisions.exact.keys,
+    ..._features.exact.keys,
+  }.length;
 
-  /// Every `.txt` Gazetteer file in [directory]: a county subdivisions file
-  /// by `cousub` in its name, and any other as places.
+  /// Every `.txt` file in [directory]: the USGS's features by their header,
+  /// a county subdivisions file by `cousub` in its name, and any other as
+  /// places.
   factory Gazetteer.load(Directory directory) {
     final places = _Names();
     final subdivisions = _Names();
+    final features = _Names();
     final files =
         directory
             .listSync()
@@ -262,19 +282,28 @@ class Gazetteer {
           ..sort((a, b) => a.path.compareTo(b.path));
     for (final file in files) {
       final name = file.uri.pathSegments.last.toLowerCase();
-      (name.contains('cousub') ? subdivisions : places).read(
-        file.readAsLinesSync(),
-      );
+      final lines = file.readAsLinesSync();
+      if (lines.isNotEmpty && lines.first.contains('feature_name')) {
+        features.readFeatures(lines);
+      } else {
+        (name.contains('cousub') ? subdivisions : places).read(lines);
+      }
     }
-    return Gazetteer._(places, subdivisions);
+    return Gazetteer._(places, subdivisions, features);
   }
 
   /// From lines as Gazetteer files have them, header first: [places], and
-  /// [subdivisions] for the county subdivisions.
+  /// [subdivisions] for the county subdivisions; [features] as the USGS's
+  /// file has them.
   factory Gazetteer.fromLines(
     Iterable<String> places, {
     Iterable<String> subdivisions = const [],
-  }) => Gazetteer._(_Names()..read(places), _Names()..read(subdivisions));
+    Iterable<String> features = const [],
+  }) => Gazetteer._(
+    _Names()..read(places),
+    _Names()..read(subdivisions),
+    _Names()..readFeatures(features),
+  );
 
   /// The square [city] in [state] (a postal code) is in, if the Gazetteer
   /// knows it and it's one square: a name two places in a state share,
@@ -301,20 +330,50 @@ class Gazetteer {
       squares != null && squares.length == 1 ? squares.single : null;
 
   /// The squares of the first way of finding [name] in [state] that knows
-  /// it, places before subdivisions at each.
+  /// it, places before subdivisions at each; the USGS's features only if
+  /// neither knows it any way.
   Set<String>? _find(String name, String state) {
-    for (final way in [
+    final ways = [
       (_Names n) => n.exact['$state|$name'],
       (_Names n) => n.squashed['$state|${_squashed(name)}'],
       (_Names n) => n.shorter['$state|$name'],
       (_Names n) => n.near(name, state),
-    ]) {
+    ];
+    for (final way in ways) {
       final found = way(_places) ?? way(_subdivisions);
       if (found != null) return found;
+    }
+    for (final way in ways) {
+      if (way(_features) case final found?) return found;
     }
     return null;
   }
 }
+
+/// The USGS's classes of feature a point stands for: where a repeater may
+/// be, or the town or landmark a listing may name it by. Not a stream, a
+/// valley, a canal or a bay, which run for miles.
+const _featureClasses = {
+  'Populated Place',
+  'Civil',
+  'Summit',
+  'Ridge',
+  'Range',
+  'Pillar',
+  'Cliff',
+  'Crater',
+  'Gap',
+  'Bench',
+  'Island',
+  'Cape',
+  'Beach',
+  'Lake',
+  'Reservoir',
+  'Spring',
+  'Flat',
+  'Area',
+  'Military',
+};
 
 /// One Gazetteer file's names, each by `ST|name`, to the squares places of
 /// that name are in.
@@ -357,9 +416,7 @@ class _Names {
       final name = comparablePlace(raw);
       if (name.isEmpty) continue;
       final square = maidenhead(lat, lon);
-      (exact['$state|$name'] ??= {}).add(square);
-      (squashed['$state|${_squashed(name)}'] ??= {}).add(square);
-      ((byState[state] ??= {})[_squashed(name)] ??= {}).add(square);
+      _add(state, name, square);
       for (final short in {
         if (raw.contains('-')) comparablePlace(raw.split('-').first),
         name.replaceFirst(RegExp(r' (city|town)$'), ''),
@@ -369,6 +426,52 @@ class _Names {
         }
       }
     }
+  }
+
+  /// From the USGS's file of features, header first: those of
+  /// [_featureClasses], in a state or territory, with a place to stand.
+  void readFeatures(Iterable<String> lines) {
+    List<int>? at;
+    for (final line in lines) {
+      final f = [
+        for (final cell in line.replaceAll('\uFEFF', '').split('|'))
+          cell.trim(),
+      ];
+      if (at == null) {
+        at = [
+          for (final name in const [
+            'state_name',
+            'feature_name',
+            'prim_lat_dec',
+            'prim_long_dec',
+            'feature_class',
+          ])
+            f.indexOf(name),
+        ];
+        if (at.contains(-1)) return;
+        continue;
+      }
+      if (f.length <= at.reduce((a, b) => a > b ? a : b)) continue;
+      if (!_featureClasses.contains(f[at[4]])) continue;
+      final state = usStateCode(f[at[0]]);
+      final lat = double.tryParse(f[at[2]]);
+      final lon = double.tryParse(f[at[3]]);
+      if (state == null || lat == null || lon == null) continue;
+      if (lat == 0 && lon == 0) continue;
+      final name = comparablePlace(f[at[1]]);
+      if (name.isEmpty) continue;
+      try {
+        _add(state, name, maidenhead(lat, lon));
+      } on ArgumentError {
+        continue;
+      }
+    }
+  }
+
+  void _add(String state, String name, String square) {
+    (exact['$state|$name'] ??= {}).add(square);
+    (squashed['$state|${_squashed(name)}'] ??= {}).add(square);
+    ((byState[state] ??= {})[_squashed(name)] ??= {}).add(square);
   }
 
   /// The squares of the names in [state] one edit from [name], if it's

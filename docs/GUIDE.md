@@ -391,10 +391,20 @@ All in Dart, like the rest of ShackRat.
       Tried against the real Gazetteer, 199 of the 449 rows' names are
       now found in some state (the ledger doesn't keep each row's state,
       so that's the most it can be).
-    - What's left is mostly not a town: peaks, buttes and islands (the
-      Gazetteer has only places and county subdivisions; the USGS's
-      names of features would have them), Canadian rows, and Guam, Saipan
-      and American Samoa, which the national files leave out.
+    - **Then the USGS's names of features** (the owner, 16 Dec 2026):
+      what was left was mostly not a town but a repeater's site, a peak, a
+      butte, an island ("CABALLO MTN", "SANDIA CREST", "Mt. Greylock"), or
+      a village too small to be a Census place ("BELDENVILLE"). The
+      Geographic Names Information System's national file (public domain)
+      has them. Only features a point can stand for are read (summits,
+      ridges, islands, capes, populated places, lakes and the like), not
+      streams or valleys, which run for miles. They're tried only when the
+      Census knows the name no way at all, so a town stays the Census's;
+      and a name two features in a state share, squares apart, gives
+      nothing, as with towns (a state has many a "Buck Mountain"). With
+      them, 376 of the 449 names are found in some state. Left: Canadian
+      rows, Saipan and American Samoa, and names too garbled to guess
+      ("Mt Rbt Barron", "AMELIA COURTH").
     - Neither a city in the Gazetteer nor coordinates: nowhere to put it,
       and it's noted (`unidentified-unplaced`) and not written.
 - **Facts aren't copyrighted, compilations can be.** A repeater's
@@ -427,6 +437,14 @@ All in Dart, like the rest of ShackRat.
   plays the part of a tone. Not modelled; `Tone` has none, CTCSS and DCS.
   Adding a `ColorCode` (and the others) is a small change to the model and the
   published file; the ledger holds the examples until it's decided.
+- **When a source first listed a repeater** (the owner, 16 Dec 2026):
+  each source's file says `firstSeen`, kept when the file is written again,
+  beside each page's `retrievedAt`, which says when it was last read. A
+  file from before it was kept takes the earliest of its pages, so for
+  those it's "no later than". A repeater filed by square and later matched
+  to a callsign keeps its date. One date a file, not a list of every
+  reading, which would grow every file on every scan. Per fact, below, is
+  still open.
 - **Last confirmed, per fact** (the owner asked for this to be looked at).
   What there is: a source's file holds its latest view, and the address and
   date of each page it was read from, rewritten on every scan, so the date on

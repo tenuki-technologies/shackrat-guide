@@ -264,7 +264,10 @@ there's something to put in them.
     `www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/`,
     `2025_Gaz_place_national.zip` and `2025_Gaz_cousubs_national.zip`;
     the 2025 files separate columns with `|`, earlier ones with tabs, and
-    both are read). The state is the row's, the page
+    both are read; and, in the same folder, the USGS's names of features,
+    `DomesticNames_National.txt`, unpacked from
+    `prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_National_Text.zip`,
+    known by its header). The state is the row's, the page
     address's (`?state=`), the coordinator's one region, or `ingest-table
     --region TX`. Each scan, `scan-pages` and `ingest-table` matches the
     filed ones again at its end, and `place-unidentified` does it alone.
@@ -293,7 +296,18 @@ there's something to put in them.
     included (two edits, a short name, a near miss of two places, parts
     that disagree, another state), and the ledger's 449 unplaced names
     against the real 2025 Gazetteer in every state: 199 are now found in
-    some state. Not yet run again against artscipub itself.
+    some state. Then the USGS's features, after the Census
+    (`Gazetteer.load` knows the file by its `feature_name` header; only
+    point-like classes are read): 376 of the 449. Against invented
+    features too, the failures included (a stream, a name in two squares,
+    a province, a point at 0,0, and a Census town of the same name, which
+    wins).
+  - **`firstSeen`** (16 Dec 2026) on each source's file: when that source
+    first listed the repeater. `FactsTree.write` keeps the earlier date of
+    the file it replaces; `writeRows` carries it from a repeater's square
+    file when it's matched to a callsign, and `SourceFacts.filed` when
+    `place-unidentified` moves one. A file without one takes its earliest
+    page. Tested in `facts_tree_test.dart` and `placement_test.dart`.
   - **What bounds the crawl is the seed list, not the block list**: it
     starts from the pages it's given and is kept to a few pages a site.
     Not built yet: PDFs, and the compile step.

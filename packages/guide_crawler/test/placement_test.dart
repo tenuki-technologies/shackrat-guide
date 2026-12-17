@@ -178,6 +178,73 @@ void main() {
       });
     });
 
+    group('the USGS\'s features', () {
+      const header =
+          '﻿feature_id|feature_name|feature_class|state_name|'
+          'state_numeric|county_name|county_numeric|map_name|date_created|'
+          'date_edited|bgn_type|bgn_authority|bgn_date|prim_lat_dms|'
+          'prim_long_dms|prim_lat_dec|prim_long_dec|source_lat_dms|'
+          'source_long_dms|source_lat_dec|source_long_dec|feature_code';
+      String feature(String name, String kind, String state, String at) =>
+          '1|$name|$kind|$state|51|C|1|M||||||||$at||||||1';
+      final g = Gazetteer.fromLines(
+        _gazetteer,
+        features: [
+          header,
+          feature('Hilltop Mountain', 'Summit', 'Virginia', '37.20|-80.40'),
+          feature('Bramble', 'Populated Place', 'Virginia', '38.10|-78.90'),
+          feature('Exampleburg', 'Summit', 'Virginia', '36.70|-82.10'),
+          feature('Long Run', 'Stream', 'Virginia', '38.10|-78.90'),
+          feature('Twin Knob', 'Summit', 'Virginia', '38.10|-78.90'),
+          feature('Twin Knob', 'Summit', 'Virginia', '36.70|-82.10'),
+          feature('North Rock', 'Summit', 'Ontario', '44.50|-79.10'),
+          feature('Nowhere Peak', 'Summit', 'Virginia', '0|0'),
+          feature(
+            'Saipan Peak',
+            'Summit',
+            'Commonwealth of the Northern Mariana Islands',
+            '15.18|145.75',
+          ),
+        ],
+      );
+
+      test('place a peak, or a village the Census has no place for', () {
+        expect(g.square('HILLTOP MTN', 'VA'), 'EM97');
+        expect(g.square('Bramble', 'VA'), 'FM08');
+        expect(g.square('Saipan Pk', 'MP'), 'QK25');
+        expect(g.length, greaterThan(_gazetteer.length));
+      });
+
+      test('come after the Census, which names the town', () {
+        expect(g.square('Exampleburg', 'VA'), 'FM18');
+        expect(
+          g.square('Exampleburgh', 'VA'),
+          'FM18',
+          reason: 'one letter from the Census\'s, before USGS exactly',
+        );
+      });
+
+      test('but not a stream, a name in two squares, a province, or no '
+          'place at all', () {
+        expect(g.square('Long Run', 'VA'), isNull);
+        expect(g.square('Twin Knob', 'VA'), isNull);
+        expect(g.square('North Rock', 'VA'), isNull);
+        expect(g.square('Nowhere Peak', 'VA'), isNull);
+      });
+
+      test('are known by their header, in a directory', () {
+        final dir = Directory.systemTemp.createTempSync('gazetteer');
+        addTearDown(() => dir.deleteSync(recursive: true));
+        File('${dir.path}/DomesticNames_National.txt').writeAsStringSync(
+          [
+            header,
+            feature('Bramble', 'Populated Place', 'Virginia', '38.10|-78.90'),
+          ].join('\n'),
+        );
+        expect(Gazetteer.load(dir).square('Bramble', 'VA'), 'FM08');
+      });
+    });
+
     test('knows a state by its name or its code', () {
       expect(usStateCode('Virginia'), 'VA');
       expect(usStateCode('va'), 'VA');
@@ -383,6 +450,44 @@ void main() {
       expect(mine.callsignFrom, ['council.example']);
     });
 
+    test('keeps when it was first seen under its square, read again under '
+        'a callsign', () {
+      writeRows(
+        tree,
+        'list.example',
+        [
+          (unnamed(), [page]),
+        ],
+        placer: Placer(gazetteer: gazetteer),
+        ledger: Ledger(),
+      );
+      tree.write(_known('W4TST'));
+      final placer = Placer(gazetteer: gazetteer);
+      tree.readAll().where((f) => f.callsign != null).forEach(placer.know);
+
+      final later = Evidence(
+        url: page.url,
+        retrievedAt: DateTime.utc(2026, 12, 16),
+      );
+      writeRows(
+        tree,
+        'list.example',
+        [
+          (unnamed(), [later]),
+        ],
+        placer: placer,
+        ledger: Ledger(),
+      );
+
+      final mine = tree.readAll().singleWhere(
+        (f) => f.source == 'list.example',
+      );
+      expect(mine.relativePath, 'w4tst/146.940/list.example.yaml');
+      expect(mine.firstSeen, DateTime.utc(2026, 10, 16));
+      expect(mine.lastRead, DateTime.utc(2026, 12, 16));
+      expect(Directory('${dir.path}/_unidentified').existsSync(), isFalse);
+    });
+
     test('leaves out a row that is its own source\'s named one', () {
       final ledger = Ledger();
       final placer = Placer(gazetteer: gazetteer)..know(_known('W4TST'));
@@ -450,6 +555,7 @@ void main() {
       final moved = all.singleWhere((f) => f.source == 'list.example');
       expect(moved.callsign, 'W4TST');
       expect(moved.callsignFrom, ['council.example']);
+      expect(moved.firstSeen, DateTime.utc(2026, 10, 16));
       expect(Directory('${dir.path}/_unidentified').existsSync(), isFalse);
 
       // And again changes nothing.

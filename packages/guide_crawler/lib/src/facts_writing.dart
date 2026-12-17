@@ -125,13 +125,16 @@ WriteTally writeRows(
         ledger.note('unidentified-collision', city, page: page);
         continue;
       }
-      tree.write(facts);
+      // Filed under its square before, it isn't any more, and it keeps
+      // when it was first seen there.
+      final before = placement.matched && placement.square != null
+          ? row.toFactsFrom(name, pages, grid: placement.square).relativePath
+          : null;
+      final since = before == null ? null : tree.firstSeen(before);
+      tree.write(since == null ? facts : facts.seenSince(since));
       if (placement.matched) {
         tally.inferred++;
-        // Filed under its square before, it isn't any more.
-        if (placement.square case final square?) {
-          tree.delete(row.toFactsFrom(name, pages, grid: square).relativePath);
-        }
+        if (before != null) tree.delete(before);
       } else {
         tally.unidentified++;
       }

@@ -10,9 +10,12 @@ SourceFacts _facts({
   String callsign = 'W0TEST',
   int outputHz = 146940000,
   int? inputHz = 146340000,
+  DateTime? read,
+  DateTime? firstSeen,
 }) => SourceFacts(
   source: source,
   callsign: callsign,
+  firstSeen: firstSeen,
   outputHz: outputHz,
   inputHz: inputHz,
   modes: {RepeaterMode.fm},
@@ -22,7 +25,7 @@ SourceFacts _facts({
   pages: [
     Evidence(
       url: Uri.parse('https://$source/repeaters'),
-      retrievedAt: DateTime.utc(2026, 10, 11, 12),
+      retrievedAt: read ?? DateTime.utc(2026, 10, 11, 12),
     ),
   ],
 );
@@ -158,6 +161,68 @@ void main() {
     });
   });
 
+  group('when a repeater was first seen', () {
+    test('is its earliest page when nothing says otherwise', () {
+      final facts = SourceFacts(
+        source: 'club.example.org',
+        callsign: 'W0TEST',
+        outputHz: 146940000,
+        pages: [
+          Evidence(
+            url: Uri.parse('https://club.example.org/b'),
+            retrievedAt: DateTime.utc(2026, 10, 12),
+          ),
+          Evidence(
+            url: Uri.parse('https://club.example.org/a'),
+            retrievedAt: DateTime.utc(2026, 10, 11),
+          ),
+        ],
+      );
+      expect(facts.firstSeen, DateTime.utc(2026, 10, 11));
+      expect(facts.lastRead, DateTime.utc(2026, 10, 12));
+    });
+
+    test('is written, and read back', () {
+      final facts = _facts(firstSeen: DateTime.utc(2026, 9, 1));
+      expect(facts.toYaml(), contains('firstSeen: "2026-09-01T00:00:00.000Z"'));
+      expect(
+        SourceFacts.fromYaml(facts.toYaml()).firstSeen,
+        DateTime.utc(2026, 9, 1),
+      );
+    });
+
+    test('is the earliest page in a file written before it was kept', () {
+      final old = _facts().toYaml().split('\n')
+        ..removeWhere((l) => l.startsWith('firstSeen'));
+      expect(
+        SourceFacts.fromYaml(old.join('\n')).firstSeen,
+        DateTime.utc(2026, 10, 11, 12),
+      );
+    });
+
+    test('is refused if it is not a date, or after the last reading', () {
+      final yaml = _facts().toYaml();
+      expect(
+        () => SourceFacts.fromYaml(
+          yaml.replaceFirst(RegExp('firstSeen: .*'), 'firstSeen: "soon"'),
+        ),
+        throwsFormatException,
+      );
+      expect(
+        () => _facts(firstSeen: DateTime.utc(2026, 12, 1)),
+        throwsFormatException,
+      );
+    });
+
+    test('goes with the facts when they are filed again', () {
+      final facts = _facts(firstSeen: DateTime.utc(2026, 9, 1));
+      expect(
+        facts.filed(callsign: 'K4XYZ', callsignFrom: ['a.example']).firstSeen,
+        DateTime.utc(2026, 9, 1),
+      );
+    });
+  });
+
   group('the tree', () {
     late Directory dir;
     late FactsTree tree;
@@ -193,6 +258,41 @@ void main() {
       final all = tree.readAll();
       expect(all, hasLength(1));
       expect(all.single.inputHz, 146640000);
+    });
+
+    test('keeps when a repeater was first seen, reading it again', () {
+      tree.write(_facts(read: DateTime.utc(2026, 10, 11)));
+      tree.write(_facts(read: DateTime.utc(2026, 12, 16), inputHz: 146640000));
+      final again = tree.readAll().single;
+      expect(again.firstSeen, DateTime.utc(2026, 10, 11));
+      expect(again.lastRead, DateTime.utc(2026, 12, 16));
+      expect(again.inputHz, 146640000);
+      expect(
+        tree.firstSeen('w0test/146.940/club.example.org.yaml'),
+        DateTime.utc(2026, 10, 11),
+      );
+      expect(tree.firstSeen('w0test/146.940/nobody.example.yaml'), isNull);
+    });
+
+    test('keeps the earlier of the two first-seen dates', () {
+      tree.write(_facts(read: DateTime.utc(2026, 12, 1)));
+      tree.write(
+        _facts(
+          read: DateTime.utc(2026, 12, 16),
+          firstSeen: DateTime.utc(2026, 9, 1),
+        ),
+      );
+      expect(tree.readAll().single.firstSeen, DateTime.utc(2026, 9, 1));
+    });
+
+    test('replaces a file it cannot read, keeping nothing of it', () {
+      final path = 'w0test/146.940/club.example.org.yaml';
+      File('${dir.path}/$path')
+        ..createSync(recursive: true)
+        ..writeAsStringSync('not: [facts');
+      expect(tree.firstSeen(path), isNull);
+      tree.write(_facts(read: DateTime.utc(2026, 12, 16)));
+      expect(tree.readAll().single.firstSeen, DateTime.utc(2026, 12, 16));
     });
 
     test('is empty when there is nothing, or no directory', () {
