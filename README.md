@@ -26,7 +26,7 @@ How the rules came about, and the decisions behind them, are in
 
 ## The licence line
 
-The Guide's code is to become GPL, and ShackRat is proprietary, so the
+The Guide's code is GPL (below), and ShackRat is proprietary, so the
 two never depend on each other. ShackRat may read the Guide's published
 *data*, as anyone may, but never its code; and nothing here depends on
 ShackRat's packages, which `packages/guide_data/test/boundary_test.dart`

@@ -22,12 +22,13 @@ chosen or read.
 - **Nothing personal.** From the FCC's records, a club's name, callsign,
   city and state only: never a street address, a person's name, a phone
   number or an email address.
-- **Nothing of ShackRat's.** ShackRat is proprietary and this code is to
-  be GPL: never import or depend on ShackRat's packages
+- **Nothing of ShackRat's.** ShackRat is proprietary and this code is
+  GPL-3.0-or-later: never import or depend on ShackRat's packages
   (`boundary_test.dart` checks), and never copy its code here.
-- **Never copy GPL code from elsewhere either** until the owner applies a
-  licence; facts about a format may be learned, implementations may not be
-  copied.
+- **Code from elsewhere only with the owner's say**, and only under a
+  licence compatible with GPL-3.0-or-later, its source and licence noted.
+  Facts about a format may be learned anywhere; an implementation isn't
+  copied without that.
 
 ## How to work here
 

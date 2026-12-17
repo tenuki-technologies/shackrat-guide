@@ -1,4 +1,4 @@
-// The Guide's code is to be GPL and ShackRat is proprietary, so the two
+// The Guide's code is GPL and ShackRat is proprietary, so the two
 // mustn't depend on each other (README.md, "The licence line"). Since the
 // Guide left ShackRat's repository (16 Dec 2026), ShackRat can't import it
 // without taking it on as a dependency, which its own repository checks.
